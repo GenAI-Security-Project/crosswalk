@@ -601,7 +601,17 @@
       "control_name": "Design / Threat Assessment",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Model extraction attack surface: API rate limits, confidence scores, output verbosity",
+      "notes": "Model what a generated query can reach, including injection through the prompt",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "D-SA",
+      "control_name": "Design / Security Architecture",
+      "tier": "Hardening",
+      "scope": "Both",
+      "notes": "Run generated queries under the requesting user's permissions or a governed semantic layer, not a privileged gateway account",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -611,27 +621,7 @@
       "control_name": "Verification / Security Testing",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Attempt model extraction via systematic querying; verify detection and rate limiting",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-OM",
-      "control_name": "Operations / Operational Management",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Alert on systematic query patterns consistent with extraction attempts",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "D-SR",
-      "control_name": "Design / Security Requirements",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Minimise logit exposure, confidence scores, and internal state leakage",
+      "notes": "Test whether prompts can produce queries outside the user's entitlement",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1049,10 +1039,11 @@
     "llm_top10": [
       "LLM10",
       "LLM01",
-      "LLM02",
+      "LLM03",
       "LLM04",
       "LLM05",
-      "LLM07"
+      "LLM07",
+      "LLM02"
     ],
     "agentic_top10": [
       "ASI02",

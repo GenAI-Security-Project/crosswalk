@@ -610,11 +610,11 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-TA",
-      "control_name": "Design / Threat Assessment",
+      "control_id": "D-SR",
+      "control_name": "Design / Security Requirements",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Model all channels where untrusted content reaches the model",
+      "notes": "Define what categories of data may appear in model outputs; Require data classification check before any dataset enters training pipeline",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -624,7 +624,7 @@
       "control_name": "Implementation / Secure Build",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Enforce sanitisation at every point where external data enters inference pipeline",
+      "notes": "Apply DLP scanning to all model outputs before delivery; Automated PII scanning of all training datasets before use; Enforce sanitisation at every point where external data enters inference pipeline",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -634,7 +634,47 @@
       "control_name": "Verification / Security Testing",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Adversarial injection tests across all data input channels",
+      "notes": "Automated testing for memorisation and over-retrieval of sensitive content; Adversarial injection tests across all data input channels",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "O-OM",
+      "control_name": "Operations / Operational Management",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Continuous monitoring of production outputs for sensitive content patterns; Periodic probing of deployed models for sensitive data memorisation",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "G-PC",
+      "control_name": "Governance / Policy & Compliance",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Documented policy on what data may be surfaced in model responses; Policy mandating PII/sensitive data removal before training",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "V-RT",
+      "control_name": "Verification / Requirements-Driven Testing",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Automated tests verifying PII detection coverage",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "D-TA",
+      "control_name": "Design / Threat Assessment",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Model all channels where untrusted content reaches the model",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1298,8 +1338,8 @@
     "agentic_top10": [
       "ASI03",
       "ASI06",
-      "ASI01",
-      "ASI02"
+      "ASI02",
+      "ASI01"
     ]
   },
   "changelog": [

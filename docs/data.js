@@ -27137,11 +27137,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-TA",
-        "control_name": "Design / Threat Assessment",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Model all channels where untrusted content reaches the model",
+        "notes": "Define what categories of data may appear in model outputs; Require data classification check before any dataset enters training pipeline",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -27151,7 +27151,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Implementation / Secure Build",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Enforce sanitisation at every point where external data enters inference pipeline",
+        "notes": "Apply DLP scanning to all model outputs before delivery; Automated PII scanning of all training datasets before use; Enforce sanitisation at every point where external data enters inference pipeline",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -27161,7 +27161,47 @@ window.CROSSWALK_DATA = [
         "control_name": "Verification / Security Testing",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Adversarial injection tests across all data input channels",
+        "notes": "Automated testing for memorisation and over-retrieval of sensitive content; Adversarial injection tests across all data input channels",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "O-OM",
+        "control_name": "Operations / Operational Management",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Continuous monitoring of production outputs for sensitive content patterns; Periodic probing of deployed models for sensitive data memorisation",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "G-PC",
+        "control_name": "Governance / Policy & Compliance",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Documented policy on what data may be surfaced in model responses; Policy mandating PII/sensitive data removal before training",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "V-RT",
+        "control_name": "Verification / Requirements-Driven Testing",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Automated tests verifying PII detection coverage",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "D-TA",
+        "control_name": "Design / Threat Assessment",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Model all channels where untrusted content reaches the model",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -27825,8 +27865,8 @@ window.CROSSWALK_DATA = [
       "agentic_top10": [
         "ASI03",
         "ASI06",
-        "ASI01",
-        "ASI02"
+        "ASI02",
+        "ASI01"
       ]
     },
     "changelog": [
@@ -28439,41 +28479,41 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-TA",
-        "control_name": "Design / Threat Assessment",
-        "tier": "Hardening",
+        "control_id": "D-SA",
+        "control_name": "Design / Security Architecture",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Enumerate all sources, custodians, and transformation stages of training data",
+        "notes": "Define minimum data scope for each system component; Treat model weights as crown-jewel assets with appropriate access controls",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SB",
-        "control_name": "Implementation / Secure Build",
-        "tier": "Hardening",
+        "control_id": "G-SM",
+        "control_name": "Governance / Strategy & Metrics",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Hash verification, provenance tracking, and anomaly detection in training data",
+        "notes": "Formalise data access review as part of security programme; Document model IP protection controls in security programme roadmap",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "V-ST",
-        "control_name": "Verification / Security Testing",
-        "tier": "Hardening",
+        "control_id": "V-AA",
+        "control_name": "Verification / Architecture Assessment",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Statistical analysis and adversarial probing for poisoned behaviours",
+        "notes": "Periodic review of declared vs actual data access per component; Periodic review of model storage access controls",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-IM",
-        "control_name": "Operations / Incident Management",
-        "tier": "Hardening",
+        "control_id": "O-OM",
+        "control_name": "Operations / Operational Management",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Alert on model output drift that may indicate active poisoning",
+        "notes": "Alert when component requests data outside declared scope; Alert on unexpected access to model weight storage",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -28481,9 +28521,19 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "G-PC",
         "control_name": "Governance / Policy & Compliance",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Formal policy for data source approval, verification, and chain of custody",
+        "notes": "Documented policy requiring data access justification; Classify model weights; require formal access control and custodian assignment",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "I-SD",
+        "control_name": "Implementation / Secure Deployment",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Short-lived, task-scoped credentials for agents and services; no secrets in prompts, tool payloads or config",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -29005,8 +29055,8 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM03",
-        "LLM05",
         "LLM04",
+        "LLM05",
         "LLM07",
         "LLM10"
       ]
@@ -29593,41 +29643,31 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SR",
-        "control_name": "Design / Security Requirements",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Require data classification check before any dataset enters training pipeline",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
         "control_id": "G-PC",
         "control_name": "Governance / Policy & Compliance",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Policy mandating PII/sensitive data removal before training",
+        "notes": "Define which AI services may receive which data classifications",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SB",
-        "control_name": "Implementation / Secure Build",
+        "control_id": "G-EG",
+        "control_name": "Governance / Education & Guidance",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Automated PII scanning of all training datasets before use",
+        "notes": "Staff know which AI tools are approved and what data they may share",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "V-RT",
-        "control_name": "Verification / Requirements-Driven Testing",
+        "control_id": "D-SA",
+        "control_name": "Design / Security Architecture",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Automated tests verifying PII detection coverage",
+        "notes": "Provide approved AI services so unsanctioned ones are not needed",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -29637,7 +29677,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Operations / Operational Management",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Periodic probing of deployed models for sensitive data memorisation",
+        "notes": "Monitor egress for data sent to unapproved AI services",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -30622,11 +30662,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SA",
-        "control_name": "Design / Security Architecture",
-        "tier": "Foundational",
+        "control_id": "D-TA",
+        "control_name": "Design / Threat Assessment",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Design authentication and integrity controls for every pipeline stage",
+        "notes": "Enumerate all sources, custodians, and transformation stages of training data; Enumerate all write paths to the corpus and attack scenarios for each; Model compromise scenarios for base models, adapters, and frameworks",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -30634,19 +30674,39 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "I-SB",
         "control_name": "Implementation / Secure Build",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "mTLS, input validation, and access controls enforced across pipeline",
+        "notes": "Hash verification, provenance tracking, and anomaly detection in training data; Authenticate and verify all corpus writes; hash embeddings at ingest; SBOM covering base models, adapters, and ML framework dependencies; Inventory of all external data sources with security contact and last-verified date",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SD",
-        "control_name": "Implementation / Secure Deployment",
-        "tier": "Foundational",
+        "control_id": "V-ST",
+        "control_name": "Verification / Security Testing",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Infrastructure-as-code with security controls applied at provisioning",
+        "notes": "Statistical analysis and adversarial probing for poisoned behaviours; Attempt to inject manipulated documents; verify detection",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "O-IM",
+        "control_name": "Operations / Incident Management",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Alert on model output drift that may indicate active poisoning; Alert on unexpected corpus changes or embedding distribution shifts",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "G-PC",
+        "control_name": "Governance / Policy & Compliance",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Formal policy for data source approval, verification, and chain of custody; All corpus changes go through a review and approval process; Only approved model sources; provenance verification required; Approved vendor list for all external data sources",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -30654,19 +30714,19 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "V-AA",
         "control_name": "Verification / Architecture Assessment",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Review every pipeline component for authentication and integrity gaps",
+        "notes": "Architecture review validates model sourcing against policy; Architecture review validates all external data dependencies against policy",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-EM",
-        "control_name": "Operations / Environment Management",
-        "tier": "Foundational",
+        "control_id": "O-OM",
+        "control_name": "Operations / Operational Management",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Regular security updates for all pipeline components",
+        "notes": "Track CVEs and security advisories for all model components; Track security advisories and availability for all integrated data sources",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -31750,39 +31810,29 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "D-SA",
         "control_name": "Design / Security Architecture",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Guardrails at multiple layers: input, generation, output",
+        "notes": "Design authentication and integrity controls for every pipeline stage",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "V-ST",
-        "control_name": "Verification / Security Testing",
-        "tier": "Hardening",
+        "control_id": "I-SB",
+        "control_name": "Implementation / Secure Build",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Dedicated adversarial testing programme targeting all guardrail bypass vectors",
+        "notes": "mTLS, input validation, and access controls enforced across pipeline",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-IM",
-        "control_name": "Operations / Incident Management",
-        "tier": "Hardening",
+        "control_id": "I-SD",
+        "control_name": "Implementation / Secure Deployment",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Alert on disabled or bypassed guardrails in production",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "G-SM",
-        "control_name": "Governance / Strategy & Metrics",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Guardrail effectiveness metrics reviewed by security leadership",
+        "notes": "Infrastructure-as-code with security controls applied at provisioning",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -31790,9 +31840,19 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "V-AA",
         "control_name": "Verification / Architecture Assessment",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Pre-deployment review of all guardrail bypass scenarios",
+        "notes": "Review every pipeline component for authentication and integrity gaps",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "O-EM",
+        "control_name": "Operations / Environment Management",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Regular security updates for all pipeline components",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -32286,8 +32346,9 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM10",
         "LLM05",
-        "LLM01",
-        "LLM04"
+        "LLM04",
+        "LLM09",
+        "LLM01"
       ],
       "dsgai_2026": [
         "DSGAI13",
@@ -32295,9 +32356,9 @@ window.CROSSWALK_DATA = [
       ],
       "agentic_top10": [
         "ASI02",
-        "ASI08",
         "ASI04",
-        "ASI06"
+        "ASI06",
+        "ASI08"
       ]
     },
     "changelog": [
@@ -32863,7 +32924,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Design / Security Requirements",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Define what categories of data may appear in model outputs",
+        "notes": "Minimum data returned per tool; response scope limitations",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -32873,7 +32934,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Implementation / Secure Build",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Apply DLP scanning to all model outputs before delivery",
+        "notes": "Filter tool responses to minimum data required before passing to model",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -32883,17 +32944,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Verification / Security Testing",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Automated testing for memorisation and over-retrieval of sensitive content",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-OM",
-        "control_name": "Operations / Operational Management",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Continuous monitoring of production outputs for sensitive content patterns",
+        "notes": "Automated tests verifying tool responses are scoped to minimum",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -32903,7 +32954,17 @@ window.CROSSWALK_DATA = [
         "control_name": "Governance / Policy & Compliance",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Documented policy on what data may be surfaced in model responses",
+        "notes": "All tools reviewed for data scope before integration",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "O-OM",
+        "control_name": "Operations / Operational Management",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Log all tool responses; alert on anomalous data volumes",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -33315,8 +33376,9 @@ window.CROSSWALK_DATA = [
         "LLM03",
         "LLM04",
         "LLM10",
-        "LLM02",
-        "LLM05"
+        "LLM08",
+        "LLM05",
+        "LLM02"
       ]
     },
     "changelog": [
@@ -33889,31 +33951,21 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SA",
-        "control_name": "Design / Security Architecture",
+        "control_id": "G-PC",
+        "control_name": "Governance / Policy & Compliance",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Define minimum data scope for each system component",
+        "notes": "Policy requiring provenance metadata for all GenAI data; Documented retention periods and deletion procedures for all GenAI data",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-SM",
-        "control_name": "Governance / Strategy & Metrics",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Formalise data access review as part of security programme",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "V-AA",
-        "control_name": "Verification / Architecture Assessment",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Periodic review of declared vs actual data access per component",
+        "notes": "Provenance metadata built into data pipeline requirements; Right-to-erasure and retention limits built into system requirements",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -33923,17 +33975,27 @@ window.CROSSWALK_DATA = [
         "control_name": "Operations / Operational Management",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Alert when component requests data outside declared scope",
+        "notes": "Alert on loss of provenance metadata in data flows; Automated verification that data is deleted per retention schedule",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
+        "control_id": "V-RT",
+        "control_name": "Verification / Requirements-Driven Testing",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Documented policy requiring data access justification",
+        "notes": "Tests verifying provenance metadata is preserved through pipeline",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "G-SM",
+        "control_name": "Governance / Strategy & Metrics",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Provenance programme included in data governance roadmap; GenAI data lifecycle integrated into existing privacy programme",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -34332,15 +34394,15 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM02",
-        "LLM03",
         "LLM05",
         "LLM09",
+        "LLM03",
         "LLM04"
       ],
       "agentic_top10": [
         "ASI03",
-        "ASI02",
-        "ASI06"
+        "ASI06",
+        "ASI02"
       ]
     },
     "changelog": [
@@ -34904,31 +34966,31 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-TA",
-        "control_name": "Design / Threat Assessment",
-        "tier": "Hardening",
+        "control_id": "G-PC",
+        "control_name": "Governance / Policy & Compliance",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Model all paths where over-retrieval can expose unauthorised content",
+        "notes": "Mapped regulatory obligations for all applicable jurisdictions",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SB",
-        "control_name": "Implementation / Secure Build",
-        "tier": "Hardening",
+        "control_id": "G-SM",
+        "control_name": "Governance / Strategy & Metrics",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Enforce per-query entitlement filtering in retrieval pipeline",
+        "notes": "Compliance KPIs tracked and reported to leadership",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "V-ST",
-        "control_name": "Verification / Security Testing",
-        "tier": "Hardening",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Test whether queries can retrieve documents from other tenants or restricted tiers",
+        "notes": "Regulatory obligations surfaced as design requirements for all data flows",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -34936,19 +34998,19 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "O-OM",
         "control_name": "Operations / Operational Management",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Log all retrieved documents with user identity for forensic review",
+        "notes": "Continuous monitoring for regulatory control effectiveness",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Hardening",
+        "control_id": "G-EG",
+        "control_name": "Governance / Education & Guidance",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Policy mapping corpus access to user roles and data classification",
+        "notes": "All staff handling regulated data understand applicable obligations",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -35449,15 +35511,15 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM02",
-        "LLM09",
         "LLM08",
-        "LLM01"
+        "LLM01",
+        "LLM09"
       ],
       "agentic_top10": [
-        "ASI06",
         "ASI01",
         "ASI02",
-        "ASI03"
+        "ASI03",
+        "ASI06"
       ]
     },
     "changelog": [
@@ -36020,11 +36082,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-TA",
-        "control_name": "Design / Threat Assessment",
-        "tier": "Hardening",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Enumerate all write paths to the corpus and attack scenarios for each",
+        "notes": "Apply data classification and redaction requirements to every input and output modality",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -36032,9 +36094,9 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "I-SB",
         "control_name": "Implementation / Secure Build",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Authenticate and verify all corpus writes; hash embeddings at ingest",
+        "notes": "OCR, transcription and metadata stripping before content enters the pipeline",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -36042,29 +36104,9 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "V-ST",
         "control_name": "Verification / Security Testing",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Attempt to inject manipulated documents; verify detection",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-IM",
-        "control_name": "Operations / Incident Management",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Alert on unexpected corpus changes or embedding distribution shifts",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "All corpus changes go through a review and approval process",
+        "notes": "Test whether sensitive data passes through images, audio or metadata undetected",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -36468,8 +36510,8 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM05",
-        "LLM09",
         "LLM04",
+        "LLM09",
         "LLM10"
       ],
       "agentic_top10": [
@@ -36995,41 +37037,31 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-TA",
-        "control_name": "Design / Threat Assessment",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Map all sources that contribute to context window; assess trust level per source",
+        "notes": "State the re-identification and membership-inference thresholds a derived dataset must meet",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SB",
-        "control_name": "Implementation / Secure Build",
+        "control_id": "V-RT",
+        "control_name": "Verification / Requirements-Driven Testing",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Validate and sanitise all content before context window assembly",
+        "notes": "Test synthetic and de-identified data against the stated privacy thresholds before release",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "V-ST",
-        "control_name": "Verification / Security Testing",
+        "control_id": "G-PC",
+        "control_name": "Governance / Policy & Compliance",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Adversarial tests injecting malicious content via each context source",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-IM",
-        "control_name": "Operations / Incident Management",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Alert on reasoning deviations correlated with external content in context",
+        "notes": "Policy on approved techniques and who may approve release of derived data",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -37377,16 +37409,16 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM02",
-        "LLM01",
-        "LLM09",
         "LLM07",
         "LLM05",
+        "LLM01",
+        "LLM09",
         "LLM04"
       ],
       "agentic_top10": [
-        "ASI03",
         "ASI06",
-        "ASI09"
+        "ASI09",
+        "ASI03"
       ]
     },
     "changelog": [
@@ -39049,7 +39081,17 @@ window.CROSSWALK_DATA = [
         "control_name": "Design / Threat Assessment",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Model extraction attack surface: API rate limits, confidence scores, output verbosity",
+        "notes": "Model what a generated query can reach, including injection through the prompt",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "D-SA",
+        "control_name": "Design / Security Architecture",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Run generated queries under the requesting user's permissions or a governed semantic layer, not a privileged gateway account",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -39059,27 +39101,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Verification / Security Testing",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Attempt model extraction via systematic querying; verify detection and rate limiting",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-OM",
-        "control_name": "Operations / Operational Management",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Alert on systematic query patterns consistent with extraction attempts",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SR",
-        "control_name": "Design / Security Requirements",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Minimise logit exposure, confidence scores, and internal state leakage",
+        "notes": "Test whether prompts can produce queries outside the user's entitlement",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -39497,10 +39519,11 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM10",
         "LLM01",
-        "LLM02",
+        "LLM03",
         "LLM04",
         "LLM05",
-        "LLM07"
+        "LLM07",
+        "LLM02"
       ],
       "agentic_top10": [
         "ASI02",
@@ -40072,11 +40095,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SR",
-        "control_name": "Design / Security Requirements",
-        "tier": "Foundational",
+        "control_id": "D-TA",
+        "control_name": "Design / Threat Assessment",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Minimum data returned per tool; response scope limitations",
+        "notes": "Model all paths where over-retrieval can expose unauthorised content",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -40084,9 +40107,9 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "I-SB",
         "control_name": "Implementation / Secure Build",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Filter tool responses to minimum data required before passing to model",
+        "notes": "Enforce per-query entitlement filtering in retrieval pipeline",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -40094,19 +40117,9 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "V-ST",
         "control_name": "Verification / Security Testing",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Automated tests verifying tool responses are scoped to minimum",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "All tools reviewed for data scope before integration",
+        "notes": "Test whether queries can retrieve documents from other tenants or restricted tiers",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -40114,9 +40127,19 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "O-OM",
         "control_name": "Operations / Operational Management",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Log all tool responses; alert on anomalous data volumes",
+        "notes": "Log all retrieved documents with user identity for forensic review",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "G-PC",
+        "control_name": "Governance / Policy & Compliance",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Policy mapping corpus access to user roles and data classification",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -40561,16 +40584,16 @@ window.CROSSWALK_DATA = [
     "crossrefs": {
       "llm_top10": [
         "LLM09",
-        "LLM08",
         "LLM03",
         "LLM05",
+        "LLM08",
         "LLM04"
       ],
       "agentic_top10": [
         "ASI06",
-        "ASI05",
         "ASI01",
-        "ASI02"
+        "ASI02",
+        "ASI05"
       ]
     },
     "changelog": [
@@ -41143,11 +41166,31 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SA",
-        "control_name": "Design / Security Architecture",
-        "tier": "Hardening",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Treat model weights as crown-jewel assets with appropriate access controls",
+        "notes": "Define what inference data may be logged, retained, and shared",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "I-SB",
+        "control_name": "Implementation / Secure Build",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Log only what is operationally necessary; scrub sensitive data from logs",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "O-EM",
+        "control_name": "Operations / Environment Management",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Access controls, encryption, and retention policies for all inference logs",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -41155,39 +41198,9 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "G-PC",
         "control_name": "Governance / Policy & Compliance",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Classify model weights; require formal access control and custodian assignment",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "V-AA",
-        "control_name": "Verification / Architecture Assessment",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Periodic review of model storage access controls",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-OM",
-        "control_name": "Operations / Operational Management",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Alert on unexpected access to model weight storage",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "G-SM",
-        "control_name": "Governance / Strategy & Metrics",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Document model IP protection controls in security programme roadmap",
+        "notes": "Documented policy on inference data retention periods and deletion",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -41636,9 +41649,9 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM02",
-        "LLM04",
         "LLM05",
-        "LLM03"
+        "LLM03",
+        "LLM04"
       ],
       "agentic_top10": [
         "ASI09",
@@ -42209,37 +42222,27 @@ window.CROSSWALK_DATA = [
         "control_name": "Design / Security Requirements",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Define what inference data may be logged, retained, and shared",
+        "notes": "Define which data may enter the context window and be sent to model providers",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SB",
-        "control_name": "Implementation / Secure Build",
+        "control_id": "D-SA",
+        "control_name": "Design / Security Architecture",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Log only what is operationally necessary; scrub sensitive data from logs",
+        "notes": "Assemble context only from data the requesting user may see and the task needs",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-EM",
-        "control_name": "Operations / Environment Management",
+        "control_id": "V-RT",
+        "control_name": "Verification / Requirements-Driven Testing",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Access controls, encryption, and retention policies for all inference logs",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Documented policy on inference data retention periods and deletion",
+        "notes": "Verify that system prompts, retrieved chunks and tool outputs stay within the defined scope",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -43208,37 +43211,27 @@ window.CROSSWALK_DATA = [
         "control_name": "Governance / Policy & Compliance",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Approved vendor list for all external data sources",
+        "notes": "Define which assistants may read screens, files and pages, and for which data classifications",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SB",
-        "control_name": "Implementation / Secure Build",
+        "control_id": "D-SA",
+        "control_name": "Design / Security Architecture",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Inventory of all external data sources with security contact and last-verified date",
+        "notes": "Limit assistant access to the current task's files and pages",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "V-AA",
-        "control_name": "Verification / Architecture Assessment",
+        "control_id": "I-SD",
+        "control_name": "Implementation / Secure Deployment",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Architecture review validates all external data dependencies against policy",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-OM",
-        "control_name": "Operations / Operational Management",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Track security advisories and availability for all integrated data sources",
+        "notes": "Deploy assistants through managed configuration with enterprise DLP in the path",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -43687,8 +43680,8 @@ window.CROSSWALK_DATA = [
         "ASI10",
         "ASI02",
         "ASI03",
-        "ASI07",
-        "ASI09"
+        "ASI09",
+        "ASI07"
       ],
       "dsgai_2026": [
         "DSGAI03",
@@ -43696,10 +43689,10 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM03",
-        "LLM04",
+        "LLM02",
         "LLM09",
         "LLM01",
-        "LLM02"
+        "LLM04"
       ]
     },
     "changelog": [
@@ -44252,21 +44245,31 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Foundational",
+        "control_id": "D-SA",
+        "control_name": "Design / Security Architecture",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Only approved model sources; provenance verification required",
+        "notes": "Design circuit breakers and isolation boundaries between data pipeline stages",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "I-SB",
-        "control_name": "Implementation / Secure Build",
-        "tier": "Foundational",
+        "control_id": "O-IM",
+        "control_name": "Operations / Incident Management",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "SBOM covering base models, adapters, and ML framework dependencies",
+        "notes": "Detect correlated failures across pipeline stages; alert before full cascade; Documented runbook for data pipeline cascade scenarios",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP SAMM v2.0",
+        "control_id": "O-EM",
+        "control_name": "Operations / Environment Management",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Continuous health checks across all pipeline components",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -44274,29 +44277,9 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "V-AA",
         "control_name": "Verification / Architecture Assessment",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Architecture review validates model sourcing against policy",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "D-TA",
-        "control_name": "Design / Threat Assessment",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Model compromise scenarios for base models, adapters, and frameworks",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-OM",
-        "control_name": "Operations / Operational Management",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Track CVEs and security advisories for all model components",
+        "notes": "Verify blast radius containment design before deployment",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -44769,14 +44752,14 @@ window.CROSSWALK_DATA = [
     "crossrefs": {
       "llm_top10": [
         "LLM06",
-        "LLM04",
+        "LLM07",
         "LLM05",
-        "LLM07"
+        "LLM04"
       ],
       "agentic_top10": [
         "ASI08",
-        "ASI07",
-        "ASI09"
+        "ASI09",
+        "ASI07"
       ]
     },
     "changelog": [
@@ -45297,11 +45280,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Foundational",
+        "control_id": "D-TA",
+        "control_name": "Design / Threat Assessment",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Documented retention periods and deletion procedures for all GenAI data",
+        "notes": "Model membership inference, attribute inference and embedding inversion against outputs and stored vectors",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -45309,29 +45292,19 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "D-SR",
         "control_name": "Design / Security Requirements",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Right-to-erasure and retention limits built into system requirements",
+        "notes": "Minimise confidence scores and raw vector access exposed to callers",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-OM",
-        "control_name": "Operations / Operational Management",
-        "tier": "Foundational",
+        "control_id": "V-ST",
+        "control_name": "Verification / Security Testing",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Automated verification that data is deleted per retention schedule",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "G-SM",
-        "control_name": "Governance / Strategy & Metrics",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "GenAI data lifecycle integrated into existing privacy programme",
+        "notes": "Run membership-inference and inversion tests before release",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -46259,51 +46232,31 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SA",
-        "control_name": "Design / Security Architecture",
-        "tier": "Hardening",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Design circuit breakers and isolation boundaries between data pipeline stages",
+        "notes": "Contractual limits on data exposure, retention and reuse for labeling vendors",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-IM",
-        "control_name": "Operations / Incident Management",
-        "tier": "Hardening",
+        "control_id": "G-PC",
+        "control_name": "Governance / Policy & Compliance",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Detect correlated failures across pipeline stages; alert before full cascade",
+        "notes": "Redact or pseudonymise data before it reaches annotators",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-EM",
-        "control_name": "Operations / Environment Management",
-        "tier": "Hardening",
+        "control_id": "O-OM",
+        "control_name": "Operations / Operational Management",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Continuous health checks across all pipeline components",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "V-AA",
-        "control_name": "Verification / Architecture Assessment",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Verify blast radius containment design before deployment",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "O-IM",
-        "control_name": "Operations / Incident Management",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Documented runbook for data pipeline cascade scenarios",
+        "notes": "Remove labeling data and access when a project ends",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -46684,8 +46637,8 @@ window.CROSSWALK_DATA = [
         "LLM10"
       ],
       "agentic_top10": [
-        "ASI10",
-        "ASI04"
+        "ASI04",
+        "ASI10"
       ]
     },
     "changelog": [
@@ -47239,31 +47192,21 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Foundational",
+        "control_id": "D-TA",
+        "control_name": "Design / Threat Assessment",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Mapped regulatory obligations for all applicable jurisdictions",
+        "notes": "Model extraction attack surface: API rate limits, confidence scores, output verbosity",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-SM",
-        "control_name": "Governance / Strategy & Metrics",
-        "tier": "Foundational",
+        "control_id": "V-ST",
+        "control_name": "Verification / Security Testing",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Compliance KPIs tracked and reported to leadership",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SR",
-        "control_name": "Design / Security Requirements",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Regulatory obligations surfaced as design requirements for all data flows",
+        "notes": "Attempt model extraction via systematic querying; verify detection and rate limiting",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -47271,19 +47214,19 @@ window.CROSSWALK_DATA = [
         "framework": "OWASP SAMM v2.0",
         "control_id": "O-OM",
         "control_name": "Operations / Operational Management",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Continuous monitoring for regulatory control effectiveness",
+        "notes": "Alert on systematic query patterns consistent with extraction attempts",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-EG",
-        "control_name": "Governance / Education & Guidance",
-        "tier": "Foundational",
+        "control_id": "D-SR",
+        "control_name": "Design / Security Requirements",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "All staff handling regulated data understand applicable obligations",
+        "notes": "Minimise logit exposure, confidence scores, and internal state leakage",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -48301,51 +48244,41 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "G-PC",
-        "control_name": "Governance / Policy & Compliance",
-        "tier": "Foundational",
+        "control_id": "D-TA",
+        "control_name": "Design / Threat Assessment",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Policy requiring provenance metadata for all GenAI data",
+        "notes": "Map all sources that contribute to context window; assess trust level per source",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "D-SR",
-        "control_name": "Design / Security Requirements",
-        "tier": "Foundational",
+        "control_id": "I-SB",
+        "control_name": "Implementation / Secure Build",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Provenance metadata built into data pipeline requirements",
+        "notes": "Validate and sanitise all content before context window assembly",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "O-OM",
-        "control_name": "Operations / Operational Management",
-        "tier": "Foundational",
+        "control_id": "V-ST",
+        "control_name": "Verification / Security Testing",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Alert on loss of provenance metadata in data flows",
+        "notes": "Adversarial tests injecting malicious content via each context source",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP SAMM v2.0",
-        "control_id": "V-RT",
-        "control_name": "Verification / Requirements-Driven Testing",
-        "tier": "Foundational",
+        "control_id": "O-IM",
+        "control_name": "Operations / Incident Management",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Tests verifying provenance metadata is preserved through pipeline",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP SAMM v2.0",
-        "control_id": "G-SM",
-        "control_name": "Governance / Strategy & Metrics",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Provenance programme included in data governance roadmap",
+        "notes": "Alert on reasoning deviations correlated with external content in context",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -48789,6 +48722,8 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM05",
         "LLM07",
+        "LLM01",
+        "LLM09",
         "LLM03",
         "LLM08",
         "LLM02"
@@ -48799,12 +48734,11 @@ window.CROSSWALK_DATA = [
         "ASI02"
       ],
       "dsgai_2026": [
-        "DSGAI02",
-        "DSGAI09",
         "DSGAI01",
         "DSGAI03",
         "DSGAI07",
         "DSGAI08",
+        "DSGAI02",
         "DSGAI06",
         "DSGAI12",
         "DSGAI13",
@@ -48815,6 +48749,7 @@ window.CROSSWALK_DATA = [
         "DSGAI17",
         "DSGAI14",
         "DSGAI15",
+        "DSGAI09",
         "DSGAI16",
         "DSGAI10",
         "DSGAI19",
