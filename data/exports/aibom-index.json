@@ -13,10 +13,10 @@
       "entries": 51,
       "frameworks": 27,
       "controls": 788,
-      "links": 3793,
+      "links": 3786,
       "links_by_review_status": {
         "reviewed": 328,
-        "unreviewed": 3137,
+        "unreviewed": 3130,
         "draft": 328
       }
     },
@@ -14857,6 +14857,14 @@
     {
       "entry": "DSGAI01",
       "framework_id": "owasp-samm",
+      "control_id": "D-SR",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI01",
+      "framework_id": "owasp-samm",
       "control_id": "D-TA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -14873,6 +14881,14 @@
     {
       "entry": "DSGAI01",
       "framework_id": "owasp-samm",
+      "control_id": "G-PC",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI01",
+      "framework_id": "owasp-samm",
       "control_id": "I-SB",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -14882,6 +14898,22 @@
       "entry": "DSGAI01",
       "framework_id": "owasp-samm",
       "control_id": "O-IM",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI01",
+      "framework_id": "owasp-samm",
+      "control_id": "O-OM",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI01",
+      "framework_id": "owasp-samm",
+      "control_id": "V-RT",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15620,7 +15652,7 @@
     {
       "entry": "DSGAI02",
       "framework_id": "owasp-samm",
-      "control_id": "D-TA",
+      "control_id": "D-SA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15636,7 +15668,7 @@
     {
       "entry": "DSGAI02",
       "framework_id": "owasp-samm",
-      "control_id": "I-SB",
+      "control_id": "G-SM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15644,7 +15676,7 @@
     {
       "entry": "DSGAI02",
       "framework_id": "owasp-samm",
-      "control_id": "O-IM",
+      "control_id": "I-SD",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15652,7 +15684,15 @@
     {
       "entry": "DSGAI02",
       "framework_id": "owasp-samm",
-      "control_id": "V-ST",
+      "control_id": "O-OM",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI02",
+      "framework_id": "owasp-samm",
+      "control_id": "V-AA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -16318,7 +16358,15 @@
     {
       "entry": "DSGAI03",
       "framework_id": "owasp-samm",
-      "control_id": "D-SR",
+      "control_id": "D-SA",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI03",
+      "framework_id": "owasp-samm",
+      "control_id": "G-EG",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -16334,23 +16382,7 @@
     {
       "entry": "DSGAI03",
       "framework_id": "owasp-samm",
-      "control_id": "I-SB",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
-      "framework_id": "owasp-samm",
       "control_id": "O-OM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
-      "framework_id": "owasp-samm",
-      "control_id": "V-RT",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17094,7 +17126,15 @@
     {
       "entry": "DSGAI04",
       "framework_id": "owasp-samm",
-      "control_id": "D-SA",
+      "control_id": "D-TA",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI04",
+      "framework_id": "owasp-samm",
+      "control_id": "G-PC",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17110,7 +17150,7 @@
     {
       "entry": "DSGAI04",
       "framework_id": "owasp-samm",
-      "control_id": "I-SD",
+      "control_id": "O-IM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17118,7 +17158,7 @@
     {
       "entry": "DSGAI04",
       "framework_id": "owasp-samm",
-      "control_id": "O-EM",
+      "control_id": "O-OM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17127,6 +17167,14 @@
       "entry": "DSGAI04",
       "framework_id": "owasp-samm",
       "control_id": "V-AA",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI04",
+      "framework_id": "owasp-samm",
+      "control_id": "V-ST",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17809,7 +17857,7 @@
     {
       "entry": "DSGAI05",
       "framework_id": "owasp-samm",
-      "control_id": "G-SM",
+      "control_id": "I-SB",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17817,7 +17865,15 @@
     {
       "entry": "DSGAI05",
       "framework_id": "owasp-samm",
-      "control_id": "O-IM",
+      "control_id": "I-SD",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI05",
+      "framework_id": "owasp-samm",
+      "control_id": "O-EM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17826,14 +17882,6 @@
       "entry": "DSGAI05",
       "framework_id": "owasp-samm",
       "control_id": "V-AA",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI05",
-      "framework_id": "owasp-samm",
-      "control_id": "V-ST",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19195,7 +19243,7 @@
     {
       "entry": "DSGAI07",
       "framework_id": "owasp-samm",
-      "control_id": "D-SA",
+      "control_id": "D-SR",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19227,7 +19275,7 @@
     {
       "entry": "DSGAI07",
       "framework_id": "owasp-samm",
-      "control_id": "V-AA",
+      "control_id": "V-RT",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19893,7 +19941,15 @@
     {
       "entry": "DSGAI08",
       "framework_id": "owasp-samm",
-      "control_id": "D-TA",
+      "control_id": "D-SR",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI08",
+      "framework_id": "owasp-samm",
+      "control_id": "G-EG",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19909,7 +19965,7 @@
     {
       "entry": "DSGAI08",
       "framework_id": "owasp-samm",
-      "control_id": "I-SB",
+      "control_id": "G-SM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19918,14 +19974,6 @@
       "entry": "DSGAI08",
       "framework_id": "owasp-samm",
       "control_id": "O-OM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI08",
-      "framework_id": "owasp-samm",
-      "control_id": "V-ST",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -20556,15 +20604,7 @@
     {
       "entry": "DSGAI09",
       "framework_id": "owasp-samm",
-      "control_id": "D-TA",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
-      "framework_id": "owasp-samm",
-      "control_id": "G-PC",
+      "control_id": "D-SR",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -20573,14 +20613,6 @@
       "entry": "DSGAI09",
       "framework_id": "owasp-samm",
       "control_id": "I-SB",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
-      "framework_id": "owasp-samm",
-      "control_id": "O-IM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -21160,7 +21192,7 @@
     {
       "entry": "DSGAI10",
       "framework_id": "owasp-samm",
-      "control_id": "D-TA",
+      "control_id": "D-SR",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -21168,7 +21200,7 @@
     {
       "entry": "DSGAI10",
       "framework_id": "owasp-samm",
-      "control_id": "I-SB",
+      "control_id": "G-PC",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -21176,15 +21208,7 @@
     {
       "entry": "DSGAI10",
       "framework_id": "owasp-samm",
-      "control_id": "O-IM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI10",
-      "framework_id": "owasp-samm",
-      "control_id": "V-ST",
+      "control_id": "V-RT",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -22557,7 +22581,7 @@
     {
       "entry": "DSGAI12",
       "framework_id": "owasp-samm",
-      "control_id": "D-SR",
+      "control_id": "D-SA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -22566,14 +22590,6 @@
       "entry": "DSGAI12",
       "framework_id": "owasp-samm",
       "control_id": "D-TA",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
-      "framework_id": "owasp-samm",
-      "control_id": "O-OM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -23258,7 +23274,7 @@
     {
       "entry": "DSGAI13",
       "framework_id": "owasp-samm",
-      "control_id": "D-SR",
+      "control_id": "D-TA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -23940,7 +23956,7 @@
     {
       "entry": "DSGAI14",
       "framework_id": "owasp-samm",
-      "control_id": "D-SA",
+      "control_id": "D-SR",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -23956,7 +23972,7 @@
     {
       "entry": "DSGAI14",
       "framework_id": "owasp-samm",
-      "control_id": "G-SM",
+      "control_id": "I-SB",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -23964,15 +23980,7 @@
     {
       "entry": "DSGAI14",
       "framework_id": "owasp-samm",
-      "control_id": "O-OM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI14",
-      "framework_id": "owasp-samm",
-      "control_id": "V-AA",
+      "control_id": "O-EM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -24614,6 +24622,14 @@
     {
       "entry": "DSGAI15",
       "framework_id": "owasp-samm",
+      "control_id": "D-SA",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI15",
+      "framework_id": "owasp-samm",
       "control_id": "D-SR",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -24622,23 +24638,7 @@
     {
       "entry": "DSGAI15",
       "framework_id": "owasp-samm",
-      "control_id": "G-PC",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
-      "framework_id": "owasp-samm",
-      "control_id": "I-SB",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
-      "framework_id": "owasp-samm",
-      "control_id": "O-EM",
+      "control_id": "V-RT",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -25315,6 +25315,14 @@
     {
       "entry": "DSGAI16",
       "framework_id": "owasp-samm",
+      "control_id": "D-SA",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI16",
+      "framework_id": "owasp-samm",
       "control_id": "G-PC",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -25323,23 +25331,7 @@
     {
       "entry": "DSGAI16",
       "framework_id": "owasp-samm",
-      "control_id": "I-SB",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "owasp-samm",
-      "control_id": "O-OM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "owasp-samm",
-      "control_id": "V-AA",
+      "control_id": "I-SD",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -26000,7 +25992,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "owasp-samm",
-      "control_id": "D-TA",
+      "control_id": "D-SA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -26008,7 +26000,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "owasp-samm",
-      "control_id": "G-PC",
+      "control_id": "O-EM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -26016,15 +26008,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "owasp-samm",
-      "control_id": "I-SB",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI17",
-      "framework_id": "owasp-samm",
-      "control_id": "O-OM",
+      "control_id": "O-IM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -26653,7 +26637,7 @@
     {
       "entry": "DSGAI18",
       "framework_id": "owasp-samm",
-      "control_id": "G-PC",
+      "control_id": "D-TA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -26661,15 +26645,7 @@
     {
       "entry": "DSGAI18",
       "framework_id": "owasp-samm",
-      "control_id": "G-SM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI18",
-      "framework_id": "owasp-samm",
-      "control_id": "O-OM",
+      "control_id": "V-ST",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -27292,7 +27268,7 @@
     {
       "entry": "DSGAI19",
       "framework_id": "owasp-samm",
-      "control_id": "D-SA",
+      "control_id": "D-SR",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -27300,7 +27276,7 @@
     {
       "entry": "DSGAI19",
       "framework_id": "owasp-samm",
-      "control_id": "O-EM",
+      "control_id": "G-PC",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -27308,23 +27284,7 @@
     {
       "entry": "DSGAI19",
       "framework_id": "owasp-samm",
-      "control_id": "O-IM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "owasp-samm",
-      "control_id": "O-IM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "owasp-samm",
-      "control_id": "V-AA",
+      "control_id": "O-OM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28007,23 +27967,7 @@
     {
       "entry": "DSGAI20",
       "framework_id": "owasp-samm",
-      "control_id": "G-EG",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI20",
-      "framework_id": "owasp-samm",
-      "control_id": "G-PC",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI20",
-      "framework_id": "owasp-samm",
-      "control_id": "G-SM",
+      "control_id": "D-TA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28032,6 +27976,14 @@
       "entry": "DSGAI20",
       "framework_id": "owasp-samm",
       "control_id": "O-OM",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI20",
+      "framework_id": "owasp-samm",
+      "control_id": "V-ST",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28711,7 +28663,7 @@
     {
       "entry": "DSGAI21",
       "framework_id": "owasp-samm",
-      "control_id": "D-SR",
+      "control_id": "D-TA",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28719,7 +28671,7 @@
     {
       "entry": "DSGAI21",
       "framework_id": "owasp-samm",
-      "control_id": "G-PC",
+      "control_id": "I-SB",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28727,7 +28679,7 @@
     {
       "entry": "DSGAI21",
       "framework_id": "owasp-samm",
-      "control_id": "G-SM",
+      "control_id": "O-IM",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28735,15 +28687,7 @@
     {
       "entry": "DSGAI21",
       "framework_id": "owasp-samm",
-      "control_id": "O-OM",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI21",
-      "framework_id": "owasp-samm",
-      "control_id": "V-RT",
+      "control_id": "V-ST",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []

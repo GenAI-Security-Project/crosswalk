@@ -553,37 +553,27 @@
       "control_name": "Governance / Policy & Compliance",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Approved vendor list for all external data sources",
+      "notes": "Define which assistants may read screens, files and pages, and for which data classifications",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "I-SB",
-      "control_name": "Implementation / Secure Build",
+      "control_id": "D-SA",
+      "control_name": "Design / Security Architecture",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Inventory of all external data sources with security contact and last-verified date",
+      "notes": "Limit assistant access to the current task's files and pages",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "V-AA",
-      "control_name": "Verification / Architecture Assessment",
+      "control_id": "I-SD",
+      "control_name": "Implementation / Secure Deployment",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Architecture review validates all external data dependencies against policy",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-OM",
-      "control_name": "Operations / Operational Management",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Track security advisories and availability for all integrated data sources",
+      "notes": "Deploy assistants through managed configuration with enterprise DLP in the path",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1032,8 +1022,8 @@
       "ASI10",
       "ASI02",
       "ASI03",
-      "ASI07",
-      "ASI09"
+      "ASI09",
+      "ASI07"
     ],
     "dsgai_2026": [
       "DSGAI03",
@@ -1041,10 +1031,10 @@
     ],
     "llm_top10": [
       "LLM03",
-      "LLM04",
+      "LLM02",
       "LLM09",
       "LLM01",
-      "LLM02"
+      "LLM04"
     ]
   },
   "changelog": [

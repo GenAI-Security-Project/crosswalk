@@ -552,7 +552,7 @@
       "control_name": "Design / Security Requirements",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Define what categories of data may appear in model outputs",
+      "notes": "Minimum data returned per tool; response scope limitations",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -562,7 +562,7 @@
       "control_name": "Implementation / Secure Build",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Apply DLP scanning to all model outputs before delivery",
+      "notes": "Filter tool responses to minimum data required before passing to model",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -572,17 +572,7 @@
       "control_name": "Verification / Security Testing",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Automated testing for memorisation and over-retrieval of sensitive content",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-OM",
-      "control_name": "Operations / Operational Management",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Continuous monitoring of production outputs for sensitive content patterns",
+      "notes": "Automated tests verifying tool responses are scoped to minimum",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -592,7 +582,17 @@
       "control_name": "Governance / Policy & Compliance",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Documented policy on what data may be surfaced in model responses",
+      "notes": "All tools reviewed for data scope before integration",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "O-OM",
+      "control_name": "Operations / Operational Management",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Log all tool responses; alert on anomalous data volumes",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1004,8 +1004,9 @@
       "LLM03",
       "LLM04",
       "LLM10",
-      "LLM02",
-      "LLM05"
+      "LLM08",
+      "LLM05",
+      "LLM02"
     ]
   },
   "changelog": [
