@@ -700,7 +700,7 @@
       "control_name": "Human Use of NHI",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Enforce machine identity per pipeline component; log with component identity",
+      "notes": "Enforce machine identity per pipeline component and human identity for all compliance operations",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -731,16 +731,6 @@
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Minimum scope for data access credentials",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP NHI Top 10",
-      "control_id": "NHI-10",
-      "control_name": "Human Use of NHI",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Enforce human identity for all compliance operations",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

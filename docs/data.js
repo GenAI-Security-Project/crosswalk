@@ -27295,7 +27295,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Output scanning for credential patterns",
+        "notes": "Output scanning for credential patterns; audit config files for embedded credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -27305,51 +27305,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Over-Privileged NHI",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Minimum scope for retrieval service accounts",
-        "confidence": "unreviewed",
-        "reviewed_by": [],
-        "evidence_count": 0,
-        "evidence": {
-          "confirmed": [],
-          "drafted": [
-            "INC-137"
-          ]
-        }
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Scope pipeline credentials to approved data sources only",
-        "confidence": "unreviewed",
-        "reviewed_by": [],
-        "evidence_count": 0,
-        "evidence": {
-          "confirmed": [],
-          "drafted": [
-            "INC-137"
-          ]
-        }
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-2",
-        "control_name": "Secret Leakage",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Audit config files for embedded credentials",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Apply least-privilege to all data pipeline credentials",
+        "notes": "Minimum scope for retrieval and pipeline service accounts; scope pipeline credentials to approved data sources only",
         "confidence": "unreviewed",
         "reviewed_by": [],
         "evidence_count": 0,
@@ -28644,7 +28600,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Over-Privileged NHI",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions",
+        "notes": "Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions; only the authorised inference service can read model weights",
         "confidence": "unreviewed",
         "reviewed_by": [],
         "evidence_count": 0,
@@ -28684,6 +28640,16 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP NHI Top 10",
+        "control_id": "NHI-6",
+        "control_name": "Insecure Credential Storage",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Vault all model storage credentials",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
         "control_name": "Long-Lived Credentials",
         "tier": "Foundational",
@@ -28698,7 +28664,7 @@ window.CROSSWALK_DATA = [
         "control_name": "NHI Reuse",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "A distinct identity per agent and per tool integration",
+        "notes": "A distinct identity per agent, tool integration and function",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -28719,70 +28685,6 @@ window.CROSSWALK_DATA = [
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Prohibit human use of agent identities; give people their own identities",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Audit and reduce credential scope per system component",
-        "confidence": "unreviewed",
-        "reviewed_by": [],
-        "evidence_count": 0,
-        "evidence": {
-          "confirmed": [],
-          "drafted": [
-            "INC-137"
-          ]
-        }
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Rotate or replace with short-lived tokens",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-9",
-        "control_name": "NHI Reuse",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Separate credentials per function",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Minimum scope: only authorised inference service can read model weights",
-        "confidence": "unreviewed",
-        "reviewed_by": [],
-        "evidence_count": 0,
-        "evidence": {
-          "confirmed": [],
-          "drafted": [
-            "INC-137"
-          ]
-        }
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Vault all model storage credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -30957,7 +30859,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Over-Privileged NHI",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Separate read and write credentials; write requires MFA",
+        "notes": "Separate read and write credentials; write accounts require MFA",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -30967,7 +30869,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Insecure Credential Storage",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Vault all training pipeline credentials",
+        "notes": "Vault all training pipeline and corpus write credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -30983,41 +30885,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Separate read and write credentials; write accounts require MFA",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Vault all corpus write credentials",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Rotate corpus write credentials; implement short-lived write pattern",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
         "control_id": "NHI-3",
         "control_name": "Vulnerable Third-Party NHI",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Review and scope all model provider credentials",
+        "notes": "Review and reduce scope of all model provider and third-party credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -31037,37 +30909,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Vault all model provider credentials",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-3",
-        "control_name": "Vulnerable Third-Party NHI",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Review all third-party credentials; reduce to minimum",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-8",
-        "control_name": "Environment Isolation Failure",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Enforce environment isolation for third-party credentials",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-2",
-        "control_name": "Secret Leakage",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Vault all third-party data source credentials",
+        "notes": "Vault all model provider and third-party data source credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -34325,7 +34167,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Human Use of NHI",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Enforce machine identity per pipeline component; log with component identity",
+        "notes": "Enforce machine identity per pipeline component and human identity for all compliance operations",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -34356,16 +34198,6 @@ window.CROSSWALK_DATA = [
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Minimum scope for data access credentials",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-10",
-        "control_name": "Human Use of NHI",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Enforce human identity for all compliance operations",
         "confidence": "unreviewed",
         "reviewed_by": []
       },

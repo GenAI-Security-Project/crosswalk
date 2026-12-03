@@ -13,10 +13,10 @@
       "entries": 51,
       "frameworks": 27,
       "controls": 788,
-      "links": 3819,
+      "links": 3805,
       "links_by_review_status": {
         "reviewed": 328,
-        "unreviewed": 3163,
+        "unreviewed": 3149,
         "draft": 328
       }
     },
@@ -14849,30 +14849,6 @@
     {
       "entry": "DSGAI01",
       "framework_id": "owasp-nhi",
-      "control_id": "NHI-2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI01",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-5",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI01",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-5",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI01",
-      "framework_id": "owasp-nhi",
       "control_id": "NHI-5",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -15668,22 +15644,6 @@
     {
       "entry": "DSGAI02",
       "framework_id": "owasp-nhi",
-      "control_id": "NHI-5",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI02",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-5",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI02",
-      "framework_id": "owasp-nhi",
       "control_id": "NHI-6",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -15693,22 +15653,6 @@
       "entry": "DSGAI02",
       "framework_id": "owasp-nhi",
       "control_id": "NHI-7",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI02",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-7",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI02",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-9",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17190,31 +17134,7 @@
     {
       "entry": "DSGAI04",
       "framework_id": "owasp-nhi",
-      "control_id": "NHI-2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI04",
-      "framework_id": "owasp-nhi",
       "control_id": "NHI-3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI04",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI04",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-5",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17238,31 +17158,7 @@
     {
       "entry": "DSGAI04",
       "framework_id": "owasp-nhi",
-      "control_id": "NHI-6",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI04",
-      "framework_id": "owasp-nhi",
       "control_id": "NHI-7",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI04",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-7",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI04",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-8",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19380,14 +19276,6 @@
       "entry": "DSGAI07",
       "framework_id": "owasp-nhi",
       "control_id": "NHI-1",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI07",
-      "framework_id": "owasp-nhi",
-      "control_id": "NHI-10",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []

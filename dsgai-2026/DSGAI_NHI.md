@@ -113,36 +113,28 @@ that access them.
 
 Credentials appearing in model outputs (NHI-2) or over-broad service
 account access to sensitive data stores (NHI-5) enable disclosure.
-
-Pipeline credentials with broad data access enable ingestion of
-sensitive data that would be excluded with properly scoped credentials.
-
-NHI amplifies injection: a system where data channels carry injected
-content is more dangerous when the processing pipeline holds
-over-privileged credentials. The injected instruction can only
+Pipeline credentials with broad data access also let sensitive data be
+ingested that properly scoped credentials would exclude, and they set
+the blast radius of injected content: an injected instruction can only
 cause damage proportional to the credential scope of the pipeline.
 
 #### NHI mapping
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-2 Secret Leakage | Credentials embedded in model outputs or training data surface in responses | Output scanning for credential patterns |
-| NHI-5 Over-Privileged NHI | Over-broad retrieval credentials return data beyond user entitlement | Minimum scope for retrieval service accounts |
-| NHI-5 Over-Privileged NHI | Pipeline service account with access to sensitive data stores | Scope pipeline credentials to approved data sources only |
-| NHI-2 Secret Leakage | Credentials embedded in config files include sensitive data source access | Audit config files for embedded credentials |
-| NHI-5 Over-Privileged NHI | Injection blast radius limited only by credential scope | Apply least-privilege to all data pipeline credentials |
+| NHI-2 Secret Leakage | Credentials embedded in model outputs, training data or config files surface in responses or expose sensitive data sources | Output scanning for credential patterns; audit config files for embedded credentials |
+| NHI-5 Over-Privileged NHI | Over-broad retrieval and pipeline credentials return or ingest data beyond user entitlement and approved sources, and set the blast radius of injected instructions | Minimum scope for retrieval and pipeline service accounts; scope pipeline credentials to approved data sources only |
 | NHI-7 Long-Lived Credentials | Injected actions can use pipeline tokens for extended period | Short-lived tokens for all data pipeline service accounts |
 
 **Mitigations:**
 
-- NHI-2: automated credential pattern detection in output pipeline
-- NHI-5: per-user retrieval credentials or query-scoped access only
-- Secret scanning in all data sources that feed the model
-- NHI-5: pipeline credentials scoped to approved training data sources only
-- NHI-2: automated secret scanning of all pipeline config files
-- Document and justify every data source in training pipeline
-- NHI-5: audit and reduce scope of all data pipeline credentials
+- NHI-2: automated credential pattern detection in output pipeline; automated secret scanning of all pipeline config files
+- NHI-5: per-user retrieval credentials or query-scoped access only;
+  pipeline credentials scoped to approved training data sources; audit
+  and reduce scope of all data pipeline credentials
 - NHI-7: automate rotation of all pipeline service account credentials
+- Secret scanning in all data sources that feed the model
+- Document and justify every data source in training pipeline
 - Minimum scope per data channel: read-only credentials for data consumption
 
 ---
@@ -150,54 +142,43 @@ cause damage proportional to the credential scope of the pipeline.
 ### DSGAI02 — Agent Identity & Credential Exposure
 
 This is the entry where the NHI Top 10 applies most directly: agents,
-tools and pipelines are non-human identities. Exposure comes from
-over-scoped agent tokens, credentials passed through prompts, tools or
-memory, identities shared across agents, and agents that call downstream
-systems with their own identity instead of the identity of the user who
-delegated the task. In that last case, the downstream system authorizes
-the agent rather than the user, so the user can reach data they are not
-entitled to.
-
-Data access scope is a direct function of credential scope. This
-entry is the DSGAI expression of NHI-5 — it describes what happens
-when NHI-5 is not remediated.
-
-Model weight storage credentials determine who can exfiltrate
-proprietary models. NHI-5 and NHI-6 are the direct enabling
-conditions for weight theft.
+tools, pipelines and model services are non-human identities, and data
+access scope is a direct function of credential scope. Exposure comes
+from over-scoped agent and service tokens, credentials passed through
+prompts, tools or memory, identities shared across agents or functions,
+and agents that call downstream systems with their own identity instead
+of the identity of the user who delegated the task. In that last case,
+the downstream system authorizes the agent rather than the user, so the
+user can reach data they are not entitled to. The same credential
+failures on model weight storage (NHI-5, NHI-6) determine who can
+exfiltrate proprietary models.
 
 #### NHI mapping
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Agent tokens carry broader scope than any single task needs; downstream calls are authorized against the agent, not the delegating user | Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions |
+| NHI-5 Over-Privileged NHI | Agent tokens and GenAI service accounts carry broader scope than the task or declared function needs; delegated calls are authorized against the agent, not the user; model storage accounts can be read from unexpected paths | Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions; only the authorised inference service can read model weights |
 | NHI-4 Insecure Authentication | Agent-facing endpoints and proxies accept requests without authenticating the caller, so any client can use the credential they hold | Authenticate every caller of an agent, tool server or proxy; do not rely on network position |
 | NHI-2 Secret Leakage | Agent credentials appear in prompts, tool payloads, memory stores or logs | Keep credentials out of model context; inject them at the tool boundary |
-| NHI-7 Long-Lived Credentials | Long-lived agent API keys remain valid after the task or session ends | Issue short-lived, task-bound tokens |
-| NHI-9 NHI Reuse | One identity shared by several agents or tools removes per-agent attribution and containment | A distinct identity per agent and per tool integration |
+| NHI-6 Insecure Credential Storage | Model storage credentials in plaintext config | Vault all model storage credentials |
+| NHI-7 Long-Lived Credentials | Long-lived agent keys and data access credentials stay valid after the task or session ends | Issue short-lived, task-bound tokens |
+| NHI-9 NHI Reuse | One identity shared by several agents, tools or GenAI system functions removes attribution and containment | A distinct identity per agent, tool integration and function |
 | NHI-1 Improper Offboarding | Retired agents and integrations keep working credentials | Revoke credentials when an agent, tool or integration is decommissioned |
 | NHI-10 Human Use of NHI | People use agent or service credentials directly, so actions cannot be attributed | Prohibit human use of agent identities; give people their own identities |
-| NHI-5 Over-Privileged NHI | GenAI system service account has access to more data than declared function requires | Audit and reduce credential scope per system component |
-| NHI-7 Long-Lived Credentials | Long-lived credentials maintain excessive access indefinitely | Rotate or replace with short-lived tokens |
-| NHI-9 NHI Reuse | Same data access credential used across multiple GenAI system functions | Separate credentials per function |
-| NHI-5 Over-Privileged NHI | Model storage service account with read access from unexpected paths | Minimum scope: only authorised inference service can read model weights |
-| NHI-6 Insecure Credential Storage | Model storage credentials in plaintext config | Vault all model storage credentials |
 
 **Mitigations:**
 
-- NHI-5: bound delegated access by the delegating user's permissions as well as the agent's
+- NHI-5: bound delegated access by the delegating user's permissions as
+  well as the agent's; audit all GenAI system data access credentials
+  and reduce to minimum; restrict model weight read access to the
+  authorised inference service identity
 - NHI-4: authenticate every caller of agent endpoints, tool servers and proxies
 - NHI-2: no credentials in prompts, tool arguments, memory or logs
-- NHI-7: short-lived, task-scoped tokens issued just in time
-- NHI-9: one identity per agent and per tool, so a compromise is contained and attributable
-- NHI-1: credential revocation is part of agent and integration decommissioning
-- NHI-5: audit all GenAI system data access credentials; reduce to minimum
-- NHI-7: JIT short-lived tokens for data access (see RECIPES.md)
-- NHI-9: separate credential per GenAI system component
-- Quarterly data access credential review
-- NHI-5: model weight read access restricted to authorised inference service identity only
 - NHI-6: vault all model storage access credentials
-- Alert on any model weight access from unexpected service identity
+- NHI-7: JIT short-lived, task-scoped tokens (see RECIPES.md)
+- NHI-9: one identity per agent, tool and GenAI system component, so a compromise is contained and attributable
+- NHI-1: credential revocation is part of agent and integration decommissioning
+- Quarterly data access credential review; alert on model weight access from an unexpected service identity
 
 ---
 
@@ -226,55 +207,33 @@ leave without visibility.
 
 ### DSGAI04 — Data, Model & Artifact Poisoning
 
-Credential access is the attack path for training data poisoning.
-Without write credentials to training data stores, external poisoning
-is not possible. NHI-5 and NHI-6 are the enabling conditions.
-
-Corpus manipulation requires
-write access to the corpus store. Without write credentials, most
-corpus manipulation attacks are not possible. NHI-5/NHI-6/NHI-7
-are the enabling conditions.
-
-Model provider credentials, model registry tokens, and ML framework
-access are third-party NHIs with security implications if compromised.
-
-Third-party data source credentials are NHI-3 by definition —
-external credentials held by the organisation on behalf of a
-third-party relationship, often with excessive scope.
+Credential access is the attack path for poisoning. Without write
+credentials to training data and corpus stores, most external poisoning
+and corpus manipulation is not possible; NHI-5, NHI-6 and NHI-7 are the
+enabling conditions. Model provider credentials, model registry tokens
+and third-party data source keys are third-party NHIs (NHI-3), often
+held with excessive scope on behalf of an external relationship.
 
 #### NHI mapping
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Write access to training data stores enables poisoning | Separate read and write credentials; write requires MFA |
-| NHI-6 Insecure Credential Storage | Training pipeline credentials in plaintext config | Vault all training pipeline credentials |
-| NHI-7 Long-Lived Credentials | Long-lived write credentials create persistent poisoning window | Short-lived write tokens; rotate frequently |
-| NHI-5 Over-Privileged NHI | Corpus write access held by service accounts that do not need it | Separate read and write credentials; write accounts require MFA |
-| NHI-6 Insecure Credential Storage | Corpus write credentials in plaintext config | Vault all corpus write credentials |
-| NHI-7 Long-Lived Credentials | Long-lived corpus write credentials persist beyond need | Rotate corpus write credentials; implement short-lived write pattern |
-| NHI-3 Vulnerable Third-Party NHI | Model provider API keys with excessive access to model versions | Review and scope all model provider credentials |
-| NHI-8 Environment Isolation Failure | Same model registry token used across dev/staging/production | Separate credentials per environment |
-| NHI-2 Secret Leakage | Model provider credentials in pipeline config | Vault all model provider credentials |
-| NHI-3 Vulnerable Third-Party NHI | Third-party data source API keys with excessive scope | Review all third-party credentials; reduce to minimum |
-| NHI-8 Environment Isolation Failure | Third-party development credentials used in production | Enforce environment isolation for third-party credentials |
-| NHI-2 Secret Leakage | Third-party credentials embedded in shared config | Vault all third-party data source credentials |
+| NHI-5 Over-Privileged NHI | Write access to training data and corpus stores is held by service accounts that do not need it | Separate read and write credentials; write accounts require MFA |
+| NHI-6 Insecure Credential Storage | Training pipeline and corpus write credentials in plaintext config | Vault all training pipeline and corpus write credentials |
+| NHI-7 Long-Lived Credentials | Long-lived write credentials create a persistent poisoning window | Short-lived write tokens; rotate frequently |
+| NHI-3 Vulnerable Third-Party NHI | Model provider and third-party data source API keys with excessive scope | Review and reduce scope of all model provider and third-party credentials |
+| NHI-8 Environment Isolation Failure | The same model registry or third-party credentials are used across dev, staging and production | Separate credentials per environment |
+| NHI-2 Secret Leakage | Model provider and third-party credentials in pipeline or shared config | Vault all model provider and third-party data source credentials |
 
 **Mitigations:**
 
-- NHI-5: read-only credentials for data consumption; separate write credentials with MFA
-- NHI-6: vault all training pipeline credentials; no plaintext in config
-- NHI-7: automated rotation for all training data write credentials
-- Audit who has current write access to training data stores
-- NHI-5: read-only credentials for inference-time corpus access; write credentials separate and MFA-protected
-- NHI-6: vault all corpus write credentials; no plaintext in deployment config
-- NHI-7: automated rotation for all corpus write credentials
-- Audit who holds current corpus write credentials; remove any unnecessary access
-- NHI-3: assess and reduce scope of all model provider credentials
-- NHI-8: separate credentials per environment and model version
-- NHI-2: vault all model supply chain credentials; automated secret scanning
-- NHI-3: review and reduce scope of all third-party data source credentials
-- NHI-8: separate third-party credentials per environment
-- NHI-2: vault all third-party credentials; automated secret scanning in config
+- NHI-5: read-only credentials for training-time and inference-time data access; write credentials separate and MFA-protected
+- NHI-6: vault all training pipeline and corpus write credentials; no plaintext in config
+- NHI-7: automated rotation for all training data and corpus write credentials
+- NHI-3: assess and reduce scope of all model provider and third-party data source credentials
+- NHI-8: separate credentials per environment, model version and third-party source
+- NHI-2: vault all model supply chain and third-party credentials; automated secret scanning in config
+- Audit who holds current write access to training data and corpus stores; remove any unnecessary access
 
 ---
 
@@ -325,31 +284,29 @@ Third-party tool credentials (NHI-3) and shared tool credentials
 
 ### DSGAI07 — Data Governance, Lifecycle & Classification for AI Systems
 
-Provenance and lineage records require attribution — knowing which
-identity ingested or transformed which data. NHI-10 destroys this
-attribution. NHI-1 (improper offboarding) leaves orphaned identities
-in lineage records.
-
-Retention and deletion operations require appropriate credentials.
-NHI-10 (human use of machine credentials) destroys the attribution
-needed to prove compliance with deletion obligations.
+Provenance, lineage, retention and deletion records all require
+attribution: knowing which identity ingested, transformed or deleted
+which data. NHI-10 (human use of machine credentials) destroys this
+attribution, including the attribution needed to prove compliance with
+deletion obligations. NHI-1 (improper offboarding) leaves orphaned
+identities in lineage records.
 
 #### NHI mapping
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-10 Human Use of NHI | Machine credentials used for ingestion operations — no individual attribution | Enforce machine identity per pipeline component; log with component identity |
+| NHI-10 Human Use of NHI | Machine credentials used for ingestion, and humans using machine credentials for deletion, leave no individual attribution or audit trail | Enforce machine identity per pipeline component and human identity for all compliance operations |
 | NHI-1 Improper Offboarding | Decommissioned pipeline identities remain in lineage records | Timely offboarding of pipeline NHIs |
 | NHI-2 Secret Leakage | Lineage system credentials leaked — provenance records can be tampered | Protect lineage system credentials |
 | NHI-5 Over-Privileged NHI | Service account with access to retained data beyond declared function | Minimum scope for data access credentials |
-| NHI-10 Human Use of NHI | Humans using machine credentials for data deletion — no audit trail | Enforce human identity for all compliance operations |
 
 **Mitigations:**
 
-- NHI-10: each pipeline stage has its own machine identity — lineage records include identity
+- NHI-10: each pipeline stage has its own machine identity and lineage
+  records include it; all compliance operations (deletion, access
+  review) require human identity, not machine credential
 - NHI-1: automated offboarding triggers when pipeline components are decommissioned
 - NHI-2: protect lineage and audit system credentials as high-sensitivity NHI
-- NHI-10: all compliance operations (deletion, access review) require human identity, not machine credential
 - NHI-5: data access credentials scoped to minimum required for each retention period
 - Audit trail of all deletion operations with human attribution
 
@@ -685,7 +642,7 @@ those sources decide who can change what the model treats as reliable.
 | Version | Date | Change |
 |---|---|---|
 | 1.0.0 | 2026-03-27 | Initial release — full mapping DSGAI01–DSGAI21 to NHI Top 10 |
-| 1.1.0 | 2026-11-27 | Aligned headings with the DSGAI 2026 v1.0 taxonomy ([#444](https://github.com/GenAI-Security-Project/crosswalk/issues/444)): moved existing sections to the entries they address, added sections for DSGAI03, DSGAI09, DSGAI10, DSGAI12, DSGAI16, DSGAI18, DSGAI19 and DSGAI21 and new rows for DSGAI02, removed the section with no 2026 counterpart (Guardrail Circumvention) |
+| 1.1.0 | 2026-11-27 | Aligned headings with the DSGAI 2026 v1.0 taxonomy ([#444](https://github.com/GenAI-Security-Project/crosswalk/issues/444)): moved existing sections to the entries they address, added sections for DSGAI03, DSGAI09, DSGAI10, DSGAI12, DSGAI16, DSGAI18, DSGAI19 and DSGAI21 and new rows for DSGAI02, removed the section with no 2026 counterpart (Guardrail Circumvention), and merged repeated controls within an entry into one row |
 
 ---
 

@@ -32613,7 +32613,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Enforce machine identity per pipeline component; log with component identity"
+        "notes": "Enforce machine identity per pipeline component and human identity for all compliance operations"
       },
       {
         "id": "DSGAI08",
@@ -32737,7 +32737,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Output scanning for credential patterns"
+        "notes": "Output scanning for credential patterns; audit config files for embedded credentials"
       },
       {
         "id": "DSGAI02",
@@ -32764,7 +32764,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Vault all model provider credentials"
+        "notes": "Vault all model provider and third-party data source credentials"
       },
       {
         "id": "DSGAI07",
@@ -32870,7 +32870,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Review and scope all model provider credentials"
+        "notes": "Review and reduce scope of all model provider and third-party credentials"
       },
       {
         "id": "DSGAI06",
@@ -33100,7 +33100,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Minimum scope for retrieval service accounts"
+        "notes": "Minimum scope for retrieval and pipeline service accounts; scope pipeline credentials to approved data sources only"
       },
       {
         "id": "DSGAI02",
@@ -33109,7 +33109,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions"
+        "notes": "Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions; only the authorised inference service can read model weights"
       },
       {
         "id": "DSGAI04",
@@ -33118,7 +33118,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Separate read and write credentials; write requires MFA"
+        "notes": "Separate read and write credentials; write accounts require MFA"
       },
       {
         "id": "DSGAI05",
@@ -33305,7 +33305,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Vault all training pipeline credentials"
+        "notes": "Vault all training pipeline and corpus write credentials"
       },
       {
         "id": "DSGAI11",
@@ -33596,7 +33596,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "A distinct identity per agent and per tool integration"
+        "notes": "A distinct identity per agent, tool integration and function"
       },
       {
         "id": "DSGAI05",
