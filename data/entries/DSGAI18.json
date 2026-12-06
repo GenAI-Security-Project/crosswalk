@@ -326,26 +326,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.4",
-      "control_name": "Data confidentiality",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Retention of OT data beyond required period is a confidentiality risk",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Data retention as OT risk scenario",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "PR.DS-01",
       "control_name": "Data Security",

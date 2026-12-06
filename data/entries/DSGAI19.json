@@ -348,36 +348,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.6",
-      "control_name": "Availability risks",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "OT GenAI pipeline failure as availability risk",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Cascade failure scenarios in OT risk register",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.2",
-      "control_name": "Security controls",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Circuit breakers between OT data pipeline layers",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "GV.SC-01",
       "control_name": "Supply Chain Risk Management",

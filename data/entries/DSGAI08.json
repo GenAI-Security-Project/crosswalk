@@ -360,31 +360,21 @@
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.4",
-      "control_name": "Data confidentiality",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "OT data in retrieval corpora requires access control",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
       "control_id": "§6.2",
       "control_name": "Risk assessment",
-      "tier": "Hardening",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Entitlement leakage in OT data retrieval",
+      "notes": "Regulatory compliance as OT risk scenario",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.3",
-      "control_name": "Network monitoring",
-      "tier": "Hardening",
+      "control_id": "§8.2",
+      "control_name": "OT security programme",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Monitor retrieval patterns for unauthorised OT data access",
+      "notes": "Compliance programme for OT GenAI deployments",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

@@ -380,36 +380,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.4",
-      "control_name": "Data confidentiality",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "OT data confidentiality requirements apply to training data",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Assess sensitivity of OT data in training sets",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.3",
-      "control_name": "Network monitoring",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Monitor for unexpected exfiltration of OT training data",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "GV.OC-01",
       "control_name": "Organisational Context",

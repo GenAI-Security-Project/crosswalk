@@ -358,36 +358,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.3",
-      "control_name": "ICS vulnerabilities — data integrity",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Corpus manipulation directly threatens OT operational integrity",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "OT corpus manipulation must be in risk register as critical scenario",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.2",
-      "control_name": "Security controls",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Write authentication on all OT corpus stores",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "PR.DS-01",
       "control_name": "Data Security",

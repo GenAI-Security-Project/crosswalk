@@ -369,31 +369,31 @@
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.3",
-      "control_name": "ICS vulnerabilities",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Excessive OT data access is a documented vulnerability",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
       "control_id": "§6.2",
       "control_name": "Risk assessment",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Data access scope in OT risk assessment",
+      "notes": "Provenance as OT data quality and audit risk; Data retention as OT risk scenario",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.1",
-      "control_name": "Secure architecture",
+      "control_id": "§8.2",
+      "control_name": "OT security programme",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Least privilege enforced at OT data boundary",
+      "notes": "Data lineage as OT governance requirement",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-82 Rev 3",
+      "control_id": "§5.4",
+      "control_name": "Data confidentiality",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Retention of OT data beyond required period is a confidentiality risk",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
