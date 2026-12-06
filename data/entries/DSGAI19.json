@@ -539,51 +539,31 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-SA",
-      "control_name": "Design / Security Architecture",
-      "tier": "Hardening",
+      "control_id": "D-SR",
+      "control_name": "Design / Security Requirements",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Design circuit breakers and isolation boundaries between data pipeline stages",
+      "notes": "Contractual limits on data exposure, retention and reuse for labeling vendors",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "O-IM",
-      "control_name": "Operations / Incident Management",
-      "tier": "Hardening",
+      "control_id": "G-PC",
+      "control_name": "Governance / Policy & Compliance",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Detect correlated failures across pipeline stages; alert before full cascade",
+      "notes": "Redact or pseudonymise data before it reaches annotators",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "O-EM",
-      "control_name": "Operations / Environment Management",
-      "tier": "Hardening",
+      "control_id": "O-OM",
+      "control_name": "Operations / Operational Management",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Continuous health checks across all pipeline components",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "V-AA",
-      "control_name": "Verification / Architecture Assessment",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Verify blast radius containment design before deployment",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-IM",
-      "control_name": "Operations / Incident Management",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Documented runbook for data pipeline cascade scenarios",
+      "notes": "Remove labeling data and access when a project ends",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -974,8 +954,8 @@
       "LLM10"
     ],
     "agentic_top10": [
-      "ASI10",
-      "ASI04"
+      "ASI04",
+      "ASI10"
     ]
   },
   "changelog": [
