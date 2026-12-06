@@ -370,10 +370,10 @@
     {
       "framework": "NIST SP 800-82 Rev 3",
       "control_id": "§5.4",
-      "control_name": "Data confidentiality",
-      "tier": "Hardening",
+      "control_name": "OT data confidentiality",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "OT-trained model weights are sensitive OT intellectual property",
+      "notes": "Inference inputs are OT data and require protection",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -381,9 +381,9 @@
       "framework": "NIST SP 800-82 Rev 3",
       "control_id": "§6.2",
       "control_name": "Risk assessment",
-      "tier": "Hardening",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Model theft as OT IP theft scenario",
+      "notes": "Inference data exposure in OT risk assessment",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -391,9 +391,9 @@
       "framework": "NIST SP 800-82 Rev 3",
       "control_id": "§7.3",
       "control_name": "Network monitoring",
-      "tier": "Hardening",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Monitor model storage access patterns",
+      "notes": "Monitor inference data leaving OT boundary",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

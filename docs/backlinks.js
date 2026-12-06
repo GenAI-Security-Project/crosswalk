@@ -24645,67 +24645,31 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Inadequate human oversight cited as OT vulnerability category"
       },
       {
-        "id": "DSGAI01",
-        "name": "Sensitive Data Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Injection via OT data feeds is a documented attack vector"
-      },
-      {
         "id": "DSGAI02",
         "name": "Agent Identity and Credential Exposure",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Data integrity in OT — training data is OT data"
+        "notes": "Excessive OT data access is a documented vulnerability"
       },
       {
         "id": "DSGAI04",
         "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Pipeline integrity is a core OT security requirement"
+        "notes": "Data integrity in OT — training data is OT data; Corpus manipulation directly threatens OT operational integrity"
       },
       {
         "id": "DSGAI05",
         "name": "Data Integrity and Validation Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Safety system bypass in OT"
-      },
-      {
-        "id": "DSGAI07",
-        "name": "Data Governance and Lifecycle",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Excessive OT data access is a documented vulnerability"
-      },
-      {
-        "id": "DSGAI09",
-        "name": "Multimodal Cross-Channel Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Corpus manipulation directly threatens OT operational integrity"
-      },
-      {
-        "id": "DSGAI10",
-        "name": "Synthetic Data and Anonymization Pitfalls",
-        "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "In-context manipulation of OT decision support"
+        "notes": "Pipeline integrity is a core OT security requirement"
       },
       {
         "id": "DSGAI11",
@@ -24715,6 +24679,15 @@ window.CROSSWALK_BACKLINKS = [
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Persistent compromise of OT decision support"
+      },
+      {
+        "id": "DSGAI21",
+        "name": "Disinformation via Data Poisoning",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "In-context manipulation of OT decision support; Injection via OT data feeds is a documented attack vector"
       }
     ]
   },
@@ -24751,26 +24724,35 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "OT data exfiltration via compromised automation"
       },
       {
-        "id": "DSGAI03",
-        "name": "Shadow AI and Unsanctioned Data Flows",
+        "id": "DSGAI01",
+        "name": "Sensitive Data Leakage",
+        "source_list": "DSGAI-2026",
+        "severity": "Critical",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "OT data must not be disclosed without authorisation; OT data confidentiality requirements apply to training data"
+      },
+      {
+        "id": "DSGAI02",
+        "name": "Agent Identity and Credential Exposure",
+        "source_list": "DSGAI-2026",
+        "severity": "Critical",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "OT-trained model weights are sensitive OT intellectual property"
+      },
+      {
+        "id": "DSGAI07",
+        "name": "Data Governance and Lifecycle",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "OT data confidentiality requirements apply to training data"
+        "notes": "Retention of OT data beyond required period is a confidentiality risk"
       },
       {
-        "id": "DSGAI06",
-        "name": "Tool Plugin and Agent Data Exchange",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "OT data must not be disclosed without authorisation"
-      },
-      {
-        "id": "DSGAI08",
-        "name": "Non-Compliance and Regulatory Violations",
+        "id": "DSGAI13",
+        "name": "Vector Store Platform Security",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Hardening",
@@ -24778,26 +24760,8 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "OT data in retrieval corpora requires access control"
       },
       {
-        "id": "DSGAI12",
-        "name": "Unsafe Natural Language Data Gateways",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "OT knowledge encoded in models requires protection"
-      },
-      {
         "id": "DSGAI14",
         "name": "Excessive Telemetry and Monitoring Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "OT-trained model weights are sensitive OT intellectual property"
-      },
-      {
-        "id": "DSGAI15",
-        "name": "Over-Broad Context Windows",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -24805,13 +24769,13 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Inference inputs are OT data and require protection"
       },
       {
-        "id": "DSGAI18",
-        "name": "Inference and Data Reconstruction",
+        "id": "DSGAI20",
+        "name": "Model Exfiltration and IP Replication",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Retention of OT data beyond required period is a confidentiality risk"
+        "notes": "OT knowledge encoded in models requires protection"
       }
     ]
   },
@@ -24848,31 +24812,22 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Expanded to include agentic AI components"
       },
       {
-        "id": "DSGAI13",
-        "name": "Vector Store Platform Security",
+        "id": "DSGAI04",
+        "name": "Data Model and Artifact Poisoning",
+        "source_list": "DSGAI-2026",
+        "severity": "Critical",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Model components are supply chain assets in OT; Third-party data in OT context"
+      },
+      {
+        "id": "DSGAI06",
+        "name": "Tool Plugin and Agent Data Exchange",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Third-party OT tool data leakage"
-      },
-      {
-        "id": "DSGAI16",
-        "name": "Endpoint and Browser Overreach",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Third-party data in OT context"
-      },
-      {
-        "id": "DSGAI17",
-        "name": "Data Availability and Resilience Failures",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Model components are supply chain assets in OT"
       }
     ]
   },
@@ -24900,10 +24855,10 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Cascading failure across OT components"
       },
       {
-        "id": "DSGAI19",
-        "name": "Human-in-Loop and Labeler Overexposure",
+        "id": "DSGAI17",
+        "name": "Data Availability and Resilience Failures",
         "source_list": "DSGAI-2026",
-        "severity": "Medium",
+        "severity": "High",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "OT GenAI pipeline failure as availability risk"
@@ -25057,52 +25012,34 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Assess injection risk at every OT data ingestion point"
+        "notes": "Assess disclosure risk for each OT data type in GenAI outputs; Assess sensitivity of OT data in training sets"
       },
       {
         "id": "DSGAI02",
         "name": "Agent Identity and Credential Exposure",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Assess training data integrity as OT risk"
-      },
-      {
-        "id": "DSGAI03",
-        "name": "Shadow AI and Unsanctioned Data Flows",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Assess sensitivity of OT data in training sets"
+        "notes": "Data access scope in OT risk assessment; Model theft as OT IP theft scenario"
       },
       {
         "id": "DSGAI04",
         "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Data pipeline security in OT risk assessment"
+        "notes": "Assess training data integrity as OT risk; OT corpus manipulation must be in risk register as critical scenario"
       },
       {
         "id": "DSGAI05",
         "name": "Data Integrity and Validation Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Guardrail bypass must be in OT risk register"
-      },
-      {
-        "id": "DSGAI06",
-        "name": "Tool Plugin and Agent Data Exchange",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Assess disclosure risk for each OT data type in GenAI outputs"
+        "notes": "Data pipeline security in OT risk assessment"
       },
       {
         "id": "DSGAI07",
@@ -25111,34 +25048,16 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Data access scope in OT risk assessment"
+        "notes": "Provenance as OT data quality and audit risk; Data retention as OT risk scenario"
       },
       {
         "id": "DSGAI08",
         "name": "Non-Compliance and Regulatory Violations",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
-        "notes": "Entitlement leakage in OT data retrieval"
-      },
-      {
-        "id": "DSGAI09",
-        "name": "Multimodal Cross-Channel Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "OT corpus manipulation must be in risk register as critical scenario"
-      },
-      {
-        "id": "DSGAI10",
-        "name": "Synthetic Data and Anonymization Pitfalls",
-        "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Context poisoning risk for OT data feeds"
+        "notes": "Regulatory compliance as OT risk scenario"
       },
       {
         "id": "DSGAI11",
@@ -25150,26 +25069,17 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Session persistence as OT risk scenario"
       },
       {
-        "id": "DSGAI12",
-        "name": "Unsafe Natural Language Data Gateways",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Model extraction as OT intelligence gathering vector"
-      },
-      {
-        "id": "DSGAI14",
-        "name": "Excessive Telemetry and Monitoring Leakage",
+        "id": "DSGAI13",
+        "name": "Vector Store Platform Security",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Model theft as OT IP theft scenario"
+        "notes": "Entitlement leakage in OT data retrieval"
       },
       {
-        "id": "DSGAI15",
-        "name": "Over-Broad Context Windows",
+        "id": "DSGAI14",
+        "name": "Excessive Telemetry and Monitoring Leakage",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -25177,19 +25087,10 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Inference data exposure in OT risk assessment"
       },
       {
-        "id": "DSGAI18",
-        "name": "Inference and Data Reconstruction",
+        "id": "DSGAI17",
+        "name": "Data Availability and Resilience Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Data retention as OT risk scenario"
-      },
-      {
-        "id": "DSGAI19",
-        "name": "Human-in-Loop and Labeler Overexposure",
-        "source_list": "DSGAI-2026",
-        "severity": "Medium",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Cascade failure scenarios in OT risk register"
@@ -25199,18 +25100,18 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Model Exfiltration and IP Replication",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Regulatory compliance as OT risk scenario"
+        "notes": "Model extraction as OT intelligence gathering vector"
       },
       {
         "id": "DSGAI21",
         "name": "Disinformation via Data Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Foundational",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Provenance as OT data quality and audit risk"
+        "notes": "Context poisoning risk for OT data feeds; Assess injection risk at every OT data ingestion point"
       }
     ]
   },
@@ -25247,31 +25148,22 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "SBOM and vendor assessment for agentic stack"
       },
       {
-        "id": "DSGAI13",
-        "name": "Vector Store Platform Security",
+        "id": "DSGAI04",
+        "name": "Data Model and Artifact Poisoning",
+        "source_list": "DSGAI-2026",
+        "severity": "Critical",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Model provenance for OT deployments; Data source assessment for OT GenAI"
+      },
+      {
+        "id": "DSGAI06",
+        "name": "Tool Plugin and Agent Data Exchange",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Tool data scope in OT security assessment"
-      },
-      {
-        "id": "DSGAI16",
-        "name": "Endpoint and Browser Overreach",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Data source assessment for OT GenAI"
-      },
-      {
-        "id": "DSGAI17",
-        "name": "Data Availability and Resilience Failures",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Model provenance for OT deployments"
       }
     ]
   },
@@ -25308,19 +25200,10 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Mandatory: safety function must be independent of AI decision layer"
       },
       {
-        "id": "DSGAI05",
-        "name": "Data Integrity and Validation Failures",
+        "id": "DSGAI02",
+        "name": "Agent Identity and Credential Exposure",
         "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "GenAI guardrails must be independent of model inference layer"
-      },
-      {
-        "id": "DSGAI07",
-        "name": "Data Governance and Lifecycle",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Least privilege enforced at OT data boundary"
@@ -25396,49 +25279,40 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Circuit breakers between OT automation layers"
       },
       {
-        "id": "DSGAI01",
-        "name": "Sensitive Data Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Input validation mandatory at OT data boundary"
-      },
-      {
-        "id": "DSGAI02",
-        "name": "Agent Identity and Credential Exposure",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Integrity verification on all OT data used for training"
-      },
-      {
         "id": "DSGAI04",
         "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Integrity verification on all OT data used for training; Write authentication on all OT corpus stores"
+      },
+      {
+        "id": "DSGAI05",
+        "name": "Data Integrity and Validation Failures",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Authenticated, integrity-verified data flows across zone boundaries"
       },
       {
-        "id": "DSGAI09",
-        "name": "Multimodal Cross-Channel Leakage",
+        "id": "DSGAI17",
+        "name": "Data Availability and Resilience Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Write authentication on all OT corpus stores"
+        "notes": "Circuit breakers between OT data pipeline layers"
       },
       {
-        "id": "DSGAI19",
-        "name": "Human-in-Loop and Labeler Overexposure",
+        "id": "DSGAI21",
+        "name": "Disinformation via Data Poisoning",
         "source_list": "DSGAI-2026",
-        "severity": "Medium",
+        "severity": "High",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Circuit breakers between OT data pipeline layers"
+        "notes": "Input validation mandatory at OT data boundary"
       }
     ]
   },
@@ -25475,13 +25349,22 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Monitor all outbound data from OT zone"
       },
       {
-        "id": "DSGAI03",
-        "name": "Shadow AI and Unsanctioned Data Flows",
+        "id": "DSGAI01",
+        "name": "Sensitive Data Leakage",
         "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Monitor for unexpected exfiltration of OT training data"
+        "notes": "Monitor outputs for OT data disclosure patterns; Monitor for unexpected exfiltration of OT training data"
+      },
+      {
+        "id": "DSGAI02",
+        "name": "Agent Identity and Credential Exposure",
+        "source_list": "DSGAI-2026",
+        "severity": "Critical",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Monitor model storage access patterns"
       },
       {
         "id": "DSGAI06",
@@ -25490,11 +25373,11 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Monitor outputs for OT data disclosure patterns"
+        "notes": "Monitor OT tool data flows"
       },
       {
-        "id": "DSGAI08",
-        "name": "Non-Compliance and Regulatory Violations",
+        "id": "DSGAI13",
+        "name": "Vector Store Platform Security",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Hardening",
@@ -25502,40 +25385,22 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Monitor retrieval patterns for unauthorised OT data access"
       },
       {
-        "id": "DSGAI12",
-        "name": "Unsafe Natural Language Data Gateways",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Monitor for systematic extraction query patterns"
-      },
-      {
-        "id": "DSGAI13",
-        "name": "Vector Store Platform Security",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Monitor OT tool data flows"
-      },
-      {
         "id": "DSGAI14",
         "name": "Excessive Telemetry and Monitoring Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Monitor model storage access patterns"
-      },
-      {
-        "id": "DSGAI15",
-        "name": "Over-Broad Context Windows",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Monitor inference data leaving OT boundary"
+      },
+      {
+        "id": "DSGAI20",
+        "name": "Model Exfiltration and IP Replication",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Monitor for systematic extraction query patterns"
       }
     ]
   },
@@ -25563,22 +25428,22 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Governance policy for autonomous OT systems"
       },
       {
-        "id": "DSGAI20",
-        "name": "Model Exfiltration and IP Replication",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Compliance programme for OT GenAI deployments"
-      },
-      {
-        "id": "DSGAI21",
-        "name": "Disinformation via Data Poisoning",
+        "id": "DSGAI07",
+        "name": "Data Governance and Lifecycle",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Data lineage as OT governance requirement"
+      },
+      {
+        "id": "DSGAI08",
+        "name": "Non-Compliance and Regulatory Violations",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Compliance programme for OT GenAI deployments"
       }
     ]
   },
@@ -25615,22 +25480,13 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Formal vendor programme for OT agent components"
       },
       {
-        "id": "DSGAI16",
-        "name": "Endpoint and Browser Overreach",
+        "id": "DSGAI04",
+        "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
+        "severity": "Critical",
+        "tier": "Hardening",
         "scope": "Both",
-        "notes": "Vendor programme for OT data suppliers"
-      },
-      {
-        "id": "DSGAI17",
-        "name": "Data Availability and Resilience Failures",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Vendor assessment for model providers"
+        "notes": "Vendor assessment for model providers; Vendor programme for OT data suppliers"
       }
     ]
   },

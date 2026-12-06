@@ -396,36 +396,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.4",
-      "control_name": "Data confidentiality",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "OT knowledge encoded in models requires protection",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Model extraction as OT intelligence gathering vector",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.3",
-      "control_name": "Network monitoring",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Monitor for systematic extraction query patterns",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "PR.AA-05",
       "control_name": "Identity Management, Authentication & Access Control",
