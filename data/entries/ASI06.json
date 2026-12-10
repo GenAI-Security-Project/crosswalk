@@ -1136,6 +1136,11 @@
       "name": "AgentThreatBench (Inspect Evals)",
       "url": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agent_threat_bench",
       "type": "open-source"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

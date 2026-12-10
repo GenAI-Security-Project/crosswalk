@@ -981,6 +981,11 @@
       "name": "Collibra",
       "type": "commercial",
       "url": "https://www.collibra.com"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

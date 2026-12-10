@@ -1052,6 +1052,11 @@
       "name": "Inspect AI",
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
       "type": "open-source"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://neuraltrust.ai/ai-gateway",
+      "type": "open-source"
     }
   ],
   "incidents": [

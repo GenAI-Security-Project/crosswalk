@@ -1122,6 +1122,11 @@
       "name": "Agentic Security",
       "url": "https://github.com/msoedov/agentic_security",
       "type": "open-source"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://neuraltrust.ai/ai-gateway",
+      "type": "open-source"
     }
   ],
   "incidents": [

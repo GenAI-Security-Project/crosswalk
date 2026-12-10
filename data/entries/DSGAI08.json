@@ -967,6 +967,11 @@
       "name": "AWS Macie / Azure Purview",
       "type": "commercial",
       "url": "https://aws.amazon.com/macie/"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

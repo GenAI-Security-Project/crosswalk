@@ -1101,6 +1101,16 @@
       "name": "Sigstore",
       "type": "open-source",
       "url": "https://www.sigstore.dev"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://neuraltrust.ai/ai-gateway",
+      "type": "open-source"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

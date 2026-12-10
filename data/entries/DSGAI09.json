@@ -911,6 +911,11 @@
       "name": "AWS KMS / Azure Key Vault",
       "type": "commercial",
       "url": "https://aws.amazon.com/kms/"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [
