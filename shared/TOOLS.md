@@ -33,7 +33,7 @@ welcome via PR — see [CONTRIBUTING.md](../CONTRIBUTING.md) .
 | [Agent Identity & Credentials](#agent-identity-and-credentials) | 4 | ASI02, ASI03, DSGAI02 |
 | [Observability & Monitoring](#observability-and-monitoring) | 10 | DSGAI01, ASI07, LLM07 |
 | [Rate Limiting & API Security](#rate-limiting-and-api-security) | 2 | LLM06, LLM05 |
-| [Guardrails & Policy Enforcement](#guardrails-and-policy-enforcement) | 4 | LLM01, LLM03, ASI01 |
+| [Guardrails & Policy Enforcement](#guardrails-and-policy-enforcement) | 5 | LLM01, LLM03, LLM05, ASI01, ASI02 |
 | [OT & ICS Security](#ot-and-ics-security-tools) | 2 | ISA/IEC 62443, SP 800-82 |
 | [Evaluation & Benchmarking](#evaluation-and-benchmarking) | 4 | LLM07, DSGAI05 |
 | [MCP-Specific Tools](#mcp-specific-tools) | 2 | ASI02, ASI07 |
@@ -196,6 +196,7 @@ systems at runtime — independent of model instruction.
 | NeMo Guardrails | NVIDIA programmable guardrails toolkit — Colang-based policy language for defining topical, safety, and action guardrails | LLM03, ASI01, ASI02 | <https://github.com/NVIDIA/NeMo-Guardrails> |
 | LlamaIndex | Data framework for LLM applications — RAG pipeline primitives with metadata filtering, access control integration, and context assembly controls | LLM02, DSGAI01, DSGAI15 | <https://www.llamaindex.ai> |
 | LangChain | LLM application framework — includes prompt management, chain composition, and tool integration | LLM03, ASI02 | <https://github.com/langchain-ai/langchain> |
+| SQLGuardLLM | Open-source SQL validation and rewriting for Text-to-SQL and local MCP database tools — enforces table and column policies, trusted row filters, and query limits before execution | LLM05, ASI02 | <https://github.com/jmmana/sqlguardllm> |
 
 ---
 
@@ -299,6 +300,7 @@ least one OWASP source list entry in this repo, not a duplicate.
 | Date | Change | Author |
 |---|---|---|
 | 2026-10-12 | Added Guardana for LLM01 and ASI01 testing, with references in the MITRE ATLAS mappings | Konrad Karauda (Guardana maintainer, COI disclosed) |
+| 2026-11-29 | Added SQLGuardLLM under Guardrails and Policy Enforcement | Juan Manuel Castillo Pinto (SQLGuardLLM maintainer) |
 
 ---
 
