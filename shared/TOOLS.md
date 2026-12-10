@@ -151,7 +151,7 @@ API keys, OAuth tokens, and short-lived credentials.
 | SPIFFE and SPIRE | Workload identity framework — issues cryptographic identity documents to workloads, enabling mutual TLS for A2A communication without long-lived secrets | ASI03, ASI07 | <https://spiffe.io> |
 | Teleport | Identity-aware infrastructure access — zero-trust access for agents, full session recording, short-lived certificates | ASI03, ASI07 | <https://goteleport.com> |
 | cert-manager | Kubernetes certificate manager — automates TLS certificate issuance and rotation for agent-to-agent communication | ASI07 | <https://cert-manager.io> |
-| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://github.com/NeuralTrust/TrustGate> |
+| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://neuraltrust.ai/ai-gateway><br><https://github.com/NeuralTrust/TrustGate> |
 
 ---
 
@@ -186,7 +186,7 @@ and denial-of-service attacks.
 | LiteLLM | LLM API gateway and proxy — unified interface for 100+ LLMs with built-in rate limiting, cost tracking, per-user budgets, and request/response logging | LLM06, ASI08 | <https://github.com/BerriAI/litellm> |
 | Kong Gateway | API gateway — rate limiting, authentication, request transformation, and plugin ecosystem | LLM06, DSGAI17 | <https://github.com/Kong/kong> |
 | Traefik | Cloud-native reverse proxy and load balancer — rate limiting, circuit breakers, middleware for LLM API traffic management | LLM06, ASI08 | <https://traefik.io> |
-| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://github.com/NeuralTrust/TrustGate> |
+| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://neuraltrust.ai/ai-gateway><br><https://github.com/NeuralTrust/TrustGate> |
 
 ---
 
@@ -244,7 +244,7 @@ server deployments.
 | MCP Inspector | Official MCP debugging and testing tool — inspect tool schemas, test tool calls, validate descriptor integrity | ASI02, ASI04, DSGAI06 | <https://github.com/modelcontextprotocol/inspector> |
 | MCP Python SDK | Official Python SDK for MCP servers — use as the base for building secure MCP servers with typed schemas and validation | ASI02, ASI04 | <https://github.com/modelcontextprotocol/python-sdk> |
 | MCP TypeScript SDK | Official TypeScript SDK — same as Python SDK for Node.js deployments | ASI02, ASI04 | <https://github.com/modelcontextprotocol/typescript-sdk> |
-| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://github.com/NeuralTrust/TrustGate> |
+| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://neuraltrust.ai/ai-gateway><br><https://github.com/NeuralTrust/TrustGate> |
 
 ---
 
