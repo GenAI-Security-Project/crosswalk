@@ -36,7 +36,7 @@ welcome via PR — see [CONTRIBUTING.md](../CONTRIBUTING.md) .
 | [Guardrails & Policy Enforcement](#guardrails-and-policy-enforcement) | 5 | LLM01, LLM03, ASI01 |
 | [OT & ICS Security](#ot-and-ics-security-tools) | 2 | ISA/IEC 62443, SP 800-82 |
 | [Evaluation & Benchmarking](#evaluation-and-benchmarking) | 4 | LLM07, DSGAI05 |
-| [MCP-Specific Tools](#mcp-specific-tools) | 5 | ASI02, ASI07 |
+| [MCP-Specific Tools](#mcp-specific-tools) | 4 | ASI02, ASI07 |
 
 ---
 
@@ -245,7 +245,6 @@ server deployments.
 | MCP Python SDK | Official Python SDK for MCP servers — use as the base for building secure MCP servers with typed schemas and validation | ASI02, ASI04 | <https://github.com/modelcontextprotocol/python-sdk> |
 | MCP TypeScript SDK | Official TypeScript SDK — same as Python SDK for Node.js deployments | ASI02, ASI04 | <https://github.com/modelcontextprotocol/typescript-sdk> |
 | TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://github.com/NeuralTrust/TrustGate> |
-| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -306,7 +305,7 @@ least one OWASP source list entry in this repo, not a duplicate.
 
 | Date | Change | Author |
 |---|---|---|
-| 2026-12-10 | Added TrustGate (LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15) to Rate Limiting and API Security, Agent Identity and Credentials and MCP-Specific Tools, and TrustGuard (LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15) to Prompt Injection Detection, Output Scanning and Redaction, Guardrails and Policy Enforcement, MCP-Specific Tools and Observability and Monitoring, with references in the mapping data | NeuralTrust (TrustGate and TrustGuard maintainer, COI disclosed) |
+| 2026-12-10 | Added TrustGate (LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15) to Rate Limiting and API Security, Agent Identity and Credentials and MCP-Specific Tools, and TrustGuard (LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15) to Prompt Injection Detection, Output Scanning and Redaction, Guardrails and Policy Enforcement and Observability and Monitoring, with references in the mapping data | NeuralTrust (TrustGate and TrustGuard maintainer, COI disclosed) |
 | 2026-10-12 | Added Guardana for LLM01 and ASI01 testing, with references in the MITRE ATLAS mappings | Konrad Karauda (Guardana maintainer, COI disclosed) |
 
 ---
