@@ -1186,6 +1186,11 @@
       "name": "Nightfall DLP",
       "type": "commercial",
       "url": "https://www.nightfall.ai"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

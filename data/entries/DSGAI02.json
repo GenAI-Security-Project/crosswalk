@@ -1128,6 +1128,16 @@
       "name": "Alation",
       "type": "commercial",
       "url": "https://www.alation.com"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://github.com/NeuralTrust/TrustGate",
+      "type": "open-source"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

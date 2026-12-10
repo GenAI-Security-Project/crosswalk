@@ -1117,6 +1117,16 @@
       "name": "LAAF v2.0",
       "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
       "type": "open-source"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://github.com/NeuralTrust/TrustGate",
+      "type": "open-source"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

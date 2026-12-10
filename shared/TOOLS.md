@@ -8,7 +8,7 @@
 
 # Open-Source Security Tools for GenAI Systems
 
-> **58+ tools** across 13 categories — covering adversarial testing, prompt injection detection, data
+> **60+ tools** across 13 categories — covering adversarial testing, prompt injection detection, data
 > validation, agent security, observability, guardrails, OT/ICS, and more.
 
 A curated, practitioner-oriented catalogue of open-source and freely available tools for securing LLM
@@ -25,18 +25,18 @@ welcome via PR — see [CONTRIBUTING.md](../CONTRIBUTING.md) .
 | Category | Tools | Primary risks addressed |
 |----------|-------|------------------------|
 | [Adversarial Testing & Red Teaming](#adversarial-testing-and-red-teaming) | 13 | LLM01, ASI01, LLM09 |
-| [Prompt Injection Detection](#prompt-injection-detection) | 4 | LLM01, LLM08, ASI01 |
-| [Output Scanning & Redaction](#output-scanning-and-redaction) | 4 | LLM02, DSGAI01, DSGAI09 |
+| [Prompt Injection Detection](#prompt-injection-detection) | 5 | LLM01, LLM08, ASI01 |
+| [Output Scanning & Redaction](#output-scanning-and-redaction) | 5 | LLM02, DSGAI01, DSGAI09 |
 | [Data Validation & Ingestion](#data-validation-and-ingestion-security) | 6 | LLM05, DSGAI05, DSGAI17 |
 | [Vector Store Security](#vector-store-security) | 3 | LLM09, DSGAI04 |
 | [Supply Chain & SBOM](#supply-chain-and-sbom) | 4 | LLM10, ASI04, DSGAI06 |
-| [Agent Identity & Credentials](#agent-identity-and-credentials) | 4 | ASI02, ASI03, DSGAI02 |
-| [Observability & Monitoring](#observability-and-monitoring) | 10 | DSGAI01, ASI07, LLM07 |
-| [Rate Limiting & API Security](#rate-limiting-and-api-security) | 2 | LLM06, LLM05 |
-| [Guardrails & Policy Enforcement](#guardrails-and-policy-enforcement) | 4 | LLM01, LLM03, ASI01 |
+| [Agent Identity & Credentials](#agent-identity-and-credentials) | 5 | ASI02, ASI03, DSGAI02 |
+| [Observability & Monitoring](#observability-and-monitoring) | 11 | DSGAI01, ASI07, LLM07 |
+| [Rate Limiting & API Security](#rate-limiting-and-api-security) | 4 | LLM06, LLM05 |
+| [Guardrails & Policy Enforcement](#guardrails-and-policy-enforcement) | 5 | LLM01, LLM03, ASI01 |
 | [OT & ICS Security](#ot-and-ics-security-tools) | 2 | ISA/IEC 62443, SP 800-82 |
 | [Evaluation & Benchmarking](#evaluation-and-benchmarking) | 4 | LLM07, DSGAI05 |
-| [MCP-Specific Tools](#mcp-specific-tools) | 2 | ASI02, ASI07 |
+| [MCP-Specific Tools](#mcp-specific-tools) | 5 | ASI02, ASI07 |
 
 ---
 
@@ -74,6 +74,7 @@ retrieved content before they reach the model.
 | Rebuff | Self-hardening prompt injection detector — two-layer defence combining heuristics and a dedicated LLM-based classifier | LLM01, ASI01 | <https://github.com/protectai/rebuff> |
 | Vigil | LLM prompt injection detection library — scans inputs for injection patterns using vector similarity, YARA rules, and canary token detection | LLM01, LLM08 | <https://github.com/deadbits/vigil-llm> |
 | LangKit | WhyLabs LLM monitoring toolkit — includes prompt injection and jailbreak detection, toxicity scoring, and semantic drift detection | LLM01, LLM07 | <https://github.com/whylabs/langkit> |
+| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -88,6 +89,7 @@ before they reach users or downstream systems.
 | spaCy | Industrial-strength NLP — used as the base NER engine for many PII detection pipelines, supports custom entity recognition | LLM02, DSGAI01 | <https://github.com/explosion/spaCy> |
 | detect-secrets | Yelp secrets scanner — detects API keys, tokens, and credentials in text, integrates as a pre-commit hook and CI gate | LLM02, DSGAI02, ASI03 | <https://github.com/Yelp/detect-secrets> |
 | Trufflehog | Secrets scanning for git repos, filesystems, and S3 — useful for scanning agent memory stores and LLM application codebases for leaked credentials | DSGAI02, ASI03 | <https://github.com/trufflesecurity/trufflehog> |
+| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -149,6 +151,7 @@ API keys, OAuth tokens, and short-lived credentials.
 | SPIFFE and SPIRE | Workload identity framework — issues cryptographic identity documents to workloads, enabling mutual TLS for A2A communication without long-lived secrets | ASI03, ASI07 | <https://spiffe.io> |
 | Teleport | Identity-aware infrastructure access — zero-trust access for agents, full session recording, short-lived certificates | ASI03, ASI07 | <https://goteleport.com> |
 | cert-manager | Kubernetes certificate manager — automates TLS certificate issuance and rotation for agent-to-agent communication | ASI07 | <https://cert-manager.io> |
+| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://github.com/NeuralTrust/TrustGate> |
 
 ---
 
@@ -169,6 +172,7 @@ behaviour in production.
 | Weave | Weights & Biases LLM evaluation and tracing framework — track experiments, evaluate outputs, and monitor production LLM applications | LLM07, LLM01, ASI01 | <https://github.com/wandb/weave> |
 | OpenLLMetry | OpenTelemetry instrumentation for LLMs — vendor-neutral observability with automatic tracing for OpenAI, Anthropic, Cohere, and 20+ providers | DSGAI01, DSGAI14, ASI07 | <https://github.com/traceloop/openllmetry> |
 | Deepchecks | ML testing and monitoring — data integrity checks, model performance monitoring, RAG evaluation, and drift detection | DSGAI05, DSGAI21 | <https://deepchecks.com> |
+| TrustGuard | Runtime security for AI agents (free tier available) that discovers the AI agents and shadow AI in use across a company, keeps an inventory and scores the risk of each, so unmanaged AI use can be found and assessed | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -182,6 +186,7 @@ and denial-of-service attacks.
 | LiteLLM | LLM API gateway and proxy — unified interface for 100+ LLMs with built-in rate limiting, cost tracking, per-user budgets, and request/response logging | LLM06, ASI08 | <https://github.com/BerriAI/litellm> |
 | Kong Gateway | API gateway — rate limiting, authentication, request transformation, and plugin ecosystem | LLM06, DSGAI17 | <https://github.com/Kong/kong> |
 | Traefik | Cloud-native reverse proxy and load balancer — rate limiting, circuit breakers, middleware for LLM API traffic management | LLM06, ASI08 | <https://traefik.io> |
+| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://github.com/NeuralTrust/TrustGate> |
 
 ---
 
@@ -196,6 +201,7 @@ systems at runtime — independent of model instruction.
 | NeMo Guardrails | NVIDIA programmable guardrails toolkit — Colang-based policy language for defining topical, safety, and action guardrails | LLM03, ASI01, ASI02 | <https://github.com/NVIDIA/NeMo-Guardrails> |
 | LlamaIndex | Data framework for LLM applications — RAG pipeline primitives with metadata filtering, access control integration, and context assembly controls | LLM02, DSGAI01, DSGAI15 | <https://www.llamaindex.ai> |
 | LangChain | LLM application framework — includes prompt management, chain composition, and tool integration | LLM03, ASI02 | <https://github.com/langchain-ai/langchain> |
+| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -238,6 +244,8 @@ server deployments.
 | MCP Inspector | Official MCP debugging and testing tool — inspect tool schemas, test tool calls, validate descriptor integrity | ASI02, ASI04, DSGAI06 | <https://github.com/modelcontextprotocol/inspector> |
 | MCP Python SDK | Official Python SDK for MCP servers — use as the base for building secure MCP servers with typed schemas and validation | ASI02, ASI04 | <https://github.com/modelcontextprotocol/python-sdk> |
 | MCP TypeScript SDK | Official TypeScript SDK — same as Python SDK for Node.js deployments | ASI02, ASI04 | <https://github.com/modelcontextprotocol/typescript-sdk> |
+| TrustGate | Open-source (Apache 2.0) gateway for AI, MCP and A2A traffic that enforces allowlists, rate limits and identity controls on every call, so agents and applications cannot use models, tools or credentials beyond what they are granted | LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15 | <https://github.com/NeuralTrust/TrustGate> |
+| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -298,6 +306,7 @@ least one OWASP source list entry in this repo, not a duplicate.
 
 | Date | Change | Author |
 |---|---|---|
+| 2026-12-10 | Added TrustGate (LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15) to Rate Limiting and API Security, Agent Identity and Credentials and MCP-Specific Tools, and TrustGuard (LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15) to Prompt Injection Detection, Output Scanning and Redaction, Guardrails and Policy Enforcement, MCP-Specific Tools and Observability and Monitoring, with references in the mapping data | NeuralTrust (TrustGate and TrustGuard maintainer, COI disclosed) |
 | 2026-10-12 | Added Guardana for LLM01 and ASI01 testing, with references in the MITRE ATLAS mappings | Konrad Karauda (Guardana maintainer, COI disclosed) |
 
 ---

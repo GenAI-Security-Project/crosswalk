@@ -916,6 +916,16 @@
       "name": "OneTrust",
       "type": "commercial",
       "url": "https://www.onetrust.com"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://github.com/NeuralTrust/TrustGate",
+      "type": "open-source"
     }
   ],
   "incidents": [

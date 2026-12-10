@@ -1083,6 +1083,11 @@
       "name": "Splunk",
       "type": "commercial",
       "url": "https://www.splunk.com"
+    },
+    {
+      "name": "TrustGuard",
+      "url": "https://neuraltrust.ai/ai-agent-security",
+      "type": "commercial"
     }
   ],
   "incidents": [

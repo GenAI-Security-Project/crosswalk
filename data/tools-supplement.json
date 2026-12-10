@@ -7,6 +7,11 @@
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "LLM04": [
@@ -33,6 +38,16 @@
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "LLM08": [
@@ -40,6 +55,11 @@
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "LLM09": [
@@ -66,6 +86,11 @@
         "name": "Inspect AI",
         "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
       }
     ],
     "ASI01": [
@@ -73,6 +98,11 @@
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "ASI02": [
@@ -80,6 +110,16 @@
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "ASI03": [
@@ -87,6 +127,16 @@
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "ASI06": [
@@ -104,6 +154,11 @@
         "name": "AgentThreatBench (Inspect Evals)",
         "url": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agent_threat_bench",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "ASI07": [
@@ -116,6 +171,11 @@
         "name": "Agentic Security",
         "url": "https://github.com/msoedov/agentic_security",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
       }
     ],
     "ASI08": [
@@ -127,6 +187,11 @@
       {
         "name": "Agentic Security",
         "url": "https://github.com/msoedov/agentic_security",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -166,6 +231,11 @@
         "name": "MLflow",
         "url": "https://github.com/mlflow/mlflow",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "DSGAI17": [
@@ -178,6 +248,84 @@
         "name": "WhyLogs",
         "url": "https://github.com/whylabs/whylogs",
         "type": "open-source"
+      }
+    ],
+    "ASI04": [
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
+    ],
+    "ASI05": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
+    ],
+    "DSGAI01": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
+    ],
+    "DSGAI02": [
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
+    ],
+    "LLM02": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
+    ],
+    "DSGAI15": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      }
+    ],
+    "DSGAI08": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
+    ],
+    "DSGAI09": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
+    ],
+    "DSGAI03": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ]
   }

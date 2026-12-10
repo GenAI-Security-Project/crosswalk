@@ -1254,6 +1254,11 @@ window.CROSSWALK_DATA = [
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -2736,6 +2741,11 @@ window.CROSSWALK_DATA = [
         "name": "Nightfall DLP",
         "type": "commercial",
         "url": "https://www.nightfall.ai"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -3942,6 +3952,16 @@ window.CROSSWALK_DATA = [
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -7696,6 +7716,11 @@ window.CROSSWALK_DATA = [
         "name": "Inspect AI",
         "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
       }
     ],
     "incidents": [
@@ -10057,6 +10082,11 @@ window.CROSSWALK_DATA = [
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -14679,6 +14709,11 @@ window.CROSSWALK_DATA = [
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -16129,6 +16164,16 @@ window.CROSSWALK_DATA = [
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -17683,6 +17728,16 @@ window.CROSSWALK_DATA = [
         "name": "LAAF v2.0",
         "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -18938,6 +18993,16 @@ window.CROSSWALK_DATA = [
         "name": "Sigstore",
         "type": "open-source",
         "url": "https://www.sigstore.dev"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -20189,6 +20254,11 @@ window.CROSSWALK_DATA = [
         "name": "E2B",
         "type": "open-source",
         "url": "https://e2b.dev"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -21489,6 +21559,11 @@ window.CROSSWALK_DATA = [
         "name": "AgentThreatBench (Inspect Evals)",
         "url": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agent_threat_bench",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -22727,6 +22802,11 @@ window.CROSSWALK_DATA = [
         "name": "Agentic Security",
         "url": "https://github.com/msoedov/agentic_security",
         "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
       }
     ],
     "incidents": [
@@ -23918,6 +23998,11 @@ window.CROSSWALK_DATA = [
       {
         "name": "Agentic Security",
         "url": "https://github.com/msoedov/agentic_security",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -27610,6 +27695,11 @@ window.CROSSWALK_DATA = [
         "name": "Splunk",
         "type": "commercial",
         "url": "https://www.splunk.com"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -28978,6 +29068,16 @@ window.CROSSWALK_DATA = [
         "name": "Alation",
         "type": "commercial",
         "url": "https://www.alation.com"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -30057,6 +30157,11 @@ window.CROSSWALK_DATA = [
         "name": "Open Policy Agent",
         "type": "open-source",
         "url": "https://www.openpolicyagent.org"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -33419,6 +33524,11 @@ window.CROSSWALK_DATA = [
         "name": "Collibra",
         "type": "commercial",
         "url": "https://www.collibra.com"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -35468,6 +35578,11 @@ window.CROSSWALK_DATA = [
         "name": "AWS Macie / Azure Purview",
         "type": "commercial",
         "url": "https://aws.amazon.com/macie/"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -36519,6 +36634,11 @@ window.CROSSWALK_DATA = [
         "name": "AWS KMS / Azure Key Vault",
         "type": "commercial",
         "url": "https://aws.amazon.com/kms/"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [
@@ -42709,6 +42829,16 @@ window.CROSSWALK_DATA = [
         "name": "OneTrust",
         "type": "commercial",
         "url": "https://www.onetrust.com"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      },
+      {
+        "name": "TrustGate",
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "type": "open-source"
       }
     ],
     "incidents": [
