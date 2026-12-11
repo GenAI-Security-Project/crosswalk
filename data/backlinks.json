@@ -20012,8 +20012,8 @@
   },
   {
     "framework": "NIST AI RMF 1.0",
-    "control_id": "GV-1.6",
-    "control_name": "Policies for data privacy",
+    "control_id": "GV-1.2",
+    "control_name": "Trustworthy AI characteristics in policy",
     "entries": [
       {
         "id": "LLM02",
@@ -20022,7 +20022,23 @@
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Organisational policies for data privacy in AI systems — classification, handling, and disclosure controls"
+        "notes": "Organisational AI policies incorporate privacy and security through classification and handling rules for sensitive source and derived data"
+      }
+    ]
+  },
+  {
+    "framework": "NIST AI RMF 1.0",
+    "control_id": "GV-1.6",
+    "control_name": "AI system inventory",
+    "entries": [
+      {
+        "id": "LLM02",
+        "name": "Sensitive Information Disclosure",
+        "source_list": "LLM-Top10-2026",
+        "severity": "High",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "AI system inventory mechanisms are resourced according to organisational risk priorities and help identify LLM deployments requiring disclosure-risk assessment"
       },
       {
         "id": "LLM04",

@@ -12,11 +12,11 @@
     "counts": {
       "entries": 51,
       "frameworks": 27,
-      "controls": 788,
-      "links": 3805,
+      "controls": 789,
+      "links": 3806,
       "links_by_review_status": {
         "reviewed": 328,
-        "unreviewed": 3149,
+        "unreviewed": 3150,
         "draft": 328
       }
     },
@@ -2818,6 +2818,13 @@
       "url": "https://atlas.mitre.org/techniques/AML.T0126",
       "title": "Automated Collection",
       "description": "Adversaries may use automated techniques to collect data from AI systems and supporting enterprise environments."
+    },
+    {
+      "framework_id": "nist-ai-rmf",
+      "control_id": "GV-1.2",
+      "url": "https://doi.org/10.6028/NIST.AI.100-1",
+      "title": "Trustworthy AI characteristics",
+      "description": "The characteristics of trustworthy AI are integrated into organizational policies, processes, procedures, and practices."
     },
     {
       "framework_id": "nist-ai-rmf",
@@ -30185,6 +30192,14 @@
       "entry": "LLM02",
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0057",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "LLM02",
+      "framework_id": "nist-ai-rmf",
+      "control_id": "GV-1.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
