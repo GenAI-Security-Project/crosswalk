@@ -1605,7 +1605,7 @@ window.CROSSWALK_DATA = [
         "control_name": "AI system inventory",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "AI system inventory mechanisms are resourced according to organisational risk priorities and help identify LLM deployments requiring disclosure-risk assessment.",
+        "notes": "AI system inventory mechanisms are resourced according to organisational risk priorities and help identify LLM deployments requiring disclosure-risk assessment",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -1615,7 +1615,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Trustworthy AI characteristics in policy",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Organisational AI policies incorporate privacy and security through classification and handling rules for sensitive source and derived data.",
+        "notes": "Organisational AI policies incorporate privacy and security through classification and handling rules for sensitive source and derived data",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
