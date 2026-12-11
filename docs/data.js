@@ -1201,6 +1201,11 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/guardana/guardana"
       },
       {
+        "name": "Little Canary",
+        "type": "open-source",
+        "url": "https://github.com/hermes-labs-ai/little-canary"
+      },
+      {
         "name": "NIST AI RMF Playbook",
         "type": "open-source",
         "url": "https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook"
@@ -14609,6 +14614,11 @@ window.CROSSWALK_DATA = [
         "name": "Guardana",
         "type": "open-source",
         "url": "https://github.com/guardana/guardana"
+      },
+      {
+        "name": "Little Canary",
+        "type": "open-source",
+        "url": "https://github.com/hermes-labs-ai/little-canary"
       },
       {
         "name": "Claroty",

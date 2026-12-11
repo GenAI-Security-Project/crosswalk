@@ -25,7 +25,7 @@ welcome via PR — see [CONTRIBUTING.md](../CONTRIBUTING.md) .
 | Category | Tools | Primary risks addressed |
 |----------|-------|------------------------|
 | [Adversarial Testing & Red Teaming](#adversarial-testing-and-red-teaming) | 13 | LLM01, ASI01, LLM09 |
-| [Prompt Injection Detection](#prompt-injection-detection) | 4 | LLM01, LLM08, ASI01 |
+| [Prompt Injection Detection](#prompt-injection-detection) | 5 | LLM01, LLM08, ASI01 |
 | [Output Scanning & Redaction](#output-scanning-and-redaction) | 4 | LLM02, DSGAI01, DSGAI09 |
 | [Data Validation & Ingestion](#data-validation-and-ingestion-security) | 6 | LLM05, DSGAI05, DSGAI17 |
 | [Vector Store Security](#vector-store-security) | 3 | LLM09, DSGAI04 |
@@ -74,6 +74,7 @@ retrieved content before they reach the model.
 | Rebuff | Self-hardening prompt injection detector — two-layer defence combining heuristics and a dedicated LLM-based classifier | LLM01, ASI01 | <https://github.com/protectai/rebuff> |
 | Vigil | LLM prompt injection detection library — scans inputs for injection patterns using vector similarity, YARA rules, and canary token detection | LLM01, LLM08 | <https://github.com/deadbits/vigil-llm> |
 | LangKit | WhyLabs LLM monitoring toolkit — includes prompt injection and jailbreak detection, toxicity scoring, and semantic drift detection | LLM01, LLM07 | <https://github.com/whylabs/langkit> |
+| Little Canary | Screens submitted text with structural rules and an optional separate model probe. Verdicts report whether the probe ran and whether coverage was degraded. | LLM01, ASI01 | <https://github.com/hermes-labs-ai/little-canary> |
 
 ---
 
@@ -299,6 +300,7 @@ least one OWASP source list entry in this repo, not a duplicate.
 | Date | Change | Author |
 |---|---|---|
 | 2026-10-12 | Added Guardana for LLM01 and ASI01 testing, with references in the MITRE ATLAS mappings | Konrad Karauda (Guardana maintainer, COI disclosed) |
+| 2026-12-11 | Added Little Canary for text screening under LLM01 and ASI01, with references in the MITRE ATLAS mappings | Hermes Labs (Little Canary maintainer, COI disclosed) |
 
 ---
 
