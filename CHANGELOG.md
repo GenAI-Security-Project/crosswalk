@@ -55,6 +55,24 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- **Recipes (`shared/RECIPES.md`) hold to the structure the file promises.** All 21 recipes now have Threat,
+  Architecture, Implementation, Validation, Limitations and Crosswalk sections:
+  - runnable Validation tests added to the 12 recipes that had none;
+  - runnable tests added under the prose Validation of 4 more (A-04, D-01, D-02, D-04). Each test was run
+    against its recipe's own code;
+  - Architecture added to 5;
+  - a Limitations line added to every recipe.
+  
+  Threat lines use the 2026 entry names, for example "ASI07 Insecure Inter-Agent Communications" where it
+  said "Lateral Tool Chaining". D-01 to D-04 used pre-2026 DSGAI IDs and are re-keyed to the 2026 list,
+  marked **DRAFT — SME review required**. A-01 no longer calls the deprecated `datetime.utcnow()`. Product
+  names in prose are made generic, and the file points to the OWASP AI Security Solutions Landscape for
+  choosing products. The Part and recipe headings move down one level, so the file has one title (no inbound
+  anchors existed). Two Architecture arrows lost to an encoding error are restored. The web app's Recipes
+  page carries the same threat text and risk IDs. A new `scripts/recipes.test.mjs` fails if any recipe
+  section is missing, a Python block stops parsing, `utcnow()` returns, a risk ID doesn't exist, or the web
+  app's copy drifts from the Markdown.
+
 - **MITRE ATLAS registry re-synced to the 2026.10 data release** (#99, follows #93 / #106 / #108).
   `data/frameworks/mitre-atlas.json` is transcribed from `mitre-atlas/atlas-data` tag `v2026.10`
   (`dist/v6/ATLAS-2026.10.yaml`, format 6.1.0, 221 techniques): `AML.T0010` is renamed *Supply Chain Compromise*,
