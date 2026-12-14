@@ -358,21 +358,21 @@
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.4",
-      "control_name": "OT data confidentiality",
+      "control_id": "§5.5",
+      "control_name": "Supply chain risks",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "OT data must not be disclosed without authorisation",
+      "notes": "Third-party OT tool data leakage",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
+      "control_id": "§6.3",
+      "control_name": "Supply chain risk management",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Assess disclosure risk for each OT data type in GenAI outputs",
+      "notes": "Tool data scope in OT security assessment",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -382,7 +382,7 @@
       "control_name": "Network monitoring",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Monitor outputs for OT data disclosure patterns",
+      "notes": "Monitor OT tool data flows",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

@@ -358,36 +358,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.4",
-      "control_name": "OT data confidentiality",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Inference inputs are OT data and require protection",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Inference data exposure in OT risk assessment",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.3",
-      "control_name": "Network monitoring",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Monitor inference data leaving OT boundary",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "PR.AA-05",
       "control_name": "Identity Management, Authentication & Access Control",

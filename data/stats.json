@@ -27,11 +27,11 @@
     }
   },
   "mappings": {
-    "total": 3798,
+    "total": 3782,
     "by_list": {
       "Agentic-Top10-2026": 1007,
       "AST-Top10-2026": 36,
-      "DSGAI-2026": 1776,
+      "DSGAI-2026": 1760,
       "LLM-Top10-2026": 979
     }
   },

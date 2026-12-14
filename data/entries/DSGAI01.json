@@ -410,11 +410,11 @@
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.3",
-      "control_name": "Common ICS vulnerabilities",
+      "control_id": "§5.4",
+      "control_name": "OT data confidentiality",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Injection via OT data feeds is a documented attack vector",
+      "notes": "OT data must not be disclosed without authorisation; OT data confidentiality requirements apply to training data",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -424,17 +424,17 @@
       "control_name": "Risk assessment",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Assess injection risk at every OT data ingestion point",
+      "notes": "Assess disclosure risk for each OT data type in GenAI outputs; Assess sensitivity of OT data in training sets",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.2",
-      "control_name": "Security controls",
+      "control_id": "§7.3",
+      "control_name": "Network monitoring",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Input validation mandatory at OT data boundary",
+      "notes": "Monitor outputs for OT data disclosure patterns; Monitor for unexpected exfiltration of OT training data",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

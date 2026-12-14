@@ -326,26 +326,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.3",
-      "control_name": "ICS vulnerabilities",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "In-context manipulation of OT decision support",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Context poisoning risk for OT data feeds",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "GV.RM-06",
       "control_name": "Risk Management Strategy",

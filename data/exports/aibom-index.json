@@ -13,10 +13,10 @@
       "entries": 51,
       "frameworks": 27,
       "controls": 788,
-      "links": 3798,
+      "links": 3782,
       "links_by_review_status": {
         "reviewed": 328,
-        "unreviewed": 3142,
+        "unreviewed": 3126,
         "draft": 328
       }
     },
@@ -14689,7 +14689,7 @@
     {
       "entry": "DSGAI01",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§5.3",
+      "control_id": "§5.4",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -14705,7 +14705,7 @@
     {
       "entry": "DSGAI01",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§7.2",
+      "control_id": "§7.3",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15489,6 +15489,14 @@
     {
       "entry": "DSGAI02",
       "framework_id": "nist-sp-800-82",
+      "control_id": "§5.4",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI02",
+      "framework_id": "nist-sp-800-82",
       "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -15497,7 +15505,15 @@
     {
       "entry": "DSGAI02",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§7.2",
+      "control_id": "§7.1",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI02",
+      "framework_id": "nist-sp-800-82",
+      "control_id": "§7.3",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -16267,30 +16283,6 @@
     },
     {
       "entry": "DSGAI03",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.4",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§7.3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
       "framework_id": "owasp-aisvs",
       "control_id": "1.1.2",
       "confidence": "medium",
@@ -17022,6 +17014,14 @@
     {
       "entry": "DSGAI04",
       "framework_id": "nist-sp-800-82",
+      "control_id": "§5.5",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI04",
+      "framework_id": "nist-sp-800-82",
       "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -17030,7 +17030,23 @@
     {
       "entry": "DSGAI04",
       "framework_id": "nist-sp-800-82",
+      "control_id": "§6.3",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI04",
+      "framework_id": "nist-sp-800-82",
       "control_id": "§7.2",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI04",
+      "framework_id": "nist-sp-800-82",
+      "control_id": "§8.4",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17790,7 +17806,7 @@
     {
       "entry": "DSGAI05",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§7.1",
+      "control_id": "§7.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -18497,7 +18513,7 @@
     {
       "entry": "DSGAI06",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§5.4",
+      "control_id": "§5.5",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -18505,7 +18521,7 @@
     {
       "entry": "DSGAI06",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
+      "control_id": "§6.3",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19198,7 +19214,7 @@
     {
       "entry": "DSGAI07",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§5.3",
+      "control_id": "§5.4",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19214,7 +19230,7 @@
     {
       "entry": "DSGAI07",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§7.1",
+      "control_id": "§8.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19915,14 +19931,6 @@
     {
       "entry": "DSGAI08",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§5.4",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI08",
-      "framework_id": "nist-sp-800-82",
       "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -19931,7 +19939,7 @@
     {
       "entry": "DSGAI08",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§7.3",
+      "control_id": "§8.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -20580,30 +20588,6 @@
     },
     {
       "entry": "DSGAI09",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§7.2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
       "framework_id": "owasp-aisvs",
       "control_id": "2.2.3",
       "confidence": "high",
@@ -21189,22 +21173,6 @@
       "entry": "DSGAI10",
       "framework_id": "nist-sp-800-218a",
       "control_id": "RV.3.1-PS",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI10",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI10",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -22527,30 +22495,6 @@
     },
     {
       "entry": "DSGAI12",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.4",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§7.3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
       "framework_id": "owasp-aisvs",
       "control_id": "2.1.3",
       "confidence": "high",
@@ -23229,7 +23173,7 @@
     {
       "entry": "DSGAI13",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§5.5",
+      "control_id": "§5.4",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -23237,7 +23181,7 @@
     {
       "entry": "DSGAI13",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§6.3",
+      "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -24595,30 +24539,6 @@
     },
     {
       "entry": "DSGAI15",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.4",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§7.3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
       "framework_id": "owasp-aisvs",
       "control_id": "2.1.4",
       "confidence": "high",
@@ -25255,30 +25175,6 @@
       "entry": "DSGAI16",
       "framework_id": "nist-sp-800-218a",
       "control_id": "PW.2.1-PS",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.5",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.3",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§8.4",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -25955,7 +25851,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§5.5",
+      "control_id": "§5.6",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -25963,7 +25859,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§6.3",
+      "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -25971,7 +25867,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§8.4",
+      "control_id": "§7.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -26593,22 +26489,6 @@
       "entry": "DSGAI18",
       "framework_id": "nist-sp-800-218a",
       "control_id": "RV.3.1-PS",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI18",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.4",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI18",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -27238,30 +27118,6 @@
       "entry": "DSGAI19",
       "framework_id": "nist-sp-800-218a",
       "control_id": "RV.1.1-PS",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§5.6",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§6.2",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "nist-sp-800-82",
-      "control_id": "§7.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -27908,6 +27764,14 @@
     {
       "entry": "DSGAI20",
       "framework_id": "nist-sp-800-82",
+      "control_id": "§5.4",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI20",
+      "framework_id": "nist-sp-800-82",
       "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -27916,7 +27780,7 @@
     {
       "entry": "DSGAI20",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§8.2",
+      "control_id": "§7.3",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28623,6 +28487,14 @@
     {
       "entry": "DSGAI21",
       "framework_id": "nist-sp-800-82",
+      "control_id": "§5.3",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI21",
+      "framework_id": "nist-sp-800-82",
       "control_id": "§6.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -28631,7 +28503,7 @@
     {
       "entry": "DSGAI21",
       "framework_id": "nist-sp-800-82",
-      "control_id": "§8.2",
+      "control_id": "§7.2",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
