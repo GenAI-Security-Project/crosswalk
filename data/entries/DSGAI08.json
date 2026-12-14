@@ -550,31 +550,31 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-TA",
-      "control_name": "Design / Threat Assessment",
-      "tier": "Hardening",
+      "control_id": "G-PC",
+      "control_name": "Governance / Policy & Compliance",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Model all paths where over-retrieval can expose unauthorised content",
+      "notes": "Mapped regulatory obligations for all applicable jurisdictions",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "I-SB",
-      "control_name": "Implementation / Secure Build",
-      "tier": "Hardening",
+      "control_id": "G-SM",
+      "control_name": "Governance / Strategy & Metrics",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Enforce per-query entitlement filtering in retrieval pipeline",
+      "notes": "Compliance KPIs tracked and reported to leadership",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "V-ST",
-      "control_name": "Verification / Security Testing",
-      "tier": "Hardening",
+      "control_id": "D-SR",
+      "control_name": "Design / Security Requirements",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Test whether queries can retrieve documents from other tenants or restricted tiers",
+      "notes": "Regulatory obligations surfaced as design requirements for all data flows",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -582,19 +582,19 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "O-OM",
       "control_name": "Operations / Operational Management",
-      "tier": "Hardening",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Log all retrieved documents with user identity for forensic review",
+      "notes": "Continuous monitoring for regulatory control effectiveness",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "G-PC",
-      "control_name": "Governance / Policy & Compliance",
-      "tier": "Hardening",
+      "control_id": "G-EG",
+      "control_name": "Governance / Education & Guidance",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Policy mapping corpus access to user roles and data classification",
+      "notes": "All staff handling regulated data understand applicable obligations",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1085,15 +1085,15 @@
     ],
     "llm_top10": [
       "LLM02",
-      "LLM09",
       "LLM08",
-      "LLM01"
+      "LLM01",
+      "LLM09"
     ],
     "agentic_top10": [
-      "ASI06",
       "ASI01",
       "ASI02",
-      "ASI03"
+      "ASI03",
+      "ASI06"
     ]
   },
   "changelog": [
