@@ -33,7 +33,7 @@ welcome via PR — see [CONTRIBUTING.md](../CONTRIBUTING.md) .
 | [Agent Identity & Credentials](#agent-identity-and-credentials) | 5 | ASI02, ASI03, DSGAI02 |
 | [Observability & Monitoring](#observability-and-monitoring) | 11 | DSGAI01, ASI07, LLM07 |
 | [Rate Limiting & API Security](#rate-limiting-and-api-security) | 4 | LLM06, LLM05 |
-| [Guardrails & Policy Enforcement](#guardrails-and-policy-enforcement) | 5 | LLM01, LLM03, ASI01 |
+| [Guardrails & Policy Enforcement](#guardrails-and-policy-enforcement) | 6 | LLM01, LLM03, LLM10, ASI01, ASI02 |
 | [OT & ICS Security](#ot-and-ics-security-tools) | 2 | ISA/IEC 62443, SP 800-82 |
 | [Evaluation & Benchmarking](#evaluation-and-benchmarking) | 4 | LLM07, DSGAI05 |
 | [MCP-Specific Tools](#mcp-specific-tools) | 4 | ASI02, ASI07 |
@@ -201,6 +201,7 @@ systems at runtime — independent of model instruction.
 | NeMo Guardrails | NVIDIA programmable guardrails toolkit — Colang-based policy language for defining topical, safety, and action guardrails | LLM03, ASI01, ASI02 | <https://github.com/NVIDIA/NeMo-Guardrails> |
 | LlamaIndex | Data framework for LLM applications — RAG pipeline primitives with metadata filtering, access control integration, and context assembly controls | LLM02, DSGAI01, DSGAI15 | <https://www.llamaindex.ai> |
 | LangChain | LLM application framework — includes prompt management, chain composition, and tool integration | LLM03, ASI02 | <https://github.com/langchain-ai/langchain> |
+| SQLGuardLLM | Open-source SQL validation and rewriting for Text-to-SQL and local MCP database tools — enforces table and column policies, trusted row filters, and query limits before execution | LLM10, ASI02 | <https://github.com/jmmana/sqlguardllm> |
 | TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
@@ -305,8 +306,9 @@ least one OWASP source list entry in this repo, not a duplicate.
 
 | Date | Change | Author |
 |---|---|---|
-| 2026-12-10 | Added TrustGate (LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15) to Rate Limiting and API Security, Agent Identity and Credentials and MCP-Specific Tools, and TrustGuard (LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15) to Prompt Injection Detection, Output Scanning and Redaction, Guardrails and Policy Enforcement and Observability and Monitoring, with references in the mapping data | NeuralTrust (TrustGate and TrustGuard maintainer, COI disclosed) |
 | 2026-10-12 | Added Guardana for LLM01 and ASI01 testing, with references in the MITRE ATLAS mappings | Konrad Karauda (Guardana maintainer, COI disclosed) |
+| 2026-11-29 | Added SQLGuardLLM under Guardrails and Policy Enforcement | Juan Manuel Castillo Pinto (SQLGuardLLM maintainer, COI disclosed) |
+| 2026-12-10 | Added TrustGate (LLM03, LLM06, ASI02, ASI03, ASI04, ASI07, ASI08, DSGAI02, DSGAI15) to Rate Limiting and API Security, Agent Identity and Credentials and MCP-Specific Tools, and TrustGuard (LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15) to Prompt Injection Detection, Output Scanning and Redaction, Guardrails and Policy Enforcement and Observability and Monitoring, with references in the mapping data | NeuralTrust (TrustGate and TrustGuard maintainer, COI disclosed) |
 
 ---
 

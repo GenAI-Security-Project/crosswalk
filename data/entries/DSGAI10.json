@@ -507,41 +507,31 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-TA",
-      "control_name": "Design / Threat Assessment",
+      "control_id": "D-SR",
+      "control_name": "Design / Security Requirements",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Map all sources that contribute to context window; assess trust level per source",
+      "notes": "State the re-identification and membership-inference thresholds a derived dataset must meet",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "I-SB",
-      "control_name": "Implementation / Secure Build",
+      "control_id": "V-RT",
+      "control_name": "Verification / Requirements-Driven Testing",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Validate and sanitise all content before context window assembly",
+      "notes": "Test synthetic and de-identified data against the stated privacy thresholds before release",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "V-ST",
-      "control_name": "Verification / Security Testing",
+      "control_id": "G-PC",
+      "control_name": "Governance / Policy & Compliance",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Adversarial tests injecting malicious content via each context source",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-IM",
-      "control_name": "Operations / Incident Management",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Alert on reasoning deviations correlated with external content in context",
+      "notes": "Policy on approved techniques and who may approve release of derived data",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -899,16 +889,16 @@
     ],
     "llm_top10": [
       "LLM02",
-      "LLM01",
-      "LLM09",
       "LLM07",
       "LLM05",
+      "LLM01",
+      "LLM09",
       "LLM04"
     ],
     "agentic_top10": [
-      "ASI03",
       "ASI06",
-      "ASI09"
+      "ASI09",
+      "ASI03"
     ]
   },
   "changelog": [
