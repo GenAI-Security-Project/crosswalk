@@ -74,7 +74,7 @@ retrieved content before they reach the model.
 | Rebuff | Self-hardening prompt injection detector — two-layer defence combining heuristics and a dedicated LLM-based classifier | LLM01, ASI01 | <https://github.com/protectai/rebuff> |
 | Vigil | LLM prompt injection detection library — scans inputs for injection patterns using vector similarity, YARA rules, and canary token detection | LLM01, LLM08 | <https://github.com/deadbits/vigil-llm> |
 | LangKit | WhyLabs LLM monitoring toolkit — includes prompt injection and jailbreak detection, toxicity scoring, and semantic drift detection | LLM01, LLM07 | <https://github.com/whylabs/langkit> |
-| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
+| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -89,7 +89,7 @@ before they reach users or downstream systems.
 | spaCy | Industrial-strength NLP — used as the base NER engine for many PII detection pipelines, supports custom entity recognition | LLM02, DSGAI01 | <https://github.com/explosion/spaCy> |
 | detect-secrets | Yelp secrets scanner — detects API keys, tokens, and credentials in text, integrates as a pre-commit hook and CI gate | LLM02, DSGAI02, ASI03 | <https://github.com/Yelp/detect-secrets> |
 | Trufflehog | Secrets scanning for git repos, filesystems, and S3 — useful for scanning agent memory stores and LLM application codebases for leaked credentials | DSGAI02, ASI03 | <https://github.com/trufflesecurity/trufflehog> |
-| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
+| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
@@ -201,7 +201,7 @@ systems at runtime — independent of model instruction.
 | LlamaIndex | Data framework for LLM applications — RAG pipeline primitives with metadata filtering, access control integration, and context assembly controls | LLM02, DSGAI01, DSGAI15 | <https://www.llamaindex.ai> |
 | LangChain | LLM application framework — includes prompt management, chain composition, and tool integration | LLM03, ASI02 | <https://github.com/langchain-ai/langchain> |
 | SQLGuardLLM | Open-source SQL validation and rewriting for Text-to-SQL and local MCP database tools — enforces table and column policies, trusted row filters, and query limits before execution | LLM10, ASI02 | <https://github.com/jmmana/sqlguardllm> |
-| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI03, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
+| TrustGuard | Runtime security for AI agents (free tier available) that inspects prompts, responses and tool results and returns a verdict a gateway or hook enforces, so prompt injection and data loss are stopped before they take effect | LLM01, LLM02, LLM03, LLM08, ASI01, ASI02, ASI03, ASI04, ASI05, ASI06, DSGAI01, DSGAI02, DSGAI06, DSGAI08, DSGAI09, DSGAI15 | <https://neuraltrust.ai/ai-agent-security> |
 
 ---
 
