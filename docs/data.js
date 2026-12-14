@@ -30197,6 +30197,11 @@ window.CROSSWALK_DATA = [
         "name": "Open Policy Agent",
         "type": "open-source",
         "url": "https://www.openpolicyagent.org"
+      },
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
       }
     ],
     "incidents": [

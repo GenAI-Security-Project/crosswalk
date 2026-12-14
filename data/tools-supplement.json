@@ -320,6 +320,13 @@
         "url": "https://neuraltrust.ai/ai-agent-security",
         "type": "commercial"
       }
+    ],
+    "DSGAI03": [
+      {
+        "name": "TrustGuard",
+        "url": "https://neuraltrust.ai/ai-agent-security",
+        "type": "commercial"
+      }
     ]
   }
 }
