@@ -559,31 +559,21 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-SA",
-      "control_name": "Design / Security Architecture",
+      "control_id": "G-PC",
+      "control_name": "Governance / Policy & Compliance",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Define minimum data scope for each system component",
+      "notes": "Policy requiring provenance metadata for all GenAI data; Documented retention periods and deletion procedures for all GenAI data",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "G-SM",
-      "control_name": "Governance / Strategy & Metrics",
+      "control_id": "D-SR",
+      "control_name": "Design / Security Requirements",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Formalise data access review as part of security programme",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "V-AA",
-      "control_name": "Verification / Architecture Assessment",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Periodic review of declared vs actual data access per component",
+      "notes": "Provenance metadata built into data pipeline requirements; Right-to-erasure and retention limits built into system requirements",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -593,17 +583,27 @@
       "control_name": "Operations / Operational Management",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Alert when component requests data outside declared scope",
+      "notes": "Alert on loss of provenance metadata in data flows; Automated verification that data is deleted per retention schedule",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "G-PC",
-      "control_name": "Governance / Policy & Compliance",
+      "control_id": "V-RT",
+      "control_name": "Verification / Requirements-Driven Testing",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Documented policy requiring data access justification",
+      "notes": "Tests verifying provenance metadata is preserved through pipeline",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "G-SM",
+      "control_name": "Governance / Strategy & Metrics",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Provenance programme included in data governance roadmap; GenAI data lifecycle integrated into existing privacy programme",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1012,15 +1012,15 @@
     ],
     "llm_top10": [
       "LLM02",
-      "LLM03",
       "LLM05",
       "LLM09",
+      "LLM03",
       "LLM04"
     ],
     "agentic_top10": [
       "ASI03",
-      "ASI02",
-      "ASI06"
+      "ASI06",
+      "ASI02"
     ]
   },
   "changelog": [

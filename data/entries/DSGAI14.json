@@ -559,11 +559,31 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-SA",
-      "control_name": "Design / Security Architecture",
-      "tier": "Hardening",
+      "control_id": "D-SR",
+      "control_name": "Design / Security Requirements",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Treat model weights as crown-jewel assets with appropriate access controls",
+      "notes": "Define what inference data may be logged, retained, and shared",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "I-SB",
+      "control_name": "Implementation / Secure Build",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Log only what is operationally necessary; scrub sensitive data from logs",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "O-EM",
+      "control_name": "Operations / Environment Management",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Access controls, encryption, and retention policies for all inference logs",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -571,39 +591,9 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "G-PC",
       "control_name": "Governance / Policy & Compliance",
-      "tier": "Hardening",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Classify model weights; require formal access control and custodian assignment",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "V-AA",
-      "control_name": "Verification / Architecture Assessment",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Periodic review of model storage access controls",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-OM",
-      "control_name": "Operations / Operational Management",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Alert on unexpected access to model weight storage",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "G-SM",
-      "control_name": "Governance / Strategy & Metrics",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Document model IP protection controls in security programme roadmap",
+      "notes": "Documented policy on inference data retention periods and deletion",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1052,9 +1042,9 @@
     ],
     "llm_top10": [
       "LLM02",
-      "LLM04",
       "LLM05",
-      "LLM03"
+      "LLM03",
+      "LLM04"
     ],
     "agentic_top10": [
       "ASI09",

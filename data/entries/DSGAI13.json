@@ -548,11 +548,11 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-SR",
-      "control_name": "Design / Security Requirements",
-      "tier": "Foundational",
+      "control_id": "D-TA",
+      "control_name": "Design / Threat Assessment",
+      "tier": "Hardening",
       "scope": "Both",
-      "notes": "Minimum data returned per tool; response scope limitations",
+      "notes": "Model all paths where over-retrieval can expose unauthorised content",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -560,9 +560,9 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "I-SB",
       "control_name": "Implementation / Secure Build",
-      "tier": "Foundational",
+      "tier": "Hardening",
       "scope": "Both",
-      "notes": "Filter tool responses to minimum data required before passing to model",
+      "notes": "Enforce per-query entitlement filtering in retrieval pipeline",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -570,19 +570,9 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "V-ST",
       "control_name": "Verification / Security Testing",
-      "tier": "Foundational",
+      "tier": "Hardening",
       "scope": "Both",
-      "notes": "Automated tests verifying tool responses are scoped to minimum",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "G-PC",
-      "control_name": "Governance / Policy & Compliance",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "All tools reviewed for data scope before integration",
+      "notes": "Test whether queries can retrieve documents from other tenants or restricted tiers",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -590,9 +580,19 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "O-OM",
       "control_name": "Operations / Operational Management",
-      "tier": "Foundational",
+      "tier": "Hardening",
       "scope": "Both",
-      "notes": "Log all tool responses; alert on anomalous data volumes",
+      "notes": "Log all retrieved documents with user identity for forensic review",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "G-PC",
+      "control_name": "Governance / Policy & Compliance",
+      "tier": "Hardening",
+      "scope": "Both",
+      "notes": "Policy mapping corpus access to user roles and data classification",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1037,16 +1037,16 @@
   "crossrefs": {
     "llm_top10": [
       "LLM09",
-      "LLM08",
       "LLM03",
       "LLM05",
+      "LLM08",
       "LLM04"
     ],
     "agentic_top10": [
       "ASI06",
-      "ASI05",
       "ASI01",
-      "ASI02"
+      "ASI02",
+      "ASI05"
     ]
   },
   "changelog": [
