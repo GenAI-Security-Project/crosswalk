@@ -20015,7 +20015,7 @@ window.CROSSWALK_BACKLINKS = [
   {
     "framework": "NIST AI RMF 1.0",
     "control_id": "GV-1.2",
-    "control_name": "Trustworthy AI characteristics in policy",
+    "control_name": "Trustworthy AI characteristics",
     "entries": [
       {
         "id": "LLM02",
@@ -20031,7 +20031,7 @@ window.CROSSWALK_BACKLINKS = [
   {
     "framework": "NIST AI RMF 1.0",
     "control_id": "GV-1.6",
-    "control_name": "AI system inventory",
+    "control_name": "Mechanisms for inventory",
     "entries": [
       {
         "id": "LLM02",
