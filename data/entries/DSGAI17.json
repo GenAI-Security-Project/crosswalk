@@ -539,21 +539,31 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "G-PC",
-      "control_name": "Governance / Policy & Compliance",
-      "tier": "Foundational",
+      "control_id": "D-SA",
+      "control_name": "Design / Security Architecture",
+      "tier": "Hardening",
       "scope": "Both",
-      "notes": "Only approved model sources; provenance verification required",
+      "notes": "Design circuit breakers and isolation boundaries between data pipeline stages",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "I-SB",
-      "control_name": "Implementation / Secure Build",
-      "tier": "Foundational",
+      "control_id": "O-IM",
+      "control_name": "Operations / Incident Management",
+      "tier": "Hardening",
       "scope": "Both",
-      "notes": "SBOM covering base models, adapters, and ML framework dependencies",
+      "notes": "Detect correlated failures across pipeline stages; alert before full cascade; Documented runbook for data pipeline cascade scenarios",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "OWASP SAMM v2.0",
+      "control_id": "O-EM",
+      "control_name": "Operations / Environment Management",
+      "tier": "Hardening",
+      "scope": "Both",
+      "notes": "Continuous health checks across all pipeline components",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -561,29 +571,9 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "V-AA",
       "control_name": "Verification / Architecture Assessment",
-      "tier": "Foundational",
+      "tier": "Hardening",
       "scope": "Both",
-      "notes": "Architecture review validates model sourcing against policy",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "D-TA",
-      "control_name": "Design / Threat Assessment",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Model compromise scenarios for base models, adapters, and frameworks",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-OM",
-      "control_name": "Operations / Operational Management",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Track CVEs and security advisories for all model components",
+      "notes": "Verify blast radius containment design before deployment",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1046,14 +1036,14 @@
   "crossrefs": {
     "llm_top10": [
       "LLM06",
-      "LLM04",
+      "LLM07",
       "LLM05",
-      "LLM07"
+      "LLM04"
     ],
     "agentic_top10": [
       "ASI08",
-      "ASI07",
-      "ASI09"
+      "ASI09",
+      "ASI07"
     ]
   },
   "changelog": [

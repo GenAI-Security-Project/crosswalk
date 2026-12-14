@@ -549,11 +549,11 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-TA",
-      "control_name": "Design / Threat Assessment",
-      "tier": "Hardening",
+      "control_id": "D-SR",
+      "control_name": "Design / Security Requirements",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Enumerate all write paths to the corpus and attack scenarios for each",
+      "notes": "Apply data classification and redaction requirements to every input and output modality",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -561,9 +561,9 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "I-SB",
       "control_name": "Implementation / Secure Build",
-      "tier": "Hardening",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Authenticate and verify all corpus writes; hash embeddings at ingest",
+      "notes": "OCR, transcription and metadata stripping before content enters the pipeline",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -571,29 +571,9 @@
       "framework": "OWASP SAMM v2.0",
       "control_id": "V-ST",
       "control_name": "Verification / Security Testing",
-      "tier": "Hardening",
+      "tier": "Foundational",
       "scope": "Both",
-      "notes": "Attempt to inject manipulated documents; verify detection",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "O-IM",
-      "control_name": "Operations / Incident Management",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Alert on unexpected corpus changes or embedding distribution shifts",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
-      "control_id": "G-PC",
-      "control_name": "Governance / Policy & Compliance",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "All corpus changes go through a review and approval process",
+      "notes": "Test whether sensitive data passes through images, audio or metadata undetected",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -977,8 +957,8 @@
     "llm_top10": [
       "LLM02",
       "LLM05",
-      "LLM09",
       "LLM04",
+      "LLM09",
       "LLM10"
     ],
     "agentic_top10": [
