@@ -78,7 +78,6 @@
       }
     }
   ],
-  "tools": [],
   "incidents": [
     {
       "name": "ToxicSkills — 36% of 3,984 audited skills contain security flaws",

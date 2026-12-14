@@ -79,7 +79,6 @@
       }
     }
   ],
-  "tools": [],
   "incidents": [
     {
       "name": "SKILL.md to shell access in three lines of markdown (Snyk threat model)",

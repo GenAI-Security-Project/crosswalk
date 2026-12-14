@@ -805,58 +805,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "IBM Adversarial Robustness Toolbox",
-      "type": "open-source",
-      "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-    },
-    {
-      "name": "ML Privacy Meter",
-      "type": "open-source",
-      "url": "https://github.com/privacytrustlab/ml_privacy_meter"
-    },
-    {
-      "name": "TensorFlow Privacy",
-      "type": "open-source",
-      "url": "https://github.com/tensorflow/privacy"
-    },
-    {
-      "name": "OpenDP",
-      "type": "open-source",
-      "url": "https://github.com/opendp/opendp"
-    },
-    {
-      "name": "Collibra",
-      "type": "commercial",
-      "url": "https://www.collibra.com"
-    },
-    {
-      "name": "Atlan",
-      "type": "commercial",
-      "url": "https://atlan.com"
-    },
-    {
-      "name": "Apache Atlas",
-      "type": "open-source",
-      "url": "https://atlas.apache.org"
-    },
-    {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    },
-    {
-      "name": "Alation",
-      "type": "commercial",
-      "url": "https://www.alation.com"
-    },
-    {
-      "name": "ServiceNow GRC",
-      "type": "commercial",
-      "url": "https://www.servicenow.com"
-    }
-  ],
   "incidents": [
     {
       "name": "Synthetic data re-identification — de-anonymized patients from synthetic health records",

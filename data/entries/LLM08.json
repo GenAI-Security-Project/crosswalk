@@ -971,38 +971,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [
-    {
-      "name": "LLM Guard",
-      "type": "open-source",
-      "url": "https://github.com/protectai/llm-guard"
-    },
-    {
-      "name": "Garak",
-      "type": "open-source",
-      "url": "https://github.com/leondz/garak"
-    },
-    {
-      "name": "Trufflehog",
-      "type": "open-source",
-      "url": "https://github.com/trufflesecurity/trufflehog"
-    },
-    {
-      "name": "Rebuff",
-      "type": "open-source",
-      "url": "https://github.com/protectai/rebuff"
-    },
-    {
-      "name": "HashiCorp Vault",
-      "type": "commercial",
-      "url": "https://www.vaultproject.io"
-    },
-    {
-      "name": "LAAF v2.0",
-      "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "GitHub Copilot reproduces verbatim licensed code and embedded secrets",

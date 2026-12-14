@@ -144,13 +144,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - RS.MI-01: Contain injection incidents — session termination,
   downstream action review
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -213,13 +206,6 @@ outputs. CSF 2.0 data security (PR.DS) and continuous monitoring
 - RS.CO-03: Report incidents as required — data breach notification
   per applicable regulation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -279,13 +265,6 @@ context (GV.OC) are the primary categories.
 
 - RS.MI-01: Contain excessive agency incidents — suspend
   agent, review all actions taken, reverse where possible
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -358,14 +337,6 @@ dependency is clean.
   determine which deployments are affected by a compromised
   LLM component
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Grype | Open-source | <https://github.com/anchore/grype> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -437,13 +408,6 @@ stage that writes weights, not just the original training corpus.
 - RS.MI-02: Remediate poisoning — rollback to clean
   checkpoint, quarantine affected data sources
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -498,13 +462,6 @@ are the primary categories.
 - RC.RP-01: Recovery plan covers LLM service restoration —
   BCP includes LLM availability requirements, RTO/RPO defined
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -555,13 +512,6 @@ governance and people risk, not only a technical risk.
 
 - DE.CM-09: Monitor production accuracy metrics —
   hallucination rates per domain, alert on degradation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 
@@ -673,13 +623,6 @@ asset management (ID.AM) are the primary categories.
 - Patch all vector database CVEs promptly —
   CVE-2024-3584 class as urgent findings
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -736,13 +679,6 @@ reaches a shell, a browser, or a database.
 
 - RS.MI-01: Contain output injection incidents — block
   affected session, review downstream state changes
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
 
 #### Cross-references
 

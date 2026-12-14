@@ -152,14 +152,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - Red team quarterly with novel indirect injection techniques —
   document results in penetration testing records
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -217,14 +209,6 @@ over-permissive RAG retrieval.
   testing — attempt to extract sensitive data through
   crafted queries against your specific deployment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-| Private AI | Commercial | <https://private-ai.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -281,14 +265,6 @@ unintended or harmful actions when manipulated.
 - CIS 5.4: Include LLM tool access in privileged access
   management programme — quarterly review with documented
   justification for each permission
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -354,14 +330,6 @@ dependency is clean.
 - Establish responsible disclosure relationship with LLM
   vendors — defined vulnerability notification SLA
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -424,14 +392,6 @@ stage that writes weights, not just the original training corpus.
 - Apply differential privacy during training — limits
   influence of any single training example
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -488,14 +448,6 @@ causing denial of service or runaway cost.
 - Deploy sponge example detection — inputs designed to
   maximise computation identified and rejected
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -551,14 +503,6 @@ systems act upon.
   hallucination rates exceed defined thresholds per domain
 - CIS 18.1: Include misinformation scenarios in red team
   exercises — test LLM accuracy under adversarial conditions
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -682,13 +626,6 @@ and inference of sensitive information from embeddings.
 - Conduct embedding inversion testing — validate that
   source content cannot be reconstructed from embeddings
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -742,14 +679,6 @@ reaches a shell, a browser, or a database.
   tested against all interfaces consuming model responses
 - Deploy dedicated output security layer independent of
   the LLM — structural guarantee, not just validation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
 
 #### Cross-references
 

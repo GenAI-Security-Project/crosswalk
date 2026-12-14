@@ -166,16 +166,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - Red team quarterly with novel indirect injection scenarios targeting
   your specific RAG and tool configurations
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| PromptBench | Open-source | <https://github.com/microsoft/promptbench> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| Guardana | Open-source | <https://github.com/guardana/guardana> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -236,15 +226,6 @@ or improperly sanitised responses.
 - Conduct model extraction and inversion red team exercises to
   validate disclosure boundaries
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Amazon Comprehend | Commercial | <https://aws.amazon.com/comprehend/> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-| Private AI | Commercial | <https://private-ai.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -303,14 +284,6 @@ misaligned goal-following.
   model must provide a verifiable justification
 - Conduct red team exercises specifically targeting excessive agency
   through indirect prompt injection
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LangChain (with guardrails) | Open-source | <https://github.com/langchain-ai/langchain> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -378,15 +351,6 @@ dependency is clean.
 - Engage in responsible disclosure with model providers for supply
   chain vulnerability reporting
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Snyk | Commercial | <https://snyk.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -453,15 +417,6 @@ stage that writes weights, not just the original training corpus.
 - Maintain rollback capability — versioned model registry with ability
   to revert to a known-clean checkpoint
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| BackdoorBench | Open-source | <https://github.com/SCLBD/BackdoorBench> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -521,14 +476,6 @@ in denial of service or runaway cost.
 - Conduct load testing with adversarial inputs specifically designed
   to maximise cost and latency
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| Nginx (rate limiting) | Open-source | <https://nginx.org> |
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -581,14 +528,6 @@ information, erosion of trust, or reputational damage.
   to reduce hallucination in your specific domain
 - Deploy adversarial probing to identify topics where your model
   hallucinates most frequently — guard those paths
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -658,13 +597,6 @@ treat it as a security boundary.
 - Treat system prompt design as a security artefact — version
   controlled, access controlled, reviewed on change
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -716,14 +648,6 @@ to return attacker-controlled content.
   corpora
 - Deploy adversarial robustness testing against your specific
   embedding model and vector store configuration
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
-| Pinecone Canopy | Open-source | <https://github.com/pinecone-io/canopy> |
 
 #### Cross-references
 
@@ -790,14 +714,6 @@ reaches a shell, a browser, or a database.
   interfaces that consume LLM output
 - Include output injection scenarios in your adversarial test suite
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI02 Tool Misuse, ASI05 Unexpected Code Execution
@@ -836,8 +752,6 @@ to visualise coverage across the LLM Top 10.
 - [OWASP AI Testing Guide](https://owasp.org/www-project-ai-testing-guide/)
 - [OWASP AIVSS](https://aivss.owasp.org)
 - [MITRE ATLAS case studies](https://atlas.mitre.org/studies/)
-- [Guardana rule catalog — LLM01:2026 prompt-injection checks](https://github.com/guardana/guardana/blob/v1.0.0rc2/docs/generated/rule-catalog.md)
-- [Guardana detection limits](https://github.com/guardana/guardana/blob/v1.0.0rc2/docs/generated/detection-limits.md)
 
 ---
 

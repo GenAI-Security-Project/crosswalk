@@ -1062,68 +1062,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "OpenTelemetry",
-      "type": "open-source",
-      "url": "https://opentelemetry.io"
-    },
-    {
-      "name": "Resilience4j",
-      "type": "open-source",
-      "url": "https://resilience4j.readme.io"
-    },
-    {
-      "name": "LangSmith",
-      "type": "commercial",
-      "url": "https://smith.langchain.com"
-    },
-    {
-      "name": "Claroty",
-      "type": "commercial",
-      "url": "https://claroty.com"
-    },
-    {
-      "name": "Prometheus",
-      "type": "open-source",
-      "url": "https://prometheus.io"
-    },
-    {
-      "name": "Netflix Hystrix",
-      "type": "open-source",
-      "url": "https://github.com/Netflix/Hystrix"
-    },
-    {
-      "name": "LiteLLM",
-      "type": "open-source",
-      "url": "https://github.com/BerriAI/litellm"
-    },
-    {
-      "name": "Kong Gateway",
-      "type": "open-source",
-      "url": "https://github.com/Kong/kong"
-    },
-    {
-      "name": "Istio",
-      "type": "open-source",
-      "url": "https://istio.io"
-    },
-    {
-      "name": "PagerDuty",
-      "type": "commercial",
-      "url": "https://www.pagerduty.com"
-    },
-    {
-      "name": "AgentOps",
-      "url": "https://github.com/AgentOps-AI/agentops",
-      "type": "open-source"
-    },
-    {
-      "name": "Agentic Security",
-      "url": "https://github.com/msoedov/agentic_security",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "AutoGPT and BabyAGI — uncontrolled web browsing and file system access",

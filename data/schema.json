@@ -200,29 +200,6 @@
         }
       }
     },
-    "tools": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {
-          "name": {
-            "type": "string"
-          },
-          "url": {
-            "type": "string",
-            "format": "uri"
-          },
-          "type": {
-            "type": "string",
-            "enum": [
-              "open-source",
-              "commercial",
-              "both"
-            ]
-          }
-        }
-      }
-    },
     "incidents": {
       "type": "array",
       "description": "Known real-world incidents referencing this vulnerability",

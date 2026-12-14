@@ -470,15 +470,6 @@ input, select { font-family: inherit; }
 .tier-Hardening { background: var(--me-bg); color: var(--me); }
 .tier-Advanced { background: var(--cr-bg); color: var(--cr); }
 
-/* Tool chips in modal */
-.tool-list { display: flex; flex-wrap: wrap; gap: 8px; }
-.tool-chip {
-  background: var(--bg-alt); border: 1px solid var(--border);
-  border-radius: 6px; padding: 6px 12px; font-size: .82rem;
-}
-.tool-chip a { font-weight: 500; }
-.tool-chip .tool-type { font-size: .72rem; color: var(--text-muted); margin-left: 4px; }
-
 /* Incident chips in modal */
 .incident-chip {
   background: var(--bg-alt); border: 1px solid var(--border);
@@ -1164,82 +1155,8 @@ input, select { font-family: inherit; }
   'use strict';
 
   // ══════════════════════════════════════════════════════════════════════════════
-  // Tools, Recipes, Glossary — embedded data
+  // Recipes, Glossary — embedded data
   // ══════════════════════════════════════════════════════════════════════════════
-
-  var TOOLS_DATA = [
-    { name: "Garak", description: "LLM vulnerability scanner \u2014 probes for prompt injection, jailbreaks, data extraction, hallucination, and dozens of other failure modes across 100+ detectors", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM02","LLM07","ASI01"], url: "https://github.com/leondz/garak" },
-    { name: "PyRIT", description: "Microsoft Python Risk Identification Toolkit \u2014 adversarial probing framework for LLM applications with orchestrators for multi-turn attack simulation", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM03","ASI01","ASI02"], url: "https://github.com/Azure/PyRIT" },
-    { name: "Promptfoo", description: "LLM testing framework \u2014 runs automated test suites against LLM responses, supports red team scenarios and regression testing", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM07","ASI01"], url: "https://github.com/promptfoo/promptfoo" },
-    { name: "Invariant Analyzer", description: "Agentic system security analyser \u2014 detects policy violations in agent traces, validates tool call sequences, identifies unsafe action chains", category: "Adversarial Testing & Red Teaming", risks: ["ASI01","ASI02","ASI10"], url: "https://github.com/invariantlabs-ai/invariant" },
-    { name: "Inspect AI", description: "UK AI Safety Institute evaluation framework \u2014 structured LLM evals with solvers, scorers, and dataset support for reproducible safety testing", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM07","ASI01"], url: "https://github.com/UKGovernmentBEIS/inspect_ai" },
-    { name: "TextAttack", description: "Adversarial NLP attack library \u2014 16+ attack recipes for text classification, NLI, and sequence-to-sequence models; includes augmentation and training modules", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM09"], url: "https://github.com/QData/TextAttack" },
-    { name: "Counterfit", description: "Microsoft adversarial ML attack framework \u2014 automated attacks against AI models including evasion, inversion, and extraction", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM09","ASI01"], url: "https://github.com/Azure/counterfit" },
-    { name: "Foolbox", description: "Python adversarial attack library \u2014 gradient-based, decision-based, and score-based attacks for neural networks; most-cited adversarial ML library", category: "Adversarial Testing & Red Teaming", risks: ["LLM09","LLM04"], url: "https://github.com/bethgelab/foolbox" },
-    { name: "Mindgard", description: "AI security testing platform \u2014 automated adversarial testing, model vulnerability scanning, and continuous security monitoring for production AI", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","ASI01","LLM09"], url: "https://github.com/Mindgard/cli" },
-    { name: "Agentic Security", description: "Open-source scanner for agentic AI systems \u2014 tests for goal hijacking, tool abuse, lateral movement, and cascade failures in multi-agent deployments", category: "Adversarial Testing & Red Teaming", risks: ["ASI01","ASI02","ASI07","ASI08"], url: "https://github.com/msoedov/agentic_security" },
-    { name: "OpenAI Evals", description: "OpenAI evaluation framework \u2014 build and run custom eval suites for LLMs with structured datasets, completion functions, and metric reporting", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM07","LLM03"], url: "https://github.com/openai/evals" },
-    { name: "PurpleLlama CyberSecEval", description: "Meta benchmark suite for LLM cybersecurity evaluation \u2014 covers insecure code generation, prompt injection, and cyberattack assistance detection", category: "Adversarial Testing & Red Teaming", risks: ["LLM01","LLM10","LLM08"], url: "https://github.com/meta-llama/PurpleLlama" },
-    { name: "LLM Guard", description: "Production-grade input and output scanning library \u2014 detects prompt injection, toxic content, PII leakage, secrets, and insecure output patterns in real time", category: "Prompt Injection Detection", risks: ["LLM01","LLM02","LLM08"], url: "https://github.com/protectai/llm-guard" },
-    { name: "Rebuff", description: "Self-hardening prompt injection detector \u2014 two-layer defence combining heuristics and a dedicated LLM-based classifier", category: "Prompt Injection Detection", risks: ["LLM01","ASI01"], url: "https://github.com/protectai/rebuff" },
-    { name: "Vigil", description: "LLM prompt injection detection library \u2014 scans inputs for injection patterns using vector similarity, YARA rules, and canary token detection", category: "Prompt Injection Detection", risks: ["LLM01","LLM08"], url: "https://github.com/deadbits/vigil-llm" },
-    { name: "LangKit", description: "WhyLabs LLM monitoring toolkit \u2014 includes prompt injection and jailbreak detection, toxicity scoring, and semantic drift detection", category: "Prompt Injection Detection", risks: ["LLM01","LLM07"], url: "https://github.com/whylabs/langkit" },
-    { name: "Microsoft Presidio", description: "PII detection and anonymisation framework \u2014 supports 20+ entity types, multiple languages, extensible with custom recognisers, integrates with RAG pipelines", category: "Output Scanning & Redaction", risks: ["LLM02","DSGAI01","DSGAI09"], url: "https://github.com/microsoft/presidio" },
-    { name: "spaCy", description: "Industrial-strength NLP \u2014 used as the base NER engine for many PII detection pipelines, supports custom entity recognition", category: "Output Scanning & Redaction", risks: ["LLM02","DSGAI01"], url: "https://github.com/explosion/spaCy" },
-    { name: "detect-secrets", description: "Yelp secrets scanner \u2014 detects API keys, tokens, and credentials in text, integrates as a pre-commit hook and CI gate", category: "Output Scanning & Redaction", risks: ["LLM02","DSGAI02","ASI03"], url: "https://github.com/Yelp/detect-secrets" },
-    { name: "Trufflehog", description: "Secrets scanning for git repos, filesystems, and S3 \u2014 useful for scanning agent memory stores and LLM application codebases for leaked credentials", category: "Output Scanning & Redaction", risks: ["DSGAI02","ASI03"], url: "https://github.com/trufflesecurity/trufflehog" },
-    { name: "Great Expectations", description: "Data quality and validation framework \u2014 define expectations on dataset structure, statistical properties, and content; validate at ingestion with full reporting", category: "Data Validation & Ingestion Security", risks: ["LLM05","DSGAI05","DSGAI21"], url: "https://greatexpectations.io" },
-    { name: "Pandera", description: "DataFrame validation library \u2014 schema validation, statistical tests, and custom checks for pandas and polars DataFrames in training pipelines", category: "Data Validation & Ingestion Security", risks: ["LLM05","DSGAI05"], url: "https://pandera.readthedocs.io" },
-    { name: "CleanLab", description: "Data-centric AI toolbox \u2014 detects label errors, outliers, and data quality issues in training datasets, including AI-generated annotation quality assessment", category: "Data Validation & Ingestion Security", risks: ["LLM05","DSGAI05"], url: "https://github.com/cleanlab/cleanlab" },
-    { name: "OWASP ZAP", description: "Web application security scanner \u2014 DAST for LLM API endpoints, tests for injection vulnerabilities in interfaces consuming LLM output", category: "Data Validation & Ingestion Security", risks: ["LLM10","DSGAI12"], url: "https://www.zaproxy.org" },
-    { name: "WhyLogs", description: "Data profiling and drift detection for ML pipelines \u2014 statistical profiling, data quality constraints, and monitoring with WhyLabs integration", category: "Data Validation & Ingestion Security", risks: ["DSGAI05","DSGAI17","LLM04"], url: "https://github.com/whylabs/whylogs" },
-    { name: "Evidently", description: "ML model and data monitoring \u2014 data drift detection, model performance tracking, bias analysis, and automated reporting", category: "Data Validation & Ingestion Security", risks: ["DSGAI17","LLM07","DSGAI05"], url: "https://github.com/evidentlyai/evidently" },
-    { name: "Semgrep", description: "Static analysis for code security \u2014 rules for detecting insecure LLM output handling patterns in application code", category: "Data Validation & Ingestion Security", risks: ["LLM10","DSGAI12"], url: "https://semgrep.dev" },
-    { name: "Weaviate", description: "Open-source vector database \u2014 built-in RBAC, multi-tenancy, authentication, encrypted storage, and audit logging; the most security-mature open-source vector store", category: "Vector Store Security", risks: ["LLM09","DSGAI13","ASI06"], url: "https://weaviate.io" },
-    { name: "Qdrant", description: "High-performance vector database \u2014 collection-level API key authentication, payload filtering, and access control; patch CVE-2024-3584 before production deployment", category: "Vector Store Security", risks: ["LLM09","DSGAI13"], url: "https://qdrant.tech" },
-    { name: "Chroma", description: "Lightweight embedding store \u2014 suitable for development; requires additional hardening before production use", category: "Vector Store Security", risks: ["LLM09","DSGAI13"], url: "https://www.trychroma.com" },
-    { name: "Pinecone Canopy", description: "Open-source RAG framework \u2014 includes context engine, query engine, and chat engine with namespace-based isolation", category: "Vector Store Security", risks: ["DSGAI11","DSGAI13"], url: "https://github.com/pinecone-io/canopy" },
-    { name: "ML Privacy Meter", description: "Measures privacy risks of ML models \u2014 membership inference attacks, attribute inference, and reconstruction attack simulation", category: "Vector Store Security", risks: ["DSGAI18","LLM02"], url: "https://github.com/privacytrustlab/ml_privacy_meter" },
-    { name: "CycloneDX", description: "Software Bill of Materials standard and toolchain \u2014 ML-BOM supports model components, training datasets, and AI-specific metadata; 20+ language plugins", category: "Supply Chain & SBOM", risks: ["LLM04","DSGAI04","ASI04"], url: "https://cyclonedx.org" },
-    { name: "ModelScan", description: "Scanning tool for ML model files \u2014 detects malicious code embedded in serialised model formats before loading", category: "Supply Chain & SBOM", risks: ["LLM04","DSGAI04","ASI04"], url: "https://github.com/protectai/modelscan" },
-    { name: "OWASP Dependency-Check", description: "Identifies known vulnerable components in project dependencies \u2014 integrates with CI/CD pipelines to gate on CVE findings", category: "Supply Chain & SBOM", risks: ["LLM04","ASI04"], url: "https://owasp.org/www-project-dependency-check/" },
-    { name: "Syft", description: "SBOM generation tool by Anchore \u2014 generates SBOMs in CycloneDX and SPDX formats from container images and filesystems", category: "Supply Chain & SBOM", risks: ["LLM04","ASI04"], url: "https://github.com/anchore/syft" },
-    { name: "MLflow", description: "ML lifecycle management \u2014 experiment tracking, model registry, model serving, and artifact versioning for end-to-end ML pipeline governance", category: "Supply Chain & SBOM", risks: ["LLM10","DSGAI05","DSGAI06"], url: "https://github.com/mlflow/mlflow" },
-    { name: "Grype", description: "Vulnerability scanner that pairs with Syft \u2014 scans SBOMs for known CVEs in LLM dependencies and inference runtime packages", category: "Supply Chain & SBOM", risks: ["LLM04","ASI04"], url: "https://github.com/anchore/grype" },
-    { name: "HashiCorp Vault", description: "Secrets management platform \u2014 dynamic secret generation, short-lived credential issuance, automatic rotation, audit logging", category: "Agent Identity & Credentials", risks: ["ASI03","DSGAI02"], url: "https://www.vaultproject.io" },
-    { name: "SPIFFE and SPIRE", description: "Workload identity framework \u2014 issues cryptographic identity documents to workloads, enabling mutual TLS for A2A communication without long-lived secrets", category: "Agent Identity & Credentials", risks: ["ASI03","ASI07"], url: "https://spiffe.io" },
-    { name: "Teleport", description: "Identity-aware infrastructure access \u2014 zero-trust access for agents, full session recording, short-lived certificates", category: "Agent Identity & Credentials", risks: ["ASI03","ASI07"], url: "https://goteleport.com" },
-    { name: "cert-manager", description: "Kubernetes certificate manager \u2014 automates TLS certificate issuance and rotation for agent-to-agent communication", category: "Agent Identity & Credentials", risks: ["ASI07"], url: "https://cert-manager.io" },
-    { name: "Langfuse", description: "Open-source LLM observability platform \u2014 traces, spans, scores, and session-level analytics with self-hosting option; supports PII masking before storage", category: "Observability & Monitoring", risks: ["DSGAI14","ASI10"], url: "https://langfuse.com" },
-    { name: "Helicone", description: "LLM observability and gateway \u2014 request/response logging, cost tracking, user analytics; open-source self-hosted version available", category: "Observability & Monitoring", risks: ["DSGAI14","LLM06"], url: "https://www.helicone.ai" },
-    { name: "OpenTelemetry", description: "Vendor-neutral observability framework \u2014 standard for traces, metrics, and logs across LLM infrastructure", category: "Observability & Monitoring", risks: ["DSGAI14","LLM06","ASI08"], url: "https://opentelemetry.io" },
-    { name: "TruLens", description: "LLM application evaluation and monitoring \u2014 RAG triad evaluation, hallucination detection, feedback functions", category: "Observability & Monitoring", risks: ["LLM07","DSGAI21"], url: "https://github.com/truera/trulens" },
-    { name: "Arize Phoenix", description: "Open-source LLM observability \u2014 tracing, evaluation, embedding visualization, and retrieval quality analysis for LLM applications", category: "Observability & Monitoring", risks: ["LLM07","ASI06","DSGAI01"], url: "https://github.com/Arize-AI/phoenix" },
-    { name: "AgentOps", description: "Agent observability platform \u2014 session replay, cost tracking, error analysis, and compliance monitoring for autonomous AI agents", category: "Observability & Monitoring", risks: ["ASI01","ASI07","ASI08","ASI10"], url: "https://github.com/AgentOps-AI/agentops" },
-    { name: "LangSmith", description: "LangChain tracing and evaluation platform \u2014 production monitoring, dataset management, and automated testing for LLM applications (free tier available)", category: "Observability & Monitoring", risks: ["LLM01","LLM03","ASI01"], url: "https://smith.langchain.com" },
-    { name: "Weave", description: "Weights & Biases LLM evaluation and tracing framework \u2014 track experiments, evaluate outputs, and monitor production LLM applications", category: "Observability & Monitoring", risks: ["LLM07","LLM01","ASI01"], url: "https://github.com/wandb/weave" },
-    { name: "OpenLLMetry", description: "OpenTelemetry instrumentation for LLMs \u2014 vendor-neutral observability with automatic tracing for OpenAI, Anthropic, Cohere, and 20+ providers", category: "Observability & Monitoring", risks: ["DSGAI01","DSGAI14","ASI07"], url: "https://github.com/traceloop/openllmetry" },
-    { name: "Deepchecks", description: "ML testing and monitoring \u2014 data integrity checks, model performance monitoring, RAG evaluation, and drift detection", category: "Observability & Monitoring", risks: ["DSGAI05","DSGAI21"], url: "https://deepchecks.com" },
-    { name: "LiteLLM", description: "LLM API gateway and proxy \u2014 unified interface for 100+ LLMs with built-in rate limiting, cost tracking, per-user budgets, and request/response logging", category: "Rate Limiting & API Security", risks: ["LLM06","ASI08"], url: "https://github.com/BerriAI/litellm" },
-    { name: "Kong Gateway", description: "API gateway \u2014 rate limiting, authentication, request transformation, and plugin ecosystem", category: "Rate Limiting & API Security", risks: ["LLM06","DSGAI17"], url: "https://github.com/Kong/kong" },
-    { name: "Traefik", description: "Cloud-native reverse proxy and load balancer \u2014 rate limiting, circuit breakers, middleware for LLM API traffic management", category: "Rate Limiting & API Security", risks: ["LLM06","ASI08"], url: "https://traefik.io" },
-    { name: "Guardrails AI", description: "Open-source framework for adding guardrails to LLM applications \u2014 validators for output structure, content policy, PII detection, SQL injection prevention", category: "Guardrails & Policy Enforcement", risks: ["LLM03","ASI01","ASI02"], url: "https://github.com/guardrails-ai/guardrails" },
-    { name: "NeMo Guardrails", description: "NVIDIA programmable guardrails toolkit \u2014 Colang-based policy language for defining topical, safety, and action guardrails", category: "Guardrails & Policy Enforcement", risks: ["LLM03","ASI01","ASI02"], url: "https://github.com/NVIDIA/NeMo-Guardrails" },
-    { name: "LlamaIndex", description: "Data framework for LLM applications \u2014 RAG pipeline primitives with metadata filtering, access control integration, and context assembly controls", category: "Guardrails & Policy Enforcement", risks: ["LLM02","DSGAI01","DSGAI15"], url: "https://www.llamaindex.ai" },
-    { name: "LangChain", description: "LLM application framework \u2014 includes prompt management, chain composition, and tool integration", category: "Guardrails & Policy Enforcement", risks: ["LLM03","ASI02"], url: "https://github.com/langchain-ai/langchain" },
-    { name: "Velociraptor", description: "Digital forensics and incident response platform \u2014 endpoint visibility and hunting capability for OT Windows hosts running LLM applications", category: "OT & ICS Security", risks: ["LLM01","LLM05","ASI10"], url: "https://github.com/Velocidex/velociraptor" },
-    { name: "OpenSearch", description: "Open-source search and analytics \u2014 SIEM capability for correlating OT security events, LLM audit logs, and agent behaviour anomalies", category: "OT & ICS Security", risks: ["LLM06","ASI08","ASI10"], url: "https://opensearch.org" },
-    { name: "Wazuh", description: "Open-source security platform \u2014 SIEM, XDR, and compliance management; integrates with OT environments for file integrity monitoring and log analysis", category: "OT & ICS Security", risks: ["LLM01","ASI10"], url: "https://wazuh.com" },
-    { name: "MITRE Caldera for OT", description: "Adversary emulation framework with ICS/OT plugins \u2014 test detection capabilities against MITRE ATT&CK for ICS techniques", category: "OT & ICS Security", risks: ["LLM01","LLM05","ASI01"], url: "https://github.com/mitre/caldera" },
-    { name: "GNS3", description: "Network simulation platform \u2014 model OT network zones and test LLM deployment architectures before production rollout", category: "OT & ICS Security", risks: [], url: "https://www.gns3.com" },
-    { name: "RAGAS", description: "RAG evaluation framework \u2014 measures faithfulness, answer relevance, context precision, and context recall", category: "Evaluation & Benchmarking", risks: ["LLM07","DSGAI21"], url: "https://github.com/explodinggradients/ragas" },
-    { name: "DeepEval", description: "LLM evaluation framework \u2014 14+ evaluation metrics including hallucination, bias, toxicity, answer relevance, and custom metrics", category: "Evaluation & Benchmarking", risks: ["LLM07","DSGAI21"], url: "https://github.com/confident-ai/deepeval" },
-    { name: "EleutherAI LM Eval Harness", description: "Standardised evaluation framework \u2014 runs models against 200+ academic benchmarks; detect unexpected capability changes post fine-tuning", category: "Evaluation & Benchmarking", risks: ["LLM05","DSGAI04"], url: "https://github.com/EleutherAI/lm-evaluation-harness" },
-    { name: "IBM Adversarial Robustness Toolbox", description: "ML adversarial robustness library \u2014 poisoning attacks, evasion attacks, membership inference, model extraction, and defences", category: "Evaluation & Benchmarking", risks: ["LLM05","DSGAI04","DSGAI18"], url: "https://github.com/Trusted-AI/adversarial-robustness-toolbox" },
-    { name: "MCP Inspector", description: "Official MCP debugging and testing tool \u2014 inspect tool schemas, test tool calls, validate descriptor integrity", category: "MCP-Specific Tools", risks: ["ASI02","ASI04","DSGAI06"], url: "https://github.com/modelcontextprotocol/inspector" },
-    { name: "MCP Python SDK", description: "Official Python SDK for MCP servers \u2014 use as the base for building secure MCP servers with typed schemas and validation", category: "MCP-Specific Tools", risks: ["ASI02","ASI04"], url: "https://github.com/modelcontextprotocol/python-sdk" },
-    { name: "MCP TypeScript SDK", description: "Official TypeScript SDK \u2014 same as Python SDK for Node.js deployments", category: "MCP-Specific Tools", risks: ["ASI02","ASI04"], url: "https://github.com/modelcontextprotocol/typescript-sdk" }
-  ];
 
   var RECIPES_DATA = [
     { id: "R-01", title: "Access-Controlled Retrieval", part: "RAG Pipeline Security", threat: "LLM02 Sensitive Information Disclosure \u2014 users retrieve documents they are not authorised to access through the RAG interface.", risks: ["LLM02"], hasCode: true },
@@ -1672,7 +1589,7 @@ input, select { font-family: inherit; }
     '/frameworks': renderFrameworks,
     '/crosswalk': renderCrosswalk,
     '/incidents': renderIncidents,
-    '/tools': renderTools,
+    '/tools': renderToolsPointer,
     '/recipes': renderRecipes,
     '/glossary': renderGlossary,
     '/score': renderScore,
@@ -2084,7 +2001,6 @@ input, select { font-family: inherit; }
   function buildEntryCard(entry) {
     var fwCount = new Set(entry.mappings.map(function(m) { return m.framework; })).size;
     var incCount = entry.incidents ? entry.incidents.length : 0;
-    var toolCount = entry.tools ? entry.tools.length : 0;
 
     var card = el('div', {
       className: 'entry-card',
@@ -2110,7 +2026,6 @@ input, select { font-family: inherit; }
     stats.appendChild(el('span', {}, fwCount + ' frameworks'));
     stats.appendChild(el('span', {}, entry.mappings.length + ' controls'));
     if (incCount > 0) stats.appendChild(el('span', {}, incCount + ' incidents'));
-    if (toolCount > 0) stats.appendChild(el('span', {}, toolCount + ' tools'));
     inner.appendChild(stats);
 
     card.appendChild(inner);
@@ -2241,25 +2156,6 @@ input, select { font-family: inherit; }
           incSection.appendChild(chip);
         });
         body.appendChild(incSection);
-      }
-
-      // Tools
-      if (entry.tools && entry.tools.length > 0) {
-        var toolSection = el('div', { className: 'modal-section' });
-        toolSection.appendChild(el('div', { className: 'modal-section-title' }, 'Tools (' + entry.tools.length + ')'));
-        var toolList = el('div', { className: 'tool-list' });
-        entry.tools.forEach(function(t) {
-          var chip = el('span', { className: 'tool-chip' });
-          if (t.url) {
-            chip.appendChild(el('a', { href: t.url, target: '_blank', rel: 'noopener' }, t.name));
-          } else {
-            chip.appendChild(document.createTextNode(t.name));
-          }
-          chip.appendChild(el('span', { className: 'tool-type' }, '\u00B7 ' + t.type));
-          toolList.appendChild(chip);
-        });
-        toolSection.appendChild(toolList);
-        body.appendChild(toolSection);
       }
 
       // Cross-references
@@ -2896,162 +2792,16 @@ input, select { font-family: inherit; }
   }
 
   // ══════════════════════════════════════════════════════════════════════════════
-  // Tools page
+  // Tools: the crosswalk does not list tools. An old #/tools link shows a
+  // pointer to the OWASP AI Security Solutions Landscape, which the nav link
+  // already opens directly.
   // ══════════════════════════════════════════════════════════════════════════════
-  function renderTools(container) {
-    var state = { category: '', search: '' };
-
-    // Compute categories
-    var categories = [];
-    var catSet = {};
-    TOOLS_DATA.forEach(function(t) {
-      if (!catSet[t.category]) { catSet[t.category] = 0; }
-      catSet[t.category]++;
-    });
-    categories = Object.keys(catSet).sort();
-
-    // Summary stats
-    var summary = el('div', { className: 'incident-summary' });
-    [['Total Tools', TOOLS_DATA.length], ['Categories', categories.length]].forEach(function(s) {
-      var card = el('div', { className: 'fw-stat-card' });
-      card.appendChild(el('div', { className: 'num' }, String(s[1])));
-      card.appendChild(el('div', { className: 'label' }, s[0]));
-      summary.appendChild(card);
-    });
-    container.appendChild(summary);
-
-    // Filter bar
-    var filterBar = el('div', { className: 'filter-bar' });
-    var filterInner = el('div', { className: 'filter-bar-inner' });
-
-    // Search
-    var searchWrap = el('div', { className: 'search-wrap' });
-    var searchSvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    searchSvg.setAttribute('width', '14');
-    searchSvg.setAttribute('height', '14');
-    searchSvg.setAttribute('viewBox', '0 0 24 24');
-    searchSvg.setAttribute('fill', 'none');
-    searchSvg.setAttribute('stroke', 'currentColor');
-    searchSvg.setAttribute('stroke-width', '2');
-    searchSvg.innerHTML = '<circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>';
-    searchWrap.appendChild(searchSvg);
-    var searchInput = el('input', {
-      className: 'search-input',
-      type: 'search',
-      placeholder: 'Search tools\u2026',
-      'aria-label': 'Search tools'
-    });
-    searchWrap.appendChild(searchInput);
-    filterInner.appendChild(searchWrap);
-
-    // Category pills
-    var catGroup = el('div', { className: 'pill-group' });
-    var allPill = el('button', { className: 'pill active' }, 'All');
-    allPill.addEventListener('click', function() {
-      catGroup.querySelectorAll('.pill').forEach(function(b) { b.classList.remove('active'); });
-      allPill.classList.add('active');
-      state.category = '';
-      renderCards();
-    });
-    catGroup.appendChild(allPill);
-    categories.forEach(function(cat) {
-      var p = el('button', { className: 'pill' }, cat);
-      p.addEventListener('click', function() {
-        catGroup.querySelectorAll('.pill').forEach(function(b) { b.classList.remove('active'); });
-        p.classList.add('active');
-        state.category = cat;
-        renderCards();
-      });
-      catGroup.appendChild(p);
-    });
-    filterInner.appendChild(catGroup);
-
-    var countLabel = el('span', { className: 'filter-count' });
-    filterInner.appendChild(countLabel);
-    filterBar.appendChild(filterInner);
-    container.appendChild(filterBar);
-
-    // Card grid
-    var grid = el('div', { className: 'card-grid' });
-    container.appendChild(grid);
-
-    searchInput.addEventListener('input', debounce(function() {
-      state.search = searchInput.value.trim().toLowerCase();
-      renderCards();
-    }, 150));
-
-    function filterTools() {
-      return TOOLS_DATA.filter(function(t) {
-        if (state.category && t.category !== state.category) return false;
-        if (state.search) {
-          var q = state.search;
-          if (t.name.toLowerCase().indexOf(q) === -1 &&
-              t.description.toLowerCase().indexOf(q) === -1 &&
-              t.category.toLowerCase().indexOf(q) === -1 &&
-              !t.risks.some(function(r) { return r.toLowerCase().indexOf(q) !== -1; }))
-            return false;
-        }
-        return true;
-      });
-    }
-
-    function renderCards() {
-      var visible = filterTools();
-      countLabel.textContent = visible.length + ' of ' + TOOLS_DATA.length + ' tools';
-      grid.innerHTML = '';
-
-      if (visible.length === 0) {
-        var empty = el('div', { className: 'empty-state' });
-        empty.appendChild(el('h3', {}, 'No tools match'));
-        empty.appendChild(el('p', {}, 'Try adjusting your filters.'));
-        grid.appendChild(empty);
-        return;
-      }
-
-      visible.forEach(function(tool) {
-        var card = el('div', {
-          className: 'incident-card',
-          tabindex: '0',
-          role: 'button',
-          'aria-label': tool.name
-        });
-        var inner = el('div', { className: 'incident-card-inner' });
-
-        var head = el('div', { className: 'incident-card-head' });
-        head.appendChild(el('span', { className: 'badge-cat' }, tool.category));
-        tool.risks.forEach(function(r) {
-          head.appendChild(el('span', { className: 'incident-entry-badge' }, r));
-        });
-        inner.appendChild(head);
-
-        inner.appendChild(el('div', { className: 'incident-card-title' }, tool.name));
-
-        var desc = el('div', { className: 'incident-card-date' });
-        desc.style.whiteSpace = 'normal';
-        desc.textContent = tool.description;
-        inner.appendChild(desc);
-
-        var linkBtn = el('a', {
-          href: tool.url,
-          target: '_blank',
-          rel: 'noopener',
-          className: 'pill',
-          style: 'display:inline-block;margin-top:8px;font-size:.78rem;'
-        });
-        linkBtn.textContent = 'Open \u2192';
-        linkBtn.addEventListener('click', function(e) { e.stopPropagation(); });
-        inner.appendChild(linkBtn);
-
-        card.appendChild(inner);
-        card.addEventListener('click', function() { window.open(tool.url, '_blank'); });
-        card.addEventListener('keydown', function(e) {
-          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); window.open(tool.url, '_blank'); }
-        });
-        grid.appendChild(card);
-      });
-    }
-
-    renderCards();
+  var SOLUTIONS_LANDSCAPE_URL = 'https://genai.owasp.org/ai-security-solutions-landscape/';
+  function renderToolsPointer(container) {
+    var p = el('p', {}, 'The crosswalk does not list tools. See the ');
+    p.appendChild(el('a', { href: SOLUTIONS_LANDSCAPE_URL, target: '_blank', rel: 'noopener' }, 'OWASP AI Security Solutions Landscape'));
+    p.appendChild(document.createTextNode('.'));
+    container.appendChild(p);
   }
 
   // ══════════════════════════════════════════════════════════════════════════════

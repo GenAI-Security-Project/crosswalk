@@ -190,13 +190,6 @@ is a SOC 2 gap finding.
 - Threat intelligence programme informing injection
   detection logic (CC9.2 threat intelligence)
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -272,13 +265,6 @@ included in the audit scope explicitly.
 - Privacy impact assessment for LLM deployments —
   P1.1 privacy management evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity and Privilege Abuse
@@ -341,13 +327,6 @@ assessment — autonomous action risks identified) also apply.
   CC7.4 security testing evidence
 - Formally specify permitted action graphs — CC5.2
   detailed control activity documentation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -427,13 +406,6 @@ CC9.2), model and component updates managed through change management
 - Establish responsible disclosure with LLM vendors —
   CC9.2 contractual obligation evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -504,13 +476,6 @@ stage that writes weights, not just the original training corpus.
 - Continuous model output monitoring — CC7.2 ongoing
   anomaly detection evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory and Context Poisoning
@@ -574,14 +539,6 @@ DoS risks identified) also apply.
 - Conduct availability incident drills — CC7.3 incident
   response preparedness evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -637,13 +594,6 @@ CC7 (monitoring — accuracy degradation detected) also apply.
   control evidence
 - Conduct domain-specific accuracy testing — CC7.4
   security testing evidence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 
@@ -771,13 +721,6 @@ data is increasingly reflected in SOC 2 audit expectations.
 - Patch all known vector database CVEs — CC8.1
   change management evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory and Context Poisoning
@@ -840,13 +783,6 @@ reaches a shell, a browser, or a database.
   control activity evidence
 - Include output injection in security testing programme —
   CC7.4 results retained as audit evidence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
 
 #### Cross-references
 

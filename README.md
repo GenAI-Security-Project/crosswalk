@@ -282,7 +282,6 @@ Every file answers one question: **which controls from framework X address vulne
 | **Mapping review state** | <!-- stats:frameworks-draft -->2 of 26 carry candidate DRAFT rows only — CoSAI · EU AI Act Code of Practice<!-- /stats --> — see [docs/SCHEMA_V2_MIGRATION.md](docs/SCHEMA_V2_MIGRATION.md) |
 | **Framework freshness** | <!-- stats:freshness -->5 current · 2 behind upstream · 20 unchecked<!-- /stats --> — see [docs/FRESHNESS_SLA.md](docs/FRESHNESS_SLA.md) |
 | **21** implementation recipes | Production-ready Python patterns |
-| **70+** open-source tools | Catalogued and organised by function |
 | **25** eval profiles | Runnable Garak (13) + PyRIT (6) + LAAF (6) tests mapped to OWASP entries |
 | **<!-- stats:frameworks-mapped -->26<!-- /stats -->** compliance reports | Per-framework gap assessments auto-generated from data layer (MD, CSV, JSON, OSCAL) |
 | **<!-- stats:incidents -->166<!-- /stats -->** documented incidents | Real-world + research incidents with MAESTRO layer attribution (MD, CSV, JSON, STIX 2.1) |
@@ -425,7 +424,7 @@ All free. All open-source. Built for practitioners.
 | File | Contents |
 |---|---|
 | [shared/RECIPES.md](shared/RECIPES.md) | 21 security implementation patterns with working Python — RAG, MCP, OT, Agentic, Data Pipeline |
-| [shared/TOOLS.md](shared/TOOLS.md) | 70+ open-source security tools organised by function |
+| [shared/TOOLS.md](shared/TOOLS.md) | Pointer: tools and solutions are listed in the [OWASP AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/), not here |
 | [shared/GLOSSARY.md](shared/GLOSSARY.md) | Unified terminology across LLM, ASI, and DSGAI source lists |
 | [shared/SEVERITY.md](shared/SEVERITY.md) | Severity definitions and AIVSS alignment |
 | [shared/TEMPLATE.md](shared/TEMPLATE.md) | Canonical template for new mapping file contributors |
@@ -532,7 +531,7 @@ crosswalk/
 │
 ├── shared/
 │   ├── RECIPES.md                   ← 21 implementation patterns (Python code)
-│   ├── TOOLS.md                     ← 70+ open-source tools catalogue
+│   ├── TOOLS.md                     ← Pointer to the OWASP AI Security Solutions Landscape
 │   ├── GLOSSARY.md                  ← Unified terminology
 │   ├── SEVERITY.md                  ← Severity definitions + AIVSS alignment
 │   └── TEMPLATE.md                  ← Canonical template for new mapping files
@@ -541,7 +540,6 @@ crosswalk/
 │   ├── schema.json                  ← JSON Schema (Draft 7) for entry files
 │   ├── incidents.json               ← <!-- stats:incidents -->166<!-- /stats --> incidents with MAESTRO layer attribution
 │   ├── incidents-schema.json        ← JSON Schema for incidents
-│   ├── tools-supplement.json        ← Supplemental tools merged at generation time
 │   ├── entries/                     ← <!-- stats:entries -->51<!-- /stats --> machine-readable entry JSON files
 │   └── README.md                    ← Data layer docs, jq query examples
 │
@@ -896,7 +894,8 @@ redaction, differential privacy, retention enforcement).
 ## Contributing
 
 Contributions are welcome — new framework mappings, updated controls, new implementation recipes,
-translations, and additional tool entries.
+and translations. Tools and products go to the
+[OWASP AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/), not to this repository.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the file template, PR process, and contribution guidelines. All
 contributors are listed in the CHANGELOG.

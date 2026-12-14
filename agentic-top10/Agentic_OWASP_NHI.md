@@ -138,14 +138,6 @@ stolen long-lived tokens for extended periods before revocation.
 - Continuous NHI monitoring across all agent sessions —
   unusual access patterns correlated with goal state analysis
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Entro Security | Commercial | <https://entro.security> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -207,13 +199,6 @@ the agent's credential scope permits.
   invocation scope approaches limits, reduce automatically
 - Conduct tool credential abuse red team exercises —
   attempt lateral movement using tool-scoped tokens
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
 
 #### Cross-references
 
@@ -279,15 +264,6 @@ it to agent identities addresses ASI03 almost entirely.
   machine identity use from human sessions triggers alert
 - NHI-4: Implement PKI-backed agent identities — certificate-
   based authentication for all agent-to-system connections
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-| Entro Security | Commercial | <https://entro.security> |
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
 
 #### Cross-references
 
@@ -497,14 +473,6 @@ spoofing and man-in-the-middle attacks.
 - Continuous A2A credential anomaly detection — unusual
   authentication patterns flagged immediately
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| cert-manager | Open-source | <https://cert-manager.io> |
-| Linkerd | Open-source | <https://linkerd.io> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI02 Agent Identity & Credential Exposure
@@ -667,14 +635,6 @@ can operate indefinitely post-detection.
 - Post-incident NHI audit — full credential usage review
   for the period before rogue detection to assess
   what access was leveraged
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Entro Security | Commercial | <https://entro.security> |
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
 
 #### Cross-references
 

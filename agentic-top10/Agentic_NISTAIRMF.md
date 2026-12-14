@@ -166,14 +166,6 @@ control lacks an anchor.
 - Include agent goal hijack in board-level AI risk reporting —
   GV-1.7 governance objective with measurable detection targets
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| Invariant Analyzer | Open-source | <https://github.com/invariantlabs-ai/invariant> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -245,14 +237,6 @@ and irreversibility classification before the agent deploys.
 - MG-2.2: Automated tool disable on anomalous invocation
   detection — kill switch per tool class, not just per agent
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Invariant Analyzer | Open-source | <https://github.com/invariantlabs-ai/invariant> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling, LLM03 Excessive Agency
@@ -319,14 +303,6 @@ not optional for agentic deployments.
   all systems the agent has access to, documented in ISMS
 - MG-2.2: Automated credential rotation triggered on any
   anomaly detection signal — not just scheduled rotation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-| Entro Security | Commercial | <https://entro.security> |
 
 #### Cross-references
 
@@ -395,14 +371,6 @@ component inventory.
   all strategic component vendors — defined vulnerability
   notification path with response SLA
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain
@@ -469,14 +437,6 @@ is a separate, elevated risk category that requires its own treatment.
 - GV-1.7: Include agent code execution capability in board-level
   AI risk reporting — explicit governance sign-off required
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| gVisor | Open-source | <https://gvisor.dev> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| Bandit | Open-source | <https://github.com/PyCQA/bandit> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -542,14 +502,6 @@ sessions without any visible triggering event.
 - GV-1.6: Include agent memory governance in board-level
   AI data governance reporting
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| LlamaIndex | Open-source | <https://www.llamaindex.ai> |
-| Langfuse | Open-source | <https://langfuse.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -611,14 +563,6 @@ requires its own risk assessment.
   authentication methods and encryption standards
 - Continuous A2A anomaly detection — flag unexpected
   message patterns and out-of-scope content
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Linkerd | Open-source | <https://linkerd.io> |
-| cert-manager | Open-source | <https://cert-manager.io> |
 
 #### Cross-references
 
@@ -684,14 +628,6 @@ Critical severity — see `Agentic_ISA62443.md` for OT-specific controls.
 - GV-4.2: Cross-functional team accountable for cascade
   risk governance — AI, security, operations, and
   safety engineering represented
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Resilience4j | Open-source | <https://resilience4j.readme.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -819,14 +755,6 @@ covered in the evaluation programme (MS-2.5) and incident response
 - GV-1.7: Include rogue agent detection in board-level AI
   risk reporting — detection rate as a measurable governance
   objective reviewed quarterly
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Langfuse | Open-source | <https://langfuse.com> |
-| Helicone | Open-source | <https://www.helicone.ai> |
-| Weights & Biases | Commercial | <https://wandb.ai> |
 
 #### Cross-references
 

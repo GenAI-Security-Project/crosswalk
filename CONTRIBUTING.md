@@ -20,7 +20,6 @@ researchers, and practitioners at any experience level.
 - **New framework mappings** — a framework not yet covered
 - **Control updates** — a framework has released a new version
 - **Incident references** — a real-world incident that illustrates a vulnerability
-- **Tool additions** — an open-source tool relevant to a mapping entry
 - **OT/ICS specifics** — industrial context for any mapping entry
 - **Translations** — see `/i18n/` for language stubs
 - **Bug fixes** — broken links, incorrect control IDs, typos
@@ -76,7 +75,6 @@ Every mapping file must follow this structure:
    - Real-world reference (if known)
    - Framework control table (Control, ID, Description, Tier, Scope)
    - Mitigations by tier (Foundational / Hardening / Advanced)
-   - Tools table (Name, Type, Link)
    - Cross-references (other source lists + other frameworks)
 8. Implementation priority table
 9. References

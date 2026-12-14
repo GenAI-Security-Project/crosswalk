@@ -1066,43 +1066,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "CycloneDX",
-      "type": "open-source",
-      "url": "https://cyclonedx.org"
-    },
-    {
-      "name": "ModelScan",
-      "type": "open-source",
-      "url": "https://github.com/protectai/modelscan"
-    },
-    {
-      "name": "OWASP Dependency-Check",
-      "type": "open-source",
-      "url": "https://owasp.org/www-project-dependency-check/"
-    },
-    {
-      "name": "MCP Inspector",
-      "type": "open-source",
-      "url": "https://github.com/modelcontextprotocol/inspector"
-    },
-    {
-      "name": "Syft",
-      "type": "open-source",
-      "url": "https://github.com/anchore/syft"
-    },
-    {
-      "name": "Snyk",
-      "type": "commercial",
-      "url": "https://snyk.io"
-    },
-    {
-      "name": "Sigstore",
-      "type": "open-source",
-      "url": "https://www.sigstore.dev"
-    }
-  ],
   "incidents": [
     {
       "name": "Hugging Face model repository pickle-based malware supply chain",

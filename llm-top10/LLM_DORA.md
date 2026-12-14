@@ -173,15 +173,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - Art. 13: Document injection incidents and lessons learned; update
   protection controls based on post-incident analysis
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| PyRIT | Open-source | <https://github.com/Azure/PyRIT> |
-| DORA RTS/ITS | Reference | <https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -241,15 +232,6 @@ and maintain governance frameworks covering AI data handling (Art. 5–7).
   incidents; test regulatory reporting procedures
 - Art. 13: Establish post-incident learning processes for data
   disclosure events; update controls based on root cause analysis
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Nightfall DLP | Commercial | <https://www.nightfall.ai> |
 
 #### Cross-references
 
@@ -311,15 +293,6 @@ entities to maintain ICT risk governance covering AI autonomy risk
   only pre-approved action sequences can execute in production
 - Art. 5–7: Include AI autonomy limits in regulatory reporting;
   document controls and residual risk
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -385,15 +358,6 @@ dependency is clean.
   monitor concentration risk across AI providers
 - Extend ML SBOM to cover runtime dynamic components; track at
   inference time
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
 
 #### Cross-references
 
@@ -466,15 +430,6 @@ stage that writes weights, not just the original training corpus.
 - Art. 13: Establish training data forensics playbook; procedures for
   isolating poisoned records and determining impact on model weights
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -530,15 +485,6 @@ recovery policies for AI service continuity (Art. 12).
   verify backup deployments under production load
 - Art. 11: Document AI service RTO and RPO per DORA requirements;
   include in regulatory reporting
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| AWS Budgets / Azure Cost Management | Commercial | <https://aws.amazon.com/aws-cost-management/aws-budgets/> |
 
 #### Cross-references
 
@@ -597,15 +543,6 @@ improvement from misinformation incidents (Art. 13).
   resilience assessment; track accuracy trends over time
 - Art. 5–7: Include misinformation risk in board-level risk reporting
   for financial AI deployments
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Ragas | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -675,15 +612,6 @@ treat it as a security boundary.
 - Art. 9: Implement secrets detection in CI/CD pipelines; flag prompt
   configuration files containing potential credentials before deployment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -740,15 +668,6 @@ embedding security in resilience testing (Art. 24–27).
   poisoning, retrieval manipulation, and cross-tenant data leakage
 - Art. 13: Document embedding security incidents; update protection
   controls based on lessons learned
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| Milvus | Open-source | <https://milvus.io> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
 
 #### Cross-references
 
@@ -823,15 +742,6 @@ reaches a shell, a browser, or a database.
   update boundary validation policy from each finding
 - Art. 9: Enforce allowlisted output formats at the gateway so an
   unrecognised content type never reaches a rendering or execution sink
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| DORA RTS/ITS | Reference | <https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act> |
 
 #### Cross-references
 

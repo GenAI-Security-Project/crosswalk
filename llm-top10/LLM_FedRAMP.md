@@ -176,15 +176,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - RA-5: Document red-team findings as POA&M items; track remediation
   through the FedRAMP authorisation lifecycle
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| PyRIT | Open-source | <https://github.com/Azure/PyRIT> |
-| NIST SP 800-53A | Reference | <https://csrc.nist.gov/publications/detail/sp/800-53a/rev-5/final> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -246,15 +237,6 @@ training data stores (AC-3).
 - SC-28: Include data extraction testing in FedRAMP annual assessments;
   document residual memorisation risk in SSP
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| AWS CloudTrail / Azure Monitor | Commercial | <https://aws.amazon.com/cloudtrail/> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Privilege Escalation
@@ -314,15 +296,6 @@ autonomy risk (PM-9).
   autonomous action scope changes require explicit security sign-off
 - Formally specify permitted action graphs; only pre-approved action
   sequences can execute in production
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
 
 #### Cross-references
 
@@ -389,15 +362,6 @@ dependency is clean.
   continuous monitoring; reassess annually or on significant change
 - Extend ML SBOM to cover runtime dynamic components — MCP servers,
   plugins, and tools fetched at inference time
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
 
 #### Cross-references
 
@@ -474,15 +438,6 @@ stage that writes weights, not just the original training corpus.
 - SR-2: Conduct ongoing monitoring of training data supply chain;
   re-assess risk on schedule aligned with FedRAMP continuous monitoring
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -540,15 +495,6 @@ restricting resource access (CM-7).
   thresholds adjust dynamically under sustained attack
 - Document AI service RTO and RPO in FedRAMP contingency plan; include
   consumption incidents in tabletop exercises
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| AWS Budgets / Azure Cost Management | Commercial | <https://aws.amazon.com/aws-cost-management/aws-budgets/> |
 
 #### Cross-references
 
@@ -608,15 +554,6 @@ review of AI behaviour and outputs (AU-6).
   document hallucination risk and mitigations in SSP
 - AU-6: Implement automated hallucination detection in continuous
   monitoring; integrate with incident response for high-impact contexts
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Ragas | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -688,15 +625,6 @@ treat it as a security boundary.
 - AU-2: Integrate prompt extraction detection into FedRAMP continuous
   monitoring; automate alerting and incident creation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -755,15 +683,6 @@ infrastructure (RA-5).
   of stored vectors
 - SI-3: Implement continuous monitoring of embedding store integrity;
   alert on unexpected bulk modifications or access pattern anomalies
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| Milvus | Open-source | <https://milvus.io> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
 
 #### Cross-references
 
@@ -841,15 +760,6 @@ reaches a shell, a browser, or a database.
   unrecognised type never reaches a rendering or execution sink
 - CM-7: Gate assistant-generated code entering a repository behind the same
   review and SAST controls as any other change
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| FedRAMP | Reference | <https://www.fedramp.gov> |
 
 #### Cross-references
 

@@ -200,14 +200,6 @@ Art. 10/15 violations for high-risk systems: up to **€15M or 3% global
 turnover**. GDPR Art. 25 violations: up to **€20M or 4% global turnover**.
 Both can apply to the same incident.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-| Private AI | Commercial | <https://private-ai.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -263,14 +255,6 @@ directly applicable to identity and access controls in agentic systems.
 #### Fines exposure
 
 Art. 15 cybersecurity violations: up to **€15M or 3% global turnover**.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
 
 #### Cross-references
 
@@ -330,13 +314,6 @@ their organisation.
 #### Fines exposure
 
 Art. 29 deployer obligation violations: up to **€15M or 3% global turnover**.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Zscaler (CASB) | Commercial | <https://www.zscaler.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security> |
 
 #### Cross-references
 
@@ -400,14 +377,6 @@ prevention, detection, and response.
 Art. 10 data governance violations: up to **€15M or 3% global turnover**.
 Art. 55 systemic risk violations: up to **€35M or 7% global turnover**.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain, LLM05 Data and Model Poisoning
@@ -469,14 +438,6 @@ interfaces.
 
 Art. 15 violations: up to **€15M or 3% global turnover**.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| Pandera | Open-source | <https://pandera.readthedocs.io> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -533,13 +494,6 @@ inherit, and deployers must verify.
 #### Fines exposure
 
 Art. 25 value chain violations: up to **€15M or 3% global turnover**.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
 
 #### Cross-references
 
@@ -598,14 +552,6 @@ high-risk systems and GPAI models, not a best practice.
 
 Art. 10 violations: up to **€15M or 3% global turnover**.
 Art. 53 GPAI documentation violations: up to **€15M or 3% global turnover**.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| OpenMetadata | Open-source | <https://open-metadata.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -684,13 +630,6 @@ specific articles and fine exposure.
 - Post-market monitoring under Art. 17
 - Incident reporting to national authorities
 - Annual review of risk classification as system evolves
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| EU AI Office guidance | Reference | <https://digital-strategy.ec.europa.eu/en/policies/ai-office> |
 
 #### Cross-references
 
@@ -940,14 +879,6 @@ human oversight failure and an Art. 15 cybersecurity failure simultaneously.
 Art. 14 human oversight violations: up to **€15M or 3% global turnover**.
 Art. 15 cybersecurity violations: up to **€15M or 3% global turnover**.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Semgrep | Open-source | <https://semgrep.dev> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Immuta | Commercial | <https://www.immuta.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -1002,13 +933,6 @@ as components of the AI system.
 #### Fines exposure
 
 Art. 15 violations: up to **€15M or 3% global turnover**.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant (with API key auth) | Open-source | <https://qdrant.tech> |
 
 #### Cross-references
 

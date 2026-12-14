@@ -179,14 +179,6 @@ and improperly redacted outputs.
 - A.8.12: Implement real-time DLP with automated blocking on
   sensitive pattern detection in output streams
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-| Private AI | Commercial | <https://private-ai.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -250,14 +242,6 @@ movement across all systems the agent has access to.
   token usage patterns across agent sessions
 - Automated credential rotation triggered on any anomaly
   detection signal — not just scheduled rotation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-| Entro Security | Commercial | <https://entro.security> |
 
 #### Cross-references
 
@@ -326,14 +310,6 @@ mishandle this data with no contractual protections in place.
   are used, what data categories are shared, and compliance
   with the acceptable use policy
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Zscaler (CASB) | Commercial | <https://www.zscaler.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI07 Data Governance, DSGAI08 Non-Compliance
@@ -397,14 +373,6 @@ downstream deployments until detected and remediated.
   pipeline dependencies — alert on compromised components
 - Apply differential privacy during training — document
   privacy budget as evidence of A.8.11 data masking control
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
 
 #### Cross-references
 
@@ -473,14 +441,6 @@ to achieve arbitrary file write on the vector DB host.
 - Deploy content-aware ingestion monitoring — detect and alert
   on adversarially crafted payloads before pipeline completion
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| Pandera | Open-source | <https://pandera.readthedocs.io> |
-| OWASP ZAP (API fuzzing) | Open-source | <https://www.zaproxy.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -538,13 +498,6 @@ APIs receive full context payloads with no data minimisation.
   data patterns from leaving the controlled environment
 - Contractual right-to-audit for all strategic tool providers
   receiving sensitive agent context
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
 
 #### Cross-references
 
@@ -606,14 +559,6 @@ derived AI representations.
   components — policy-driven expiry, not manual deletion
 - Generate and maintain a Data Bill of Materials (DBoM) for
   all production AI systems — auditable provenance chain
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| OpenMetadata | Open-source | <https://open-metadata.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -679,14 +624,6 @@ common violation patterns.
 - Contractual compliance cascade — ensure all AI vendors
   and sub-processors carry equivalent compliance obligations
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| Osano | Commercial | <https://www.osano.com> |
-| GDPR.eu compliance guides | Reference | <https://gdpr.eu> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI07 Data Governance
@@ -745,14 +682,6 @@ long after the stated retention period.
 - A.8.12: Monitor for multimodal content appearing in
   unexpected contexts — logs, embeddings, or outputs containing
   content derived from sensitive uploads
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| AWS Macie | Commercial | <https://aws.amazon.com/macie/> |
-| Google Cloud DLP | Commercial | <https://cloud.google.com/dlp> |
 
 #### Cross-references
 
@@ -814,14 +743,6 @@ of sensitive source data.
   generation methodology, quality thresholds, re-identification
   risk acceptance criteria, and review cadence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Gretel AI | Commercial | <https://gretel.ai> |
-| Synthetic Data Vault | Open-source | <https://sdv.dev> |
-| ARX Anonymisation Tool | Open-source | <https://arx.deidentifier.org> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI08 Non-Compliance, DSGAI18 Inference & Reconstruction
@@ -879,13 +800,6 @@ system prompt contamination between sessions.
   is not sourced from the current user's authorised scope
 - Cryptographic session isolation for highest-risk tenants —
   per-tenant encryption keys on all stored context
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Pinecone Canopy | Open-source | <https://github.com/pinecone-io/canopy> |
 
 #### Cross-references
 
@@ -957,14 +871,6 @@ a high-privilege service account with no row-level enforcement.
   the model into generating destructive queries through
   crafted natural language inputs
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Semgrep | Open-source | <https://semgrep.dev> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Immuta | Commercial | <https://www.immuta.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -1029,14 +935,6 @@ snapshot endpoints, and unauthenticated collection access are common.
 - Implement embedding access monitoring — alert on bulk
   vector extraction patterns indicating scraping or exfiltration
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant (with API key auth) | Open-source | <https://qdrant.tech> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM09 Vector and Embedding Weaknesses
@@ -1095,14 +993,6 @@ exfiltration path for sensitive information.
 - A.8.15: Separate telemetry tiers by sensitivity — operational
   metrics with long retention, full payload traces with short
   retention and elevated access controls
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Langfuse | Open-source | <https://langfuse.com> |
-| Helicone | Open-source | <https://www.helicone.ai> |
 
 #### Cross-references
 
@@ -1165,13 +1055,6 @@ injected content.
   requesting user's authorised access scope
 - A.5.14: Formal data flow documentation for every RAG
   pipeline — reviewed on change, auditable
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LlamaIndex | Open-source | <https://www.llamaindex.ai> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
 
 #### Cross-references
 
@@ -1241,13 +1124,6 @@ for data exfiltration.
   providers — right-to-audit, incident notification,
   zero training use on enterprise data
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Akamai Workforce Protector (formerly LayerX) | Commercial | <https://www.akamai.com/products/akamai-workforce-protector> |
-| Microsoft Intune | Commercial | <https://learn.microsoft.com/en-us/mem/intune/> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI10 Rogue Agents
@@ -1313,13 +1189,6 @@ silent misinformation at inference time.
   that backup restoration produces correct retrieval results,
   not just structural integrity
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Resilience4j | Open-source | <https://resilience4j.readme.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -1382,13 +1251,6 @@ records that were present in training or retrieval corpora.
 - Deploy adversarial robustness testing specifically targeting
   reconstruction attacks on your model and embedding configuration
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure, LLM09 Vector and Embedding Weaknesses
@@ -1448,13 +1310,6 @@ to third-party contractors with limited data handling controls.
   that preserve annotation-relevant properties
 - Right-to-audit contractual provision for all strategic
   labelling vendors handling sensitive data
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Label Studio | Open-source | <https://labelstud.io> |
-| Scale AI | Commercial | <https://scale.com> |
 
 #### Cross-references
 
@@ -1516,13 +1371,6 @@ original weights.
   patterns
 - Legal and technical response capability for discovered
   replicated models — include in incident response planning
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Watermarking via Watermark-Anything | Open-source | <https://github.com/facebookresearch/watermark-anything> |
-| Fiddler AI | Commercial | <https://www.fiddler.ai> |
 
 #### Cross-references
 
@@ -1594,14 +1442,6 @@ rather than the model, requiring no training access.
 - Dataset Bill of Materials (DBoM) with cryptographic
   provenance chain — detect any unauthorised modification
   to retrieval corpora post-ingestion
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| Deepchecks | Open-source | <https://deepchecks.com> |
-| TruLens | Open-source | <https://github.com/truera/trulens> |
 
 #### Cross-references
 

@@ -161,14 +161,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - GV-1.7: Include prompt injection risk treatment in board-level
   AI risk reporting
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| NIST AI RMF Playbook | Reference | <https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -234,14 +226,6 @@ risk measurement, and managed data protection controls.
 - MG-2.4: Implement machine unlearning readiness — versioned
   data-to-model linkage enabling targeted retraining on erasure request
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Private AI | Commercial | <https://private-ai.com> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -300,14 +284,6 @@ requirements, and managed response to autonomous action incidents.
   excessive agency through indirect prompt injection
 - Formally specify permitted action graphs — only pre-approved
   action sequences can execute in production
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -373,14 +349,6 @@ dependency is clean.
 - GV-1.6: Establish responsible disclosure relationships with model
   and tool providers — ensure supply chain vulnerability reporting
   path is defined and tested
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
 
 #### Cross-references
 
@@ -452,14 +420,6 @@ stage that writes weights, not just the original training corpus.
 - GV-1.6: Establish dataset governance policy — all training data
   must have documented provenance, approval, and quality attestation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -520,14 +480,6 @@ response to availability incidents.
 - Implement adaptive rate limiting with real-time system load
   awareness — thresholds adjust dynamically under attack conditions
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -586,14 +538,6 @@ governance of AI-generated content quality.
   defined thresholds
 - GV-1.7: Include AI content accuracy in board-level AI risk
   reporting for regulated industries
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -664,13 +608,6 @@ treat it as a security boundary.
 - GV-1.6: Treat system prompt design as a security design review
   artefact — include in your SDLC security gates
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -728,14 +665,6 @@ systems.
   corpora — measure privacy budget consumption
 - MG-2.2: Establish vector store integrity monitoring with
   automated alerts on anomalous content injection
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 
@@ -798,14 +727,6 @@ reaches a shell, a browser, or a database.
   downstream consumers, independent of the model
 - GV-1.7: Include output security requirements in AI procurement
   standards — vendors must demonstrate output handling controls
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
 
 #### Cross-references
 

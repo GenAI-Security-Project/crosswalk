@@ -640,47 +640,6 @@ function parseControlTable(sectionBody, frameworkName, qr) {
 }
 
 /**
- * Parse the Tools subsection.
- * Returns Tool[]
- */
-function parseTools(sectionBody) {
-  const subsections = extractSubsections(sectionBody);
-  const toolsSection = subsections.find(s => /^tools?/i.test(s.heading));
-  if (!toolsSection) return [];
-
-  const rows = parseTable(toolsSection.body);
-  const tools = [];
-  const seen  = new Set();
-
-  for (const cols of rows) {
-    if (!cols.length) continue;
-
-    const name = extractIdAndUrl(cols[0]).text;
-    if (!name || seen.has(name.toLowerCase())) continue;
-
-    // Type: second column, or infer from name
-    const typeRaw = (cols[1] || '').toLowerCase();
-    const type = typeRaw.includes('commercial') ? 'commercial'
-               : typeRaw.includes('both')       ? 'both'
-               : 'open-source';
-
-    // URL: look for https:// in any column
-    let url = null;
-    for (const col of cols) {
-      const u = col.match(/https?:\/\/[^\s|)>]+/);
-      if (u) { url = u[0].replace(/[)>.,]+$/, ''); break; }
-    }
-
-    seen.add(name.toLowerCase());
-    const tool = { name, type };
-    if (url) tool.url = url;
-    tools.push(tool);
-  }
-
-  return tools;
-}
-
-/**
  * Parse Cross-references subsection.
  * Returns { llm_top10?: string[], agentic_top10?: string[], dsgai_2026?: string[] }
  */
@@ -726,27 +685,10 @@ function parseAudience(content) {
 
 // ─── Merge helpers ────────────────────────────────────────────────────────────
 
-function mergeTools(existing, incoming) {
-  const seen = new Set(existing.map(t => t.name.toLowerCase()));
-  for (const t of incoming) {
-    if (!seen.has(t.name.toLowerCase())) {
-      existing.push(t);
-      seen.add(t.name.toLowerCase());
-    }
-  }
-}
-
 function mergeCrossRefs(existing, incoming) {
   for (const [key, ids] of Object.entries(incoming)) {
     existing[key] = [...new Set([...(existing[key] || []), ...ids])];
   }
-}
-
-function mergeTools(existing, supplement) {
-  // Append supplemental tools not already present (match by name)
-  const names = new Set(existing.map(t => t.name));
-  const added = supplement.filter(t => !names.has(t.name));
-  return [...existing, ...added];
 }
 
 function mergeAudiences(existing, incoming) {
@@ -815,18 +757,6 @@ function main() {
     console.log(`  Loaded incidents: ${incDb.incidents.length} entries from data/incidents.json`);
   }
 
-  // Load supplemental tools from data/tools-supplement.json if available
-  const toolsSupplementFile = path.join(ROOT, 'data', 'tools-supplement.json');
-  const toolsSupplement = {};   // entryId -> Tool[]
-  if (fs.existsSync(toolsSupplementFile)) {
-    const ts = JSON.parse(fs.readFileSync(toolsSupplementFile, 'utf8'));
-    for (const [eid, tools] of Object.entries(ts.tools || {})) {
-      toolsSupplement[eid] = tools;
-    }
-    const count = Object.values(ts.tools || {}).reduce((n, t) => n + t.length, 0);
-    console.log(`  Loaded tools-supplement: ${count} tool entries from data/tools-supplement.json`);
-  }
-
   // Target IDs
   const targetIds = SINGLE_ID
     ? [SINGLE_ID.toUpperCase()]
@@ -838,7 +768,6 @@ function main() {
     if (!VULNERABILITIES[id]) { console.error(`Unknown ID: ${id}`); process.exit(1); }
     acc[id] = {
       mappings:   [],
-      tools:      [],
       crossrefs:  {},
       audiences:  [],
     };
@@ -867,11 +796,9 @@ function main() {
       const qr = quickRef[id];
 
       const mappings = parseControlTable(section, framework, qr);
-      const tools    = parseTools(section);
       const xrefs    = parseCrossRefs(section);
 
       acc[id].mappings.push(...mappings);
-      acc[id].tools = mergeTools(acc[id].tools, tools);
       mergeCrossRefs(acc[id].crossrefs, xrefs);
       acc[id].audiences = mergeAudiences(acc[id].audiences, fileAudience);
 
@@ -917,7 +844,6 @@ function main() {
       aivss_score: AIVSS_SCORES[id] ?? null,
       audience:    data.audiences.length ? data.audiences : defaultAudience(vuln.source_list),
       mappings:    withEvidence(id, data.mappings, failureIndex),
-      tools:       mergeTools(data.tools, toolsSupplement[id] || []),
       incidents:   incidentsByEntry[id] || [],
       crossrefs:   data.crossrefs,
       changelog: [
@@ -961,7 +887,7 @@ function main() {
     const json    = JSON.stringify(entry, null, 2);
 
     if (DRY_RUN) {
-      console.log(`  [dry-run] Would write ${outPath} (${data.mappings.length} mappings, ${data.tools.length} tools)`);
+      console.log(`  [dry-run] Would write ${outPath} (${data.mappings.length} mappings)`);
     } else {
       writeIfChanged(outPath, json);
       written++;

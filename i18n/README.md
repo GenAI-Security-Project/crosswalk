@@ -64,7 +64,6 @@ highest-impact files:
 |---|---|
 | `llm-top10/LLM_ISO27001.md` | Globally certified standard — broadest applicability |
 | `shared/RECIPES.md` | Implementation patterns — most actionable for engineers |
-| `shared/TOOLS.md` | Tool catalogue — widely referenced |
 
 ### Tier 3 — Complete coverage
 
