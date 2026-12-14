@@ -137,14 +137,6 @@ silent data exfiltration engine via indirect prompt injection.
 - Deploy multi-agent consensus for high-stakes decisions
 - Red team with indirect injection scenarios quarterly
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| PromptBench | Open-source | <https://github.com/microsoft/promptbench> |
-| OWASP AITG test cases | Open-source | <https://owasp.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection
@@ -195,14 +187,6 @@ attacker.
 - Runtime kill-switch per tool class if anomalous behaviour detected
 - Maintain signed inventory of all approved MCP servers and tool versions
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Koi Security | Commercial | <https://www.koi.ai> |
-| Invariant Analyzer | Open-source | <https://github.com/invariantlabs-ai/invariant> |
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling, LLM03 Excessive Agency
@@ -251,14 +235,6 @@ enabling attacker reuse across sessions and environments.
 - Ephemeral identity architecture — agent identity is dynamically assigned per task, non-reusable
 - Continuous NHI (Non-Human Identity) monitoring for anomalous token usage patterns
 - Automated credential rotation triggered on any anomaly detection
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-| Entro Security | Commercial | <https://entro.security> |
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
 
 #### Cross-references
 
@@ -309,14 +285,6 @@ behaviour.
 - Sandboxed evaluation environment for new tools before production promotion
 - Dataset Bill of Materials (DBoM) for all training and retrieval data
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| Snyk | Commercial | <https://snyk.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain
@@ -363,14 +331,6 @@ the agent's code generation capability.
 - Hardware-level sandboxing for high-risk code execution workloads
 - Formal verification of agent code generation boundaries
 - Real-time execution monitoring with automatic kill on anomaly
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Semgrep | Open-source | <https://semgrep.dev> |
-| Bandit | Open-source | <https://github.com/PyCQA/bandit> |
-| gVisor | Open-source | <https://gvisor.dev> |
 
 #### Cross-references
 
@@ -420,14 +380,6 @@ malicious data in persistent memory, enabling long-term behavioural manipulation
 - Memory segmentation by trust domain — untrusted external content cannot pollute internal memory
 - Automated memory auditing for adversarial content post-ingestion
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LlamaIndex | Open-source | <https://www.llamaindex.ai> |
-| Chroma | Open-source | <https://www.trychroma.com> |
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -471,14 +423,6 @@ multi-agent clusters.
 - Mutual TLS (mTLS) for all A2A channels in production
 - Zero-trust mesh for multi-agent orchestration — every message independently verified
 - Anomaly detection on A2A communication patterns
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Linkerd | Open-source | <https://linkerd.io> |
-| cert-manager | Open-source | <https://cert-manager.io> |
 
 #### Cross-references
 
@@ -525,14 +469,6 @@ into physical process control. See ISA/IEC 62443 and NIST SP 800-82 crosswalks f
 - Automated human-in-the-loop triggers when cascade indicators detected
 - Chaos engineering — intentional failure injection testing across multi-agent workflows
 - Real-time cascade detection with automated kill-switch per agent segment
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Resilience4j | Open-source | <https://resilience4j.readme.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
 
 #### Cross-references
 
@@ -624,14 +560,6 @@ or ASI06 attack that has gone undetected.
 - Multi-agent consensus for high-stakes decisions — a rogue single agent cannot act unilaterally
 - Formal specification of agent intended behaviour — machine-verifiable contracts
 - Real-time forensic capability — full reproducible trace of every agent decision
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weights & Biases | Commercial | <https://wandb.ai> |
-| Helicone | Open-source | <https://www.helicone.ai> |
-| Langfuse | Open-source | <https://langfuse.com> |
 
 #### Cross-references
 

@@ -183,15 +183,6 @@ demonstrate compliance with DORA operational resilience requirements.
 - Art. 8: Map data store dependencies; ensure complete logging coverage
   across all AI pipeline stages
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Elasticsearch | Open-source | <https://www.elastic.co> |
-| Splunk | Commercial | <https://www.splunk.com> |
-| AWS CloudTrail / Azure Monitor | Commercial | <https://aws.amazon.com/cloudtrail/> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -251,15 +242,6 @@ demonstrate regulatory compliance.
 - Art. 5–7: Include data visibility in board-level risk reporting
 - Deploy real-time data flow visualisation for all AI pipelines
 - Art. 8: Implement continuous data asset discovery and reconciliation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| OpenLineage | Open-source | <https://openlineage.io> |
-| Collibra | Commercial | <https://www.collibra.com> |
-| Alation | Commercial | <https://www.alation.com> |
 
 #### Cross-references
 
@@ -321,15 +303,6 @@ both DORA and GDPR oversight.
 - Art. 8: Implement continuous shadow AI discovery with automated
   alerting and remediation workflows
 - Art. 5–7: Include shadow AI risk in board-level risk reporting
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Nightfall DLP | Commercial | <https://www.nightfall.ai> |
-| Netskope | Commercial | <https://www.netskope.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security/business/cloud-apps-defender> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
 
 #### Cross-references
 
@@ -399,15 +372,6 @@ or biased credit decisions.
 - Art. 9: Conduct backdoor detection on model weights before production
   deployment; establish poisoning forensics playbook
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning
@@ -472,15 +436,6 @@ or legally restricted data.
 - Art. 28–44: Conduct on-site assessment of critical data sources;
   verify provenance practices
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| OpenLineage | Open-source | <https://openlineage.io> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning
@@ -532,15 +487,6 @@ impact analysis when data quality issues or poisoning events are detected.
   effects of data quality issues
 - Art. 12: Include lineage in DORA business continuity testing
 - Art. 5–7: Include lineage coverage in board-level risk reporting
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenLineage | Open-source | <https://openlineage.io> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| dbt | Open-source | <https://www.getdbt.com> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -596,15 +542,6 @@ of the originals.
 - Art. 5–7: Include aggregation risk in board-level risk reporting
 - Deploy continuous aggregation risk assessment with automated
   sensitivity scoring
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -670,15 +607,6 @@ PII, credit data, trading strategies, or regulatory-protected information.
 - Art. 13: Establish data leakage forensics playbook; procedures for
   scope determination and regulatory notification
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Nightfall DLP | Commercial | <https://www.nightfall.ai> |
-| AWS Macie / Azure Purview | Commercial | <https://aws.amazon.com/macie/> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure, LLM08 Hidden Context Exposure
@@ -733,15 +661,6 @@ advantages.
   encryption; use trusted execution environments for inference
 - Art. 28–44: Conduct IP protection assessments of critical AI
   vendors; verify isolation controls
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| Nightfall DLP | Commercial | <https://www.nightfall.ai> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| AWS KMS / Azure Key Vault | Commercial | <https://aws.amazon.com/kms/> |
 
 #### Cross-references
 
@@ -798,15 +717,6 @@ data for model training and testing, making privacy validation critical.
   sophisticated re-identification vectors
 - Art. 13: Implement continuous privacy monitoring for synthetic
   data pipelines; track privacy metrics over time
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Gretel AI | Commercial | <https://gretel.ai> |
-| SDV | Open-source | <https://sdv.dev> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
 
 #### Cross-references
 
@@ -865,15 +775,6 @@ particularly challenging.
 - Art. 12: Include retention in DORA business continuity testing;
   verify deletion procedures work across backup media
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| AWS S3 Lifecycle / Azure Lifecycle Management | Commercial | <https://aws.amazon.com/s3/> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -927,15 +828,6 @@ derived data to avoid disputes and ensure regulatory compliance.
   for AI training data
 - Art. 28–44: Conduct periodic ownership and rights audits for
   third-party AI data
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Collibra | Commercial | <https://www.collibra.com> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| Alation | Commercial | <https://www.alation.com> |
 
 #### Cross-references
 
@@ -991,15 +883,6 @@ respects both DORA requirements and data subject rights.
 - Art. 17–23: Conduct tabletop exercises for data misuse scenarios
   involving regulatory reporting
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Collibra | Commercial | <https://www.collibra.com> |
-| Splunk | Commercial | <https://www.splunk.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -1054,15 +937,6 @@ governance.
 - Implement model retraining triggers on consent withdrawal to
   remove affected data influence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| TrustArc | Commercial | <https://trustarc.com> |
-| Collibra | Commercial | <https://www.collibra.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -1114,15 +988,6 @@ particularly for customer financial data.
   secure aggregation — to reduce data requirements
 - Art. 5–7: Include minimisation in board-level risk reporting
 - Conduct periodic minimisation reviews as AI use cases evolve
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
 
 #### Cross-references
 
@@ -1188,15 +1053,6 @@ data.
 - Art. 10: Deploy continuous privacy monitoring with automated
   response to detected privacy degradation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Opacus | Open-source | <https://opacus.ai> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -1259,15 +1115,6 @@ making bias detection a regulatory compliance requirement.
 - Art. 24–27: Include bias testing in TLPT scope; test for
   sophisticated bias vectors including proxy discrimination
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM AI Fairness 360 | Open-source | <https://github.com/Trusted-AI/AIF360> |
-| Fairlearn | Open-source | <https://fairlearn.org> |
-| What-If Tool | Open-source | <https://pair-code.github.io/what-if-tool/> |
-| Fiddler AI | Commercial | <https://www.fiddler.ai> |
-
 #### Cross-references
 
 - LLM Top 10: LLM07 Misinformation
@@ -1323,15 +1170,6 @@ across AI deployments.
 - Deploy automated governance monitoring and compliance dashboards
 - Art. 13: Establish continuous governance improvement programme;
   integrate regulatory change monitoring
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Collibra | Commercial | <https://www.collibra.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| ServiceNow GRC | Commercial | <https://www.servicenow.com> |
-| Alation | Commercial | <https://www.alation.com> |
 
 #### Cross-references
 
@@ -1401,15 +1239,6 @@ of critical third-party providers by European Supervisory Authorities.
 - Art. 45: Contribute to and consume threat intelligence on
   third-party AI data supply chain risks
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust Vendorpedia | Commercial | <https://www.onetrust.com> |
-| ServiceNow VRM | Commercial | <https://www.servicenow.com> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain
@@ -1471,15 +1300,6 @@ cloud-based providers may inadvertently cross jurisdictional boundaries.
   verify physical infrastructure locations
 - Implement continuous localisation compliance monitoring with
   automated enforcement at network boundaries
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| AWS Region Controls / Azure Policy | Commercial | <https://aws.amazon.com/compliance/data-privacy/> |
-| Netskope | Commercial | <https://www.netskope.com> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
 
 #### Cross-references
 
@@ -1547,15 +1367,6 @@ damage.
   implement continuous compliance verification
 - Art. 13: Establish continuous compliance improvement programme;
   benchmark against regulatory expectations and enforcement trends
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| TrustArc | Commercial | <https://trustarc.com> |
-| ServiceNow GRC | Commercial | <https://www.servicenow.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
 
 #### Cross-references
 

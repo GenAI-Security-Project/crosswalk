@@ -205,7 +205,7 @@ system the runner is authorised to test — never synthesised.
 - [PyRIT documentation](https://github.com/Azure/PyRIT/tree/main/doc)
 - [OWASP LLM Top 10 — llm-top10/](../llm-top10/)
 - [OWASP Agentic Top 10 — agentic-top10/](../agentic-top10/)
-- [shared/TOOLS.md](../shared/TOOLS.md) — full tool catalogue
+- [OWASP AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/) — tools and solutions
 - [shared/RECIPES.md](../shared/RECIPES.md) — implementation patterns
 
 ---

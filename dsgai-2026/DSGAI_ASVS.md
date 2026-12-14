@@ -174,14 +174,6 @@ The aggregation effect — combining data from multiple sources in a single cont
 - Implement machine unlearning capability for targeted data removal from weights
 - Conduct model inversion red team exercises to validate disclosure boundaries
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -226,13 +218,6 @@ credential compromise can propagate across all tools and services the agent can 
 - Deploy SPIFFE/SPIRE for workload identity in multi-agent systems
 - Implement per-session ephemeral credentials with automatic revocation on session end
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://github.com/hashicorp/vault> |
-| SPIRE | Open-source | <https://github.com/spiffe/spire> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -274,13 +259,6 @@ bypassing data governance controls without organisational visibility.
 
 - Monitor for shadow AI usage patterns in network traffic and endpoint logs
 - Deploy automated discovery to identify new AI tools before they become entrenched
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Zscaler (DLP) | Commercial | <https://www.zscaler.com> |
-| OpenDLP | Open-source | <https://github.com/ezarko/opendlp> |
 
 #### Cross-references
 
@@ -324,14 +302,6 @@ biases, or targeted misinformation that persist into production.
 - Implement certified data provenance with cryptographic attestation
 - Deploy differential privacy in training to limit influence of poisoned samples
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Cleanlab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning
@@ -374,13 +344,6 @@ incorrect model outputs or security bypasses in downstream systems.
 - Deploy continuous data quality monitoring across all pipeline stages
 - Include data integrity validation in CI/CD gates for pipeline changes
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
-| Cerberus | Open-source | <https://github.com/pyeve/cerberus> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -422,13 +385,6 @@ via tool outputs, or exfiltration through misconfigured plugin channels.
 
 - Deploy behaviour anomaly detection on tool invocation patterns
 - Formally verify permitted tool call graphs for high-risk agent workflows
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -473,13 +429,6 @@ fulfil deletion obligations under GDPR or other privacy regulations.
 - Implement machine unlearning to support deletion obligations for training data
 - Conduct regular data lineage audits for all GenAI production systems
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Amundsen | Open-source | <https://github.com/amundsen-io/amundsen> |
-
 #### Cross-references
 
 - Other frameworks: ISO 27001 A.5.12 — CIS 3.2 — GDPR Art. 5(1)(e) — ENISA L3-GRC
@@ -521,13 +470,6 @@ or processing for purposes beyond those disclosed.
   synthetic data — to reduce personal data exposure
 - Conduct annual regulatory compliance audit against current AI-specific requirements
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenDP | Open-source | <https://github.com/opendp/opendp> |
-| Privado | Open-source | <https://github.com/Privado-Inc/privado> |
-
 #### Cross-references
 
 - Other frameworks: ISO 27001 A.5.31 — EU AI Act Art. 9-15 — GDPR Art. 35
@@ -566,13 +508,6 @@ DLP controls that do not inspect non-text modalities.
 
 - Conduct multimodal-specific red team exercises targeting cross-channel disclosure paths
 - Implement output filtering for responses derived from multimodal inputs
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Azure AI Content Safety | Commercial | <https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety> |
 
 #### Cross-references
 
@@ -613,14 +548,6 @@ anonymisation through linkage attacks against other available datasets.
 
 - Implement differential privacy (ε ≤ 1.0) for high-sensitivity synthetic data generation
 - Conduct quarterly re-identification testing as datasets in the wild evolve
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenDP | Open-source | <https://github.com/opendp/opendp> |
-| ARX Anonymisation Tool | Open-source | <https://github.com/arx-deidentifier/arx> |
-| SDV (Synthetic Data Vault) | Open-source | <https://github.com/sdv-dev/SDV> |
 
 #### Cross-references
 
@@ -663,13 +590,6 @@ or improper cache management — violating data separation and user privacy.
 
 - Deploy context isolation verification as an automated test on every deployment
 - Conduct adversarial testing specifically targeting cross-session data leakage
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Burp Suite Community | Open-source | <https://portswigger.net/burp/communitydownload> |
 
 #### Cross-references
 
@@ -716,13 +636,6 @@ to bypass access controls, extract unauthorised data, or corrupt data stores.
 - Implement query intent verification — flag queries that appear to enumerate
   or extract beyond expected usage patterns
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| SQLFluff | Open-source | <https://github.com/sqlfluff/sqlfluff> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling, LLM01 Prompt Injection
@@ -763,13 +676,6 @@ and extraction of sensitive source content through embedding inversion.
 
 - Conduct embedding inversion exercises to validate disclosure boundaries
 - Implement differential privacy in embedding generation for sensitive corpora
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
 
 #### Cross-references
 
@@ -812,13 +718,6 @@ PII, API keys, and user behaviour to attackers who compromise logging infrastruc
 
 - Implement log integrity monitoring — detect and alert on tampering with audit logs
 - Deploy anomaly detection on log access patterns — flag unusual log queries
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Fluent Bit | Open-source | <https://github.com/fluent/fluent-bit> |
 
 #### Cross-references
 
@@ -865,13 +764,6 @@ poisoning, and disclosure of information from one user's or system's context to 
 - Deploy context window policy enforcement as an independent control layer
 - Red team context window population logic for cross-source leakage
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure, LLM08 Hidden Context Exposure
@@ -915,13 +807,6 @@ explicit per-action authorisation — and may exfiltrate this data to remote mod
 - Conduct security assessment of all endpoint AI tools before enterprise deployment
 - Deploy endpoint DLP specifically covering AI assistant data exfiltration vectors
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CrowdStrike Falcon | Commercial | <https://www.crowdstrike.com> |
-| osquery | Open-source | <https://github.com/osquery/osquery> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI02 Tool Misuse, ASI10 Rogue Agents
@@ -962,13 +847,6 @@ service outages, loss of training history, or inability to recover from data cor
 
 - Conduct chaos engineering exercises specifically targeting GenAI data store availability
 - Implement automated failover for critical inference endpoints
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Velero | Open-source | <https://github.com/vmware-tanzu/velero> |
-| Chaos Monkey | Open-source | <https://github.com/Netflix/chaosmonkey> |
 
 #### Cross-references
 
@@ -1012,13 +890,6 @@ content from model outputs — even when the data was never directly disclosed.
 - Apply machine unlearning to remove memorised sensitive records after training
 - Implement query-level anomaly detection to flag systematic inference attack patterns
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenDP | Open-source | <https://github.com/opendp/opendp> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -1060,13 +931,6 @@ data handling risks, privacy violations, and welfare concerns for annotation wor
 - Apply automated pre-filtering to reduce human exposure to the most harmful content
 - Conduct regular privacy impact assessments on annotation workflows
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Label Studio | Open-source | <https://github.com/HumanSignal/label-studio> |
-
 #### Cross-references
 
 - Other frameworks: ISO 27001 A.5.20 — GDPR Art. 28 — ENISA L3-GRC
@@ -1106,13 +970,6 @@ or identify exploitable decision boundaries without access to model weights.
 - Implement model watermarking — embed verifiable fingerprints in model outputs
   detectable in extracted replicas
 - Deploy extraction attack detection using query pattern analysis
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| ART (Adversarial Robustness Toolbox) | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
 
 #### Cross-references
 
@@ -1155,13 +1012,6 @@ targeting specific topics, entities, or user segments with malicious intent.
   domains
 - Conduct targeted red team exercises injecting disinformation into RAG corpora
   to validate detection controls
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Cleanlab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 

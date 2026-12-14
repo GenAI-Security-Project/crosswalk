@@ -182,14 +182,6 @@ invisible-Unicode carriers survive review of the rendered interface.
   without explicit allowlist validation — no shell or eval
   access from model outputs
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| OWASP ZAP (for API testing) | Open-source | <https://www.zaproxy.org> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -248,13 +240,6 @@ over-permissive RAG retrieval.
 - Implement machine unlearning readiness — versioned
   data-to-model linkage for erasure response
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -312,13 +297,6 @@ unintended or harmful actions when manipulated.
 - Include LLM excessive agency in formal security testing
   scope — verify guardrails hold under adversarial conditions
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -375,14 +353,6 @@ dependency is clean.
   introduce compromised components and verify detection
 - Establish responsible disclosure relationship with LLM
   vendors — defined vulnerability notification SLA
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
 
 #### Cross-references
 
@@ -443,13 +413,6 @@ stage that writes weights, not just the original training corpus.
 - Conduct adversarial testing specifically targeting
   your training pipeline and data sources
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -506,14 +469,6 @@ causing denial of service or runaway API cost.
   inputs generating maximum token consumption for your
   model and guard those paths
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -567,14 +522,6 @@ systems act upon.
   accuracy gate before responses reach regulated workflows
 - Continuous drift detection in production — alert when
   accuracy degrades beyond defined thresholds
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -697,13 +644,6 @@ and inference of sensitive information from embeddings.
 - Adversarial retrieval testing — attempt to manipulate
   retrieval results through crafted queries
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -766,14 +706,6 @@ reaches a shell, a browser, or a database.
   specific deployment and downstream consumers
 - Implement runtime output monitoring — flag responses
   containing injection-pattern content before delivery
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
 
 #### Cross-references
 

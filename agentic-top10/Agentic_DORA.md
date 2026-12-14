@@ -170,15 +170,6 @@ goal manipulation indicators (Art. 10).
 - Art. 45: Participate in sector information sharing for agent attack
   patterns and indicators of compromise
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| PyRIT | Open-source | <https://github.com/Azure/PyRIT> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection
@@ -234,15 +225,6 @@ and deploy detection for unauthorised access patterns (Art. 10).
   and risk level
 - Art. 10: Integrate access monitoring into continuous resilience
   assessment; detect access control drift over time
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| AWS IAM / Azure RBAC | Commercial | <https://aws.amazon.com/iam/> |
 
 #### Cross-references
 
@@ -301,15 +283,6 @@ escalation scenarios in resilience testing (Art. 24–27).
 - Art. 13: Document escalation incidents; update privilege models based
   on post-incident analysis
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| SPIFFE/SPIRE | Open-source | <https://spiffe.io> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| CyberArk | Commercial | <https://www.cyberark.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -365,15 +338,6 @@ agent components (Art. 28–44), identify all agent supply chain assets
   monitor concentration risk across agent tool providers
 - Art. 13: Document supply chain incidents; update vetting procedures
   based on lessons learned
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
 
 #### Cross-references
 
@@ -432,15 +396,6 @@ boundaries (Art. 9), conduct resilience testing of execution sandboxes
   based on post-incident analysis
 - Art. 9: Implement formal verification of sandbox boundary integrity
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| gVisor | Open-source | <https://gvisor.dev> |
-| Firecracker | Open-source | <https://firecracker-microvm.github.io> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| E2B | Open-source | <https://e2b.dev> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -498,15 +453,6 @@ memory stores as ICT assets (Art. 8).
 - Art. 10: Deploy continuous memory integrity monitoring; alert on
   statistical drift in stored content
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -562,15 +508,6 @@ testing (Art. 24–27).
   financial AI deployment; cover all production tool combinations
 - Art. 5–7: Include tool chain risk in board-level reporting for
   financial AI systems
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -628,15 +565,6 @@ restoration capabilities for agent systems (Art. 12).
   testing; verify restoration under production conditions
 - Art. 5–7: Include cascading automation risk in board-level reporting
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Istio | Open-source | <https://istio.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| PagerDuty | Commercial | <https://www.pagerduty.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -691,15 +619,6 @@ security (Art. 13).
   security; update governance as the field evolves
 - Art. 24–27: Conduct advanced resilience testing for emerging patterns
   specific to financial AI deployments
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| PyRIT | Open-source | <https://github.com/Azure/PyRIT> |
 
 #### Cross-references
 
@@ -756,15 +675,6 @@ financial entities to manage third-party risk for agent dependencies
   testing; verify under production conditions
 - Art. 11: Document dependency failure RTO/RPO; include in regulatory
   reporting
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| PagerDuty | Commercial | <https://www.pagerduty.com> |
-| Istio | Open-source | <https://istio.io> |
 
 #### Cross-references
 

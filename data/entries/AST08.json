@@ -55,7 +55,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [],
   "incidents": [
     {
       "name": "Actively malicious OpenClaw skills in use by 6,000+ users, flagged by a skill scanner",

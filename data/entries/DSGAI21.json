@@ -921,68 +921,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "Great Expectations",
-      "type": "open-source",
-      "url": "https://greatexpectations.io"
-    },
-    {
-      "name": "Deepchecks",
-      "type": "open-source",
-      "url": "https://deepchecks.com"
-    },
-    {
-      "name": "TruLens",
-      "type": "open-source",
-      "url": "https://github.com/truera/trulens"
-    },
-    {
-      "name": "CleanLab",
-      "type": "open-source",
-      "url": "https://github.com/cleanlab/cleanlab"
-    },
-    {
-      "name": "FactScore",
-      "type": "open-source",
-      "url": "https://github.com/shmsw25/FActScore"
-    },
-    {
-      "name": "Cleanlab",
-      "type": "open-source",
-      "url": "https://github.com/cleanlab/cleanlab"
-    },
-    {
-      "name": "RAGAS",
-      "type": "open-source",
-      "url": "https://github.com/explodinggradients/ragas"
-    },
-    {
-      "name": "OneTrust",
-      "type": "commercial",
-      "url": "https://www.onetrust.com"
-    },
-    {
-      "name": "TrustArc",
-      "type": "commercial",
-      "url": "https://trustarc.com"
-    },
-    {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    },
-    {
-      "name": "Transcend",
-      "type": "commercial",
-      "url": "https://transcend.io"
-    },
-    {
-      "name": "ServiceNow GRC",
-      "type": "commercial",
-      "url": "https://www.servicenow.com"
-    }
-  ],
   "incidents": [
     {
       "name": "Italy Garante orders ChatGPT GDPR enforcement — consent and data minimization failures",

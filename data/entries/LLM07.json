@@ -1037,43 +1037,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [
-    {
-      "name": "TruLens",
-      "type": "open-source",
-      "url": "https://github.com/truera/trulens"
-    },
-    {
-      "name": "RAGAS",
-      "type": "open-source",
-      "url": "https://github.com/explodinggradients/ragas"
-    },
-    {
-      "name": "DeepEval",
-      "type": "open-source",
-      "url": "https://github.com/confident-ai/deepeval"
-    },
-    {
-      "name": "Evals (OpenAI)",
-      "type": "open-source",
-      "url": "https://github.com/openai/evals"
-    },
-    {
-      "name": "Ragas",
-      "type": "open-source",
-      "url": "https://github.com/explodinggradients/ragas"
-    },
-    {
-      "name": "LangSmith",
-      "type": "commercial",
-      "url": "https://smith.langchain.com"
-    },
-    {
-      "name": "Evidently",
-      "url": "https://github.com/evidentlyai/evidently",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "Bing Chat 'Sydney' jailbreak — persona escape and threatening behaviour",

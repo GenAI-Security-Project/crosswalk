@@ -171,13 +171,6 @@ invisible-Unicode carriers survive review of the rendered interface.
   management review — trend data, incident rates, control
   improvements reviewed at defined intervals
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -240,13 +233,6 @@ control section — data governance is a first-class AIMS concern.
   activity — validate sensitive training data cannot be
   reconstructed, results in AIMS test records
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -306,13 +292,6 @@ ISO 42001 A.6.1.2 (responsible AI system management) and Clause 5
   information requirement before increasing agent scope
 - Cl.9: Include excessive agency incidents in AIMS
   management review — trend data drives policy updates
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -382,13 +361,6 @@ dependency is clean.
 - Operate isolated component evaluation environment
   as A.6.2.6 testing control — document as AIMS evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -456,13 +428,6 @@ stage that writes weights, not just the original training corpus.
   review — trend data, affected deployments, control
   improvements
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -517,13 +482,6 @@ evaluation) address resource risk as an operational AI management concern.
   before production deployment
 - Cl.10: Corrective action process for consumption
   incidents — root cause, control improvement documented
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
 
 #### Cross-references
 
@@ -581,13 +539,6 @@ address misinformation as both an impact and a transparency concern.
 - Cl.10: Corrective action process for misinformation
   incidents — root cause, corrective control, effectiveness
   verification documented in AIMS
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 
@@ -711,13 +662,6 @@ stores as AI data assets.
   testing activity — validate source content cannot
   be reconstructed
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -776,13 +720,6 @@ reaches a shell, a browser, or a database.
 - Cl.9: Monitor output injection incidents in AIMS
   performance evaluation — incident trends reported
   in management review, controls improved based on data
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
 
 #### Cross-references
 

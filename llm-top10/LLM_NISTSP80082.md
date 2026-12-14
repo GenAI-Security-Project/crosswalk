@@ -195,14 +195,6 @@ instantiation of this documented threat pattern.
   programme (Section 8) — included in incident response
   procedures and operator training
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Claroty | Commercial | <https://claroty.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -280,13 +272,6 @@ represent a new path for automated operational intelligence gathering.
   site risk assessment — quantify the operational intelligence
   value of data accessible to each LLM integration
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nozomi Networks | Commercial | <https://www.nozominetworks.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -363,14 +348,6 @@ must meet this same standard of necessity.
 - Red team exercises testing LLM excessive agency scenarios —
   indirect injection through OT data sources leading to
   autonomous process actions
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| Claroty | Commercial | <https://claroty.com> |
 
 #### Cross-references
 
@@ -451,14 +428,6 @@ in scope as OT software components.
 - Establish responsible disclosure relationship with LLM
   vendors — OT-specific vulnerability notification path
   with defined response SLA
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
 
 #### Cross-references
 
@@ -543,14 +512,6 @@ model's training data or weights have been compromised.
   assess what physical consequences a successfully poisoned
   LLM could produce for each process area it advises
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Dragos | Commercial | <https://www.dragos.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -629,14 +590,6 @@ to prevent this threat from manifesting through the IT/OT boundary.
   assessment — quantify the impact of LLM infrastructure
   saturation on each OT system sharing network resources
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Nozomi Networks | Commercial | <https://www.nozominetworks.com> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -714,13 +667,6 @@ optional guidance.
 - Include LLM misinformation in Process Hazard Analysis —
   assess physical consequences of plausible but incorrect
   guidance for each LLM advisory use case
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 

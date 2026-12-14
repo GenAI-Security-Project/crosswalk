@@ -170,13 +170,6 @@ Article 10 data governance obligations apply to all data used in
 training and inference — ENISA DMS practices are the technical
 implementation guidance for Article 10 compliance.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -246,13 +239,6 @@ Article 15 technical robustness requirements for high-risk AI
 systems include identity and access control — ENISA ASI agent
 access control practices provide the technical implementation.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://github.com/hashicorp/vault> |
-| AWS Secrets Manager | Commercial | <https://aws.amazon.com/secrets-manager/> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -317,13 +303,6 @@ AI governance obligations require organisations to maintain
 visibility over all AI systems in use — ENISA GOV practices
 provide the framework for AI asset management and acceptable
 use policy.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Netskope CASB | Commercial | <https://www.netskope.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-cloud-apps> |
 
 #### Cross-references
 
@@ -393,13 +372,6 @@ ENISA DMS practices implement Article 10 requirements for poisoning
 risk. Article 15 adversarial robustness requirements are addressed
 by ASI red teaming for backdoor detection.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Armory | Open-source | <https://github.com/twosixlabs/armory> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning
@@ -454,13 +426,6 @@ and system integrity concern.
   with quality check results at each stage
 - ASI: Red team data validation controls — test whether
   adversarially crafted inputs can bypass validation gates
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
-| Pandera | Open-source | <https://github.com/unionai-oss/pandera> |
 
 #### Cross-references
 
@@ -520,13 +485,6 @@ third-party component security and AI system integrity controls.
   or extract sensitive data
 - Implement tool call sandboxing — isolate tool
   execution from agent memory and credential store
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Semgrep | Open-source | <https://github.com/returntocorp/semgrep> |
-| OWASP Dependency-Check | Open-source | <https://github.com/jeremylong/DependencyCheck> |
 
 #### Cross-references
 
@@ -594,13 +552,6 @@ domain — AI data governance is an explicit ENISA L2 requirement.
 Articles 10 and 12 require data governance and record-keeping
 for high-risk AI systems — ENISA GOV data governance practices
 provide the technical implementation of these obligations.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -670,13 +621,6 @@ ENISA's framework is designed to support EU AI Act compliance.
 GOV domain practices address Articles 9 (risk management system),
 17 (quality management), and 72 (post-market monitoring) directly.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| IBM OpenPages | Commercial | <https://www.ibm.com/products/openpages> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -727,13 +671,6 @@ data governance scope.
   multimodal outputs — enable forensic attribution
   of leaked content
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| AWS Rekognition | Commercial | <https://aws.amazon.com/rekognition/> |
-| Google Cloud DLP | Commercial | <https://cloud.google.com/dlp> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -783,13 +720,6 @@ risk assessment.
   corpora — ENISA privacy-preserving technique practice
 - ASI: Red team re-identification attacks against
   synthetic datasets before production use
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ARX Data Anonymization Tool | Open-source | <https://arx.deidentifier.org> |
-| Gretel.ai | Commercial | <https://gretel.ai> |
 
 #### Cross-references
 
@@ -845,13 +775,6 @@ as both a data isolation failure and an AI system integrity issue.
 - DMS: Implement context window scrubbing — verify
   no PII or sensitive data persists in shared caches
   after session termination
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Azure AI Content Safety | Commercial | <https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety> |
 
 #### Cross-references
 
@@ -922,13 +845,6 @@ Article 15 technical robustness requirements for high-risk AI
 systems apply to NL interfaces accessing sensitive data — ENISA
 ASI controls provide the implementation framework.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM10 Improper Output Handling
@@ -990,13 +906,6 @@ controls beyond standard database protection.
   and metadata extraction — test whether embedding
   inversion can recover training data
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://github.com/weaviate/weaviate> |
-| Qdrant | Open-source | <https://github.com/qdrant/qdrant> |
-
 #### Cross-references
 
 - LLM Top 10: LLM09 Vector and Embedding Weaknesses
@@ -1055,13 +964,6 @@ governance failure in the observability layer.
   telemetry — security-relevant events retained longer,
   operational data purged per retention policy
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Grafana Loki | Open-source | <https://github.com/grafana/loki> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -1118,13 +1020,6 @@ integrity concern.
 - ASI: Red team context window extraction paths —
   test whether crafted inputs can surface sensitive
   context content in model outputs
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LlamaIndex | Open-source | <https://github.com/run-llama/llama_index> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
 
 #### Cross-references
 
@@ -1186,13 +1081,6 @@ scope control as an AI system integrity and governance requirement.
 - Implement per-session scope confirmation — user
   explicitly approves data access scope at session
   start for sensitive operations
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Intune | Commercial | <https://learn.microsoft.com/en-us/mem/intune/> |
-| Carbon Black | Commercial | <https://www.broadcom.com/products/carbon-black> |
 
 #### Cross-references
 
@@ -1262,13 +1150,6 @@ Article 15 requires accuracy, robustness, and cybersecurity
 for high-risk AI systems — availability and resilience controls
 are a direct Article 15 compliance requirement.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| DVC (Data Version Control) | Open-source | <https://github.com/iterative/dvc> |
-| MLflow | Open-source | <https://github.com/mlflow/mlflow> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -1331,13 +1212,6 @@ data protection.
   GDPR Article 17 compliance — ability to remove
   specific records from trained model behaviour
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-| TensorFlow Privacy | Open-source | <https://github.com/tensorflow/privacy> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -1398,13 +1272,6 @@ AI development lifecycle.
   — verify controls are operating as contractually
   required
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Scale AI | Commercial | <https://scale.com> |
-| Label Studio | Open-source | <https://github.com/HumanSignal/label-studio> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -1463,13 +1330,6 @@ protection of model artefacts as high-value AI assets.
 - SCS: Protect model distribution pipeline —
   cryptographic signatures, access-controlled
   distribution channels, and delivery audit logging
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Knockoff Nets detection | Research | <https://arxiv.org/abs/1812.02766> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
 
 #### Cross-references
 
@@ -1540,13 +1400,6 @@ generates content that could mislead users — disinformation
 controls are a direct Article 52 compliance measure. For
 high-risk systems (Annex III), Article 15 robustness requirements
 extend to disinformation resilience.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| FactScore | Research | <https://github.com/shmsw25/FActScore> |
 
 #### Cross-references
 

@@ -163,15 +163,6 @@ trails (RV.1).
 - Conduct quarterly access log reviews with data stewards to verify
   access patterns align with authorised use cases
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Elastic SIEM | Open-source | <https://www.elastic.co/security> |
-| AWS CloudTrail | Commercial | <https://aws.amazon.com/cloudtrail/> |
-| Azure Monitor | Commercial | <https://azure.microsoft.com/en-us/products/monitor> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM08 Hidden Context Exposure
@@ -229,15 +220,6 @@ documentation (PW.2).
   data movement matches documented architecture; alert on deviations
 - Extend transparency to external stakeholders where required by
   regulation — publish model cards documenting data usage
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Amundsen | Open-source | <https://www.amundsen.io> |
-| Google Data Catalog | Commercial | <https://cloud.google.com/data-catalog> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -297,15 +279,6 @@ vulnerability identification for shadow AI exposure (RV.1).
   continuously monitor for new AI service endpoints and alert on first use
 - PS.1.1-PS: Integrate shadow AI controls into ZTNA policies; block
   data transfer to unapproved AI services at the identity layer
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Netskope | Commercial | <https://www.netskope.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-cloud-apps> |
-| Zscaler | Commercial | <https://www.zscaler.com> |
-| OpenDLP | Open-source | <https://github.com/ezarko/opendlp> |
 
 #### Cross-references
 
@@ -379,15 +352,6 @@ analysis (RV.3).
 - RV.3.1-PS: Implement continuous data integrity monitoring — alert on
   distribution drift in training data that may indicate ongoing poisoning
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM04 Supply Chain
@@ -451,15 +415,6 @@ vetting (PW.4).
   record the source model, parameters, and seed data for all generated
   training content
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| DVC (Data Version Control) | Open-source | <https://dvc.org> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Pachyderm | Open-source | <https://github.com/pachyderm/pachyderm> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM04 Supply Chain
@@ -520,15 +475,6 @@ addresses this through versioned artefact management with lineage metadata
   be compromised or biased
 - Implement lineage-based impact analysis for data retention and deletion
   requests — trace which models must be retrained when data is removed
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenLineage | Open-source | <https://openlineage.io> |
-| Marquez | Open-source | <https://marquezproject.ai> |
-| MLflow | Open-source | <https://mlflow.org> |
-| DataHub | Open-source | <https://datahubproject.io> |
 
 #### Cross-references
 
@@ -591,15 +537,6 @@ analysis (PW.2).
   differential privacy mechanisms for cross-source training
 - Conduct periodic re-identification audits on production training
   datasets to verify aggregation controls remain effective
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| OpenDP | Open-source | <https://opendp.org> |
-| Google Differential Privacy | Open-source | <https://github.com/google/differential-privacy> |
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
 
 #### Cross-references
 
@@ -670,15 +607,6 @@ and output review for unintended disclosure (PW.7).
 - PW.7.2-PS: Implement automated data leakage testing in CI/CD — gate
   model promotion on passing extraction resistance benchmarks
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Nightfall | Commercial | <https://www.nightfall.ai> |
-| OpenDP | Open-source | <https://opendp.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM08 Hidden Context Exposure, LLM01 Prompt Injection
@@ -739,15 +667,6 @@ versioned, access-controlled artefact management (PS.3).
 - PS.3.1-PS: Implement data room controls for highly sensitive model
   artefacts — time-limited, audited access sessions with no export
   capability
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
-| AWS Nitro Enclaves | Commercial | <https://aws.amazon.com/ec2/nitro/nitro-enclaves/> |
-| Azure Confidential Computing | Commercial | <https://azure.microsoft.com/en-us/solutions/confidential-compute/> |
 
 #### Cross-references
 
@@ -812,15 +731,6 @@ quality review (PW.7), adversarial testing of synthetic data fidelity
   data privacy claims — attempt to reconstruct source data from
   synthetic outputs
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SDV (Synthetic Data Vault) | Open-source | <https://sdv.dev> |
-| Gretel.ai | Commercial | <https://gretel.ai> |
-| OpenDP | Open-source | <https://opendp.org> |
-| Anonymeter | Open-source | <https://github.com/statice/anonymeter> |
-
 #### Cross-references
 
 - LLM Top 10: LLM07 Misinformation, LLM05 Data and Model Poisoning
@@ -884,15 +794,6 @@ remediation procedures for deletion requests (RV.2).
 - Research and deploy certified machine unlearning with verifiable
   guarantees that deleted data cannot be extracted from retrained models
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Immuta | Commercial | <https://www.immuta.com> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| DVC (Data Version Control) | Open-source | <https://dvc.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -954,15 +855,6 @@ data rights (PW.1) and access controls that enforce ownership boundaries
 - Conduct periodic data rights audits — verify all datasets in
   production pipelines have current, valid licensing and ownership
   documentation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Collibra | Commercial | <https://www.collibra.com> |
-| Alation | Commercial | <https://www.alation.com> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
 
 #### Cross-references
 
@@ -1029,15 +921,6 @@ for misuse indicators (PW.7), and monitoring for data misuse in production
   data manipulation cannot skew model outputs in ways that benefit
   the manipulator
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Immuta | Commercial | <https://www.immuta.com> |
-| Privacera | Commercial | <https://privacera.com> |
-| Apache Ranger | Open-source | <https://ranger.apache.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency, LLM05 Data and Model Poisoning
@@ -1100,15 +983,6 @@ consent enforcement mechanisms (PW.2).
 - Build real-time consent dashboards enabling data subjects to view
   and manage their consent across all AI systems
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| Transcend | Commercial | <https://transcend.io> |
-| CookieYes | Open-source | <https://www.cookieyes.com> |
-| Osano | Commercial | <https://www.osano.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM03 Excessive Agency
@@ -1170,15 +1044,6 @@ principles into pipeline architecture (PW.2).
   utility
 - Deploy feature importance analysis to guide minimisation decisions;
   remove features that contribute negligible predictive value
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Amnesia | Open-source | <https://amnesia.openaire.eu> |
-| Google Differential Privacy | Open-source | <https://github.com/google/differential-privacy> |
 
 #### Cross-references
 
@@ -1244,15 +1109,6 @@ that prevent privacy-eroding data combinations (PS.1).
 - Deploy formal privacy guarantees with published, auditable privacy
   parameters for all AI systems processing personal data
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenDP | Open-source | <https://opendp.org> |
-| PySyft | Open-source | <https://github.com/OpenMined/PySyft> |
-| TensorFlow Privacy | Open-source | <https://github.com/tensorflow/privacy> |
-| Flower (Federated Learning) | Open-source | <https://flower.ai> |
-
 #### Cross-references
 
 - LLM Top 10: LLM09 Vector and Embedding Weaknesses, LLM01 Prompt Injection
@@ -1316,15 +1172,6 @@ and root cause analysis tracing bias to data sources (RV.3).
 - Deploy model cards with mandatory fairness reporting for all
   production AI systems — publish evaluation results and known
   limitations
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Fairlearn | Open-source | <https://fairlearn.org> |
-| AI Fairness 360 | Open-source | <https://github.com/Trusted-AI/AIF360> |
-| What-If Tool | Open-source | <https://pair-code.github.io/what-if-tool> |
-| Aequitas | Open-source | <https://github.com/dssg/aequitas> |
 
 #### Cross-references
 
@@ -1390,15 +1237,6 @@ that identifies governance failures (RV.3).
   whether governance frameworks are achieving their objectives and
   adapt based on incident trends
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Collibra | Commercial | <https://www.collibra.com> |
-| Atlan | Commercial | <https://atlan.com> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency, LLM04 Supply Chain
@@ -1462,15 +1300,6 @@ third-party vulnerability disclosures (RV.1).
   and data quality trends
 - PS.2.1-PS: Deploy supply chain integrity verification (SLSA or
   equivalent) for critical third-party data dependencies
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
 
 #### Cross-references
 
@@ -1537,15 +1366,6 @@ versioned artefact management with jurisdiction metadata (PS.3).
 - Implement data residency dashboards with real-time visibility into
   where all AI data is stored, processed, and transferred — enable
   continuous localization compliance monitoring
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Azure Policy | Commercial | <https://azure.microsoft.com/en-us/products/azure-policy> |
-| AWS Config | Commercial | <https://aws.amazon.com/config/> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Privacera | Commercial | <https://privacera.com> |
 
 #### Cross-references
 
@@ -1622,15 +1442,6 @@ failures (RV.3).
 - RV.3.1-PS: Establish a regulatory response team with defined
   procedures for managing regulatory inquiries, enforcement actions,
   and mandatory breach notifications related to AI systems
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| TrustArc | Commercial | <https://trustarc.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Transcend | Commercial | <https://transcend.io> |
 
 #### Cross-references
 

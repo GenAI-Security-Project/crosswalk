@@ -156,15 +156,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - Red team quarterly with novel indirect injection scenarios targeting your
   specific RAG and tool configurations
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| PromptBench | Open-source | <https://github.com/microsoft/promptbench> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -219,14 +210,6 @@ data memorisation, over-permissive RAG retrieval, or improperly sanitised respon
 - Adopt federated learning to avoid centralising sensitive data in training pipelines
 - Conduct model extraction and inversion red team exercises to validate disclosure
   boundaries
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
 
 #### Cross-references
 
@@ -284,14 +267,6 @@ manipulated through prompt injection or misaligned goal-following.
 - Implement runtime intent verification before high-impact actions
 - Conduct red team exercises specifically targeting excessive agency through
   indirect prompt injection
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| LangChain (with guardrails) | Open-source | <https://github.com/langchain-ai/langchain> |
 
 #### Cross-references
 
@@ -355,14 +330,6 @@ dependency is clean.
 - Red team new model versions specifically for backdoor and trojan behaviour
   before production promotion
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Syft | Open-source | <https://github.com/anchore/syft> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -423,14 +390,6 @@ stage that writes weights, not just the original training corpus.
 - Conduct targeted red team exercises specifically attempting data poisoning
   attacks against your training and fine-tuning pipelines
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Cleanlab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -488,14 +447,6 @@ processing, or excessive API calls, resulting in denial of service or runaway co
 - Conduct load testing with adversarial inputs specifically designed to
   maximise cost and latency
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| Nginx (rate limiting) | Open-source | <https://nginx.org> |
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -546,14 +497,6 @@ business decisions based on false information, erosion of trust, or reputational
 - Implement RLHF cycles to reduce hallucination in your specific domain
 - Deploy adversarial probing to identify topics where your model hallucinates
   most frequently — guard those paths
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -623,13 +566,6 @@ treat it as a security boundary.
 - Treat system prompt design as a security artefact — version controlled,
   access controlled, reviewed on change
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -678,14 +614,6 @@ and manipulation of semantic search to return attacker-controlled content.
 - Implement differential privacy in embedding generation for sensitive corpora
 - Deploy adversarial robustness testing against your specific embedding model
   and vector store configuration
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
-| Pinecone Canopy | Open-source | <https://github.com/pinecone-io/canopy> |
 
 #### Cross-references
 
@@ -746,14 +674,6 @@ reaches a shell, a browser, or a database.
 - Include output injection scenarios in your adversarial test suite
 - Conduct code review specifically focused on LLM output consumption paths
   before every production deployment
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
 
 #### Cross-references
 

@@ -160,7 +160,7 @@ Todo gratuito. Todo de código abierto. Construido para profesionales.
 | Archivo | Contenido |
 |---|---|
 | [shared/RECIPES.md](../../shared/RECIPES.md) | 13 patrones de implementación de seguridad con Python funcional — RAG, MCP, OT, agéntico |
-| [shared/TOOLS.md](../../shared/TOOLS.md) | 40+ herramientas de seguridad de código abierto organizadas por función |
+| [shared/TOOLS.md](../../shared/TOOLS.md) | Referencia: las herramientas y soluciones están en el [OWASP AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/) |
 | [shared/GLOSSARY.md](../../shared/GLOSSARY.md) | Terminología unificada entre las listas fuente LLM, ASI y DSGAI |
 | [shared/SEVERITY.md](../../shared/SEVERITY.md) | Definiciones de severidad y alineación con AIVSS |
 | [shared/TEMPLATE.md](../../shared/TEMPLATE.md) | Plantilla canónica para nuevos contribuyentes de archivos de mapeo |
@@ -246,7 +246,7 @@ crosswalk/
 │
 ├── shared/
 │   ├── RECIPES.md                   ← 13 patrones de implementación (código Python)
-│   ├── TOOLS.md                     ← Catálogo de 40+ herramientas de código abierto
+│   ├── TOOLS.md                     ← Referencia al OWASP AI Security Solutions Landscape
 │   ├── GLOSSARY.md                  ← Terminología unificada
 │   ├── SEVERITY.md                  ← Definiciones de severidad + alineación AIVSS
 │   └── TEMPLATE.md                  ← Plantilla canónica para nuevos archivos de mapeo

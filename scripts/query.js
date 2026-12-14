@@ -8,7 +8,6 @@
  *   node scripts/query.js --severity Critical
  *   node scripts/query.js --framework "EU AI Act"
  *   node scripts/query.js --entry LLM01
- *   node scripts/query.js --entry LLM01 --tools
  *   node scripts/query.js --entry LLM01 --incidents
  *   node scripts/query.js --source-list Agentic
  *   node scripts/query.js --aivss-above 8.0
@@ -22,8 +21,8 @@
  *   --framework <name>      Filter entries by framework (partial match)
  *   --source-list <name>    Filter: LLM | Agentic | DSGAI
  *   --aivss-above <score>   Entries with AIVSS score above threshold
- *   --tools                 Show tools for selected entries
- *   --incidents             Show incidents for selected entries
+ *   --tools                 Removed: prints a pointer to the OWASP AI Security Solutions Landscape
+ *   --incidents            Show incidents for selected entries
  *   --mappings              Show mappings for selected entries
  *   --framework-coverage    Framework × source list coverage matrix
  *   --incident-search <q>   Search incidents by keyword
@@ -41,6 +40,7 @@ const path = require('path');
 const ROOT        = path.resolve(__dirname, '..');
 const ENTRIES_DIR = path.join(ROOT, 'data', 'entries');
 const INCIDENTS   = path.join(ROOT, 'data', 'incidents.json');
+const LANDSCAPE   = 'https://genai.owasp.org/ai-security-solutions-landscape/';
 
 // ── Args ────────────────────────────────────——────────────────────────────────
 
@@ -203,14 +203,8 @@ function showEntry(entries, incidents, id, opts) {
   console.log(`  Severity   : ${entry.severity}`);
   if (entry.aivss_score) console.log(`  AIVSS score: ${entry.aivss_score}`);
   console.log(`  Mappings   : ${entry.mappings.length} controls across ${new Set(entry.mappings.map(m => m.framework)).size} frameworks`);
-  console.log(`  Tools      : ${(entry.tools || []).length}`);
   console.log(`  Incidents  : ${(entry.incidents || []).length}`);
   console.log(`  Audience   : ${(entry.audience || []).join(', ')}`);
-
-  if (opts.tools && entry.tools && entry.tools.length > 0) {
-    console.log('\n  Tools:');
-    entry.tools.forEach(t => console.log(`    • ${t.name} — ${t.url}`));
-  }
 
   if (opts.incidents) {
     const entryIncidents = incidents.filter(i => i.owasp_entries.includes(id));
@@ -267,6 +261,12 @@ function main() {
   const entries = loadEntries();
   const incidents = loadIncidents();
 
+  // The crosswalk no longer lists tools; point callers to the project's directory.
+  if (opts.tools) {
+    console.log(`The crosswalk does not list tools. See the OWASP AI Security Solutions Landscape:\n  ${LANDSCAPE}`);
+    return;
+  }
+
   // Stats
   if (opts.stats) { showStats(entries, incidents); return; }
 
@@ -304,15 +304,6 @@ function main() {
   }
 
   // Output mode
-  if (opts.tools) {
-    const headers = ['Entry', 'Tool', 'Type', 'URL'];
-    const rows = filtered.flatMap(e =>
-      (e.tools || []).map(t => [e.id, t.name, t.type || '', t.url])
-    );
-    output(headers, rows, opts.format);
-    return;
-  }
-
   if (opts.incidents) {
     const entryIds = new Set(filtered.map(e => e.id));
     const matched = incidents.filter(i => i.owasp_entries.some(e => entryIds.has(e)));
@@ -325,10 +316,10 @@ function main() {
   }
 
   // Default: list entries
-  const headers = ['ID', 'Name', 'Severity', 'Source List', 'Mappings', 'Tools', 'Incidents'];
+  const headers = ['ID', 'Name', 'Severity', 'Source List', 'Mappings', 'Incidents'];
   const rows = filtered.map(e => [
     e.id, e.name, e.severity, e.source_list,
-    e.mappings.length, (e.tools || []).length, (e.incidents || []).length
+    e.mappings.length, (e.incidents || []).length
   ]);
   output(headers, rows, opts.format);
 }

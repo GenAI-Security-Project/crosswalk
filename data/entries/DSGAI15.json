@@ -821,63 +821,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "LlamaIndex",
-      "type": "open-source",
-      "url": "https://www.llamaindex.ai"
-    },
-    {
-      "name": "Guardrails AI",
-      "type": "open-source",
-      "url": "https://github.com/guardrails-ai/guardrails"
-    },
-    {
-      "name": "LLM Guard",
-      "type": "open-source",
-      "url": "https://github.com/protectai/llm-guard"
-    },
-    {
-      "name": "Garak",
-      "type": "open-source",
-      "url": "https://github.com/leondz/garak"
-    },
-    {
-      "name": "Presidio",
-      "type": "open-source",
-      "url": "https://github.com/microsoft/presidio"
-    },
-    {
-      "name": "ARX Data Anonymization",
-      "type": "open-source",
-      "url": "https://arx.deidentifier.org"
-    },
-    {
-      "name": "Amnesia",
-      "type": "open-source",
-      "url": "https://amnesia.openaire.eu"
-    },
-    {
-      "name": "Google Differential Privacy",
-      "type": "open-source",
-      "url": "https://github.com/google/differential-privacy"
-    },
-    {
-      "name": "Microsoft Presidio",
-      "type": "open-source",
-      "url": "https://github.com/microsoft/presidio"
-    },
-    {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    },
-    {
-      "name": "OneTrust",
-      "type": "commercial",
-      "url": "https://www.onetrust.com"
-    }
-  ],
   "incidents": [
     {
       "name": "Italy Garante orders ChatGPT GDPR enforcement — consent and data minimization failures",

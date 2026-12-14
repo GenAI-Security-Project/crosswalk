@@ -172,15 +172,6 @@ procedures for goal hijacking incidents in production (RV.1).
   artefact; refresh on every new tool integration, memory store addition,
   or agent orchestration change
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LAAF (LLM Agent Assessment Framework) | Open-source | <https://github.com/qorvexconsulting1/laaf-V2.0> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| PyRIT | Open-source | <https://github.com/Azure/PyRIT> |
-| NIST SP 800-218A | Reference | <https://doi.org/10.6028/NIST.SP.800-218A> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -248,15 +239,6 @@ enforcement (PW.7).
 - PW.1.1-PS: Include agent access scope changes in security design reviews;
   any expansion of tool access requires explicit security sign-off and
   threat model update
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LAAF (LLM Agent Assessment Framework) | Open-source | <https://github.com/qorvexconsulting1/laaf-V2.0> |
-| Open Policy Agent (OPA) | Open-source | <https://www.openpolicyagent.org> |
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
 
 #### Cross-references
 
@@ -333,15 +315,6 @@ incidents (RV.1).
 - PW.1.1-PS: Conduct regular privilege audit reviews — verify that deployed
   agent privilege levels match approved baselines; flag and remediate drift
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LAAF (LLM Agent Assessment Framework) | Open-source | <https://github.com/qorvexconsulting1/laaf-V2.0> |
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Open Policy Agent (OPA) | Open-source | <https://www.openpolicyagent.org> |
-| Falco | Open-source | <https://falco.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency, LLM01 Prompt Injection
@@ -410,15 +383,6 @@ verification of all artefacts (PS.2), secure model and artefact registries
   verified or whose provenance cannot be traced
 - Extend agent SBOM to cover runtime-loaded components — MCP servers,
   dynamically discovered tools, and plugins fetched at inference time
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
 
 #### Cross-references
 
@@ -498,15 +462,6 @@ sandbox escapes (PW.8), and protection of execution environments (PS.1).
   configurations — alert on any modification to execution constraints
   during agent operation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| gVisor | Open-source | <https://gvisor.dev> |
-| Firecracker | Open-source | <https://firecracker-microvm.github.io> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling, LLM01 Prompt Injection
@@ -585,15 +540,6 @@ anomalies (PW.7), and root cause analysis for poisoning incidents (RV.3).
   anomalous agent behaviour, automatically capture memory state, identify
   suspect entries, and correlate with ingestion events
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LAAF (LLM Agent Assessment Framework) | Open-source | <https://github.com/qorvexconsulting1/laaf-V2.0> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -663,15 +609,6 @@ chaining incidents (RV.1).
 - RV.1.1-PS: Build automated chain analysis capability — on detection of
   anomalous tool sequences, automatically reconstruct the full chain,
   identify data flows, and assess the composite outcome
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -744,15 +681,6 @@ requirements for automation boundaries (PW.1).
   cascade failure scenarios in your AI incident response plan with specific
   recovery procedures
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -822,15 +750,6 @@ analysis for incidents involving novel agent capabilities (RV.3).
 - RV.1.1-PS: Contribute findings from emergent pattern incidents to
   community knowledge bases — collaborate with OWASP and MITRE ATLAS to
   catalogue new agentic attack patterns
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| MITRE ATLAS | Reference | <https://atlas.mitre.org> |
 
 #### Cross-references
 
@@ -902,15 +821,6 @@ failure incidents (RV.2).
 - RV.1.1-PS: Integrate dependency monitoring into your SIEM; correlate
   dependency health signals with agent behaviour anomalies for early
   detection of dependency-induced failures
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Grafana | Open-source | <https://grafana.com> |
-| PagerDuty | Commercial | <https://www.pagerduty.com> |
 
 #### Cross-references
 

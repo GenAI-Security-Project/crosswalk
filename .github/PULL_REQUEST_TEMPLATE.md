@@ -8,7 +8,6 @@
 - [ ] Update to existing mapping (content, controls, CVE refs)
 - [ ] Bug fix (broken link, typo, incorrect cross-ref)
 - [ ] New recipe (shared/RECIPES.md)
-- [ ] New tool (shared/TOOLS.md)
 - [ ] Infrastructure (scripts, CI, templates)
 - [ ] Translation (i18n/)
 

@@ -176,14 +176,6 @@ across all four functions.
   risk reporting — embeddings and caches as data assets, not
   just infrastructure
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-| Private AI | Commercial | <https://private-ai.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -245,14 +237,6 @@ governance policy, adversarial testing, and managed incident response.
 - MG-2.2: Automated credential rotation triggered on any anomaly
   detection signal — not just scheduled rotation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-| Entro Security | Commercial | <https://entro.security> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse, ASI07 Insecure Inter-Agent Comms
@@ -313,13 +297,6 @@ protections, data lineage, or incident response capability.
 - MG-2.4: Establish contractual right-to-delete with all
   approved AI vendors — enforceable on shadow AI incident
   detection
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Zscaler (CASB) | Commercial | <https://www.zscaler.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security> |
 
 #### Cross-references
 
@@ -386,14 +363,6 @@ the weights and invisible to standard testing until triggered.
   data requires documented provenance, approval, and quality
   attestation before use
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain, LLM05 Data and Model Poisoning
@@ -458,14 +427,6 @@ arbitrary file write on vector DB hosts.
   detection — pause pipeline, alert owner, trigger forensic
   capture before resuming
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| Pandera | Open-source | <https://pandera.readthedocs.io> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -522,13 +483,6 @@ minimisation, creating ungoverned third-party data flows.
   sensitive data patterns from leaving the controlled environment
 - MG-3.2: Establish tool provider incident escalation path —
   tested annually as part of AI incident response exercises
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
 
 #### Cross-references
 
@@ -592,14 +546,6 @@ do not propagate from source documents to their derived representations.
   all production AI systems — auditable provenance chain from
   source through all derived forms
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| OpenMetadata | Open-source | <https://open-metadata.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI08 Non-Compliance, DSGAI01 Sensitive Data Leakage
@@ -660,13 +606,6 @@ subject rights are the most common violation patterns.
 - MG-2.4: Regulatory relationship management — proactive
   engagement with data protection authorities on AI use cases
   rather than reactive response to investigations
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| Osano | Commercial | <https://www.osano.com> |
 
 #### Cross-references
 
@@ -730,14 +669,6 @@ persists in logs and embeddings beyond stated retention periods.
   AI-generated content from multimodal inputs — synthetic
   images and audio derived from sensitive uploads
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| AWS Macie | Commercial | <https://aws.amazon.com/macie/> |
-| Google Cloud DLP | Commercial | <https://cloud.google.com/dlp> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI01 Sensitive Data Leakage, DSGAI14 Telemetry Leakage
@@ -795,14 +726,6 @@ may preserve statistical properties of sensitive source data.
 - GV-1.6: Establish legal review of anonymisation claims —
   technical anonymisation aligned with applicable legal
   standard before privacy compliance assertions are made
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Synthetic Data Vault | Open-source | <https://sdv.dev> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-| Gretel AI | Commercial | <https://gretel.ai> |
 
 #### Cross-references
 
@@ -863,13 +786,6 @@ stores, or system prompt contamination between sessions.
 - MG-2.2: Implement automated session isolation monitoring —
   alert on anomalous cross-session access patterns feeding
   into AI incident management workflow
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Pinecone Canopy | Open-source | <https://github.com/pinecone-io/canopy> |
 
 #### Cross-references
 
@@ -941,14 +857,6 @@ enforcement.
   patterns — high-frequency or high-volume LLM-generated
   queries trigger immediate investigation workflow
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Semgrep | Open-source | <https://semgrep.dev> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Immuta | Commercial | <https://www.immuta.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -1014,14 +922,6 @@ unauthenticated collection access are common.
 - MS-3.3: Implement embedding access anomaly detection —
   statistical monitoring of query patterns against baseline
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant (with API key auth) | Open-source | <https://qdrant.tech> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM09 Vector and Embedding Weaknesses
@@ -1082,14 +982,6 @@ exfiltration path.
 - GV-1.6: Include telemetry data retention in board-level
   AI data governance reporting — telemetry as a data asset
   with equivalent governance obligations
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Langfuse | Open-source | <https://langfuse.com> |
-| Helicone | Open-source | <https://www.helicone.ai> |
 
 #### Cross-references
 
@@ -1153,13 +1045,6 @@ injection that reaches this context.
 - MG-2.2: Automated session termination on context window
   anomaly detection — injection indicator triggers session
   isolation before further tool execution
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LlamaIndex | Open-source | <https://www.llamaindex.ai> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
 
 #### Cross-references
 
@@ -1229,13 +1114,6 @@ exfiltration.
   providers — right-to-audit, incident notification,
   zero training use on enterprise data as contractual terms
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Akamai Workforce Protector (formerly LayerX) | Commercial | <https://www.akamai.com/products/akamai-workforce-protector> |
-| Microsoft Intune | Commercial | <https://learn.microsoft.com/en-us/mem/intune/> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI10 Rogue Agents
@@ -1303,13 +1181,6 @@ deployments. See ISA/IEC 62443 and NIST SP 800-82 crosswalks.
   backup restoration produces correct retrieval, not just
   structural integrity
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Resilience4j | Open-source | <https://resilience4j.readme.io> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -1371,13 +1242,6 @@ data access.
 - GV-1.6: Include inference attack resistance in AI privacy
   impact assessments — mandatory for any deployment using
   sensitive personal data in training
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
 
 #### Cross-references
 
@@ -1441,13 +1305,6 @@ handling controls.
   HITL workflows — mandatory for any labelling involving
   sensitive personal data
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Label Studio | Open-source | <https://labelstud.io> |
-| Scale AI | Commercial | <https://scale.com> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI07 Data Governance, DSGAI08 Non-Compliance
@@ -1508,13 +1365,6 @@ original weights.
 - GV-1.6: Include model IP protection in AI governance policy —
   classification of model artifacts, access controls,
   and legal response capability for discovered replicas
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Fiddler AI | Commercial | <https://www.fiddler.ai> |
 
 #### Cross-references
 
@@ -1584,14 +1434,6 @@ as authoritative output, with no training access required.
 - MS-3.3: Maintain Dataset Bill of Materials (DBoM) with
   cryptographic provenance chain — detect unauthorised
   modification to retrieval corpora post-ingestion
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| Deepchecks | Open-source | <https://deepchecks.com> |
-| TruLens | Open-source | <https://github.com/truera/trulens> |
 
 #### Cross-references
 

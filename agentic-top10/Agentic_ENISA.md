@@ -166,13 +166,6 @@ allow human intervention to override autonomous operation — ENISA
 ASI goal-state verification is the technical implementation of
 Article 14 for goal hijack scenarios.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection
@@ -238,13 +231,6 @@ systems include tool permission control — ENISA ASI tool
 permission enforcement is the technical implementation of
 Article 15 for tool misuse scenarios.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP Dependency-Check | Open-source | <https://github.com/jeremylong/DependencyCheck> |
-| Semgrep | Open-source | <https://github.com/returntocorp/semgrep> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling, LLM03 Excessive Agency
@@ -308,13 +294,6 @@ Article 15 identity and access control requirements for high-risk
 AI systems — ENISA DMS and GOV credential management practices
 provide the technical implementation framework.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://github.com/hashicorp/vault> |
-| AWS Secrets Manager | Commercial | <https://aws.amazon.com/secrets-manager/> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -370,13 +349,6 @@ AI-specific requirements for model and plugin integrity.
   deployment as ENISA supply chain security practice
 - GOV: Periodic agentic supply chain audits — verify
   vendors continue to meet security requirements
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP Dependency-Check | Open-source | <https://github.com/jeremylong/DependencyCheck> |
-| Syft | Open-source | <https://github.com/anchore/syft> |
 
 #### Cross-references
 
@@ -435,13 +407,6 @@ Article 15 requires technical robustness for high-risk AI systems —
 code execution sandboxing is a direct Article 15 requirement
 for agentic systems capable of executing generated code.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| gVisor | Open-source | <https://github.com/google/gvisor> |
-| Firecracker | Open-source | <https://github.com/firecracker-microvm/firecracker> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -492,13 +457,6 @@ adversarial robustness testing of agent memory systems.
 - ASI: Red team memory persistence paths — test
   whether injection in one session can corrupt
   behaviour in a subsequent session
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Azure AI Content Safety | Commercial | <https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety> |
 
 #### Cross-references
 
@@ -557,13 +515,6 @@ Article 14 human oversight requirements extend to multi-agent
 systems — ENISA GOV inter-agent communication policy provides
 the governance framework for maintaining human oversight visibility
 over agent-to-agent interactions.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE/SPIRE | Open-source | <https://github.com/spiffe/spire> |
-| mTLS (cert-manager) | Open-source | <https://cert-manager.io> |
 
 #### Cross-references
 
@@ -627,13 +578,6 @@ AI-specific failure propagation patterns.
 Article 15 requires robustness for high-risk AI systems — cascade
 failure prevention and recovery controls are a direct Article 15
 compliance requirement for multi-agent deployments.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Prometheus | Open-source | <https://prometheus.io> |
-| Netflix Hystrix | Open-source | <https://github.com/Netflix/Hystrix> |
 
 #### Cross-references
 
@@ -700,13 +644,6 @@ generates content that could mislead users — ENISA GOV transparency
 practices are the technical implementation of Article 52 for
 agentic interaction design.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Azure AI Content Safety | Commercial | <https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - LLM Top 10: LLM07 Misinformation
@@ -771,13 +708,6 @@ Article 14 requires that high-risk AI systems allow human
 intervention at all times — rogue agent detection and isolation
 are the technical implementation of the Article 14 intervention
 capability requirement.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Prometheus | Open-source | <https://prometheus.io> |
-| Falco | Open-source | <https://falco.org> |
 
 #### Cross-references
 

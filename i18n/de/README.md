@@ -160,7 +160,7 @@ Alles kostenlos. Alles Open Source. Entwickelt fuer Praktiker.
 | Datei | Inhalt |
 |---|---|
 | [shared/RECIPES.md](../../shared/RECIPES.md) | 13 Sicherheitsimplementierungsmuster mit funktionierendem Python — RAG, MCP, OT, agentisch |
-| [shared/TOOLS.md](../../shared/TOOLS.md) | 40+ Open-Source-Sicherheitswerkzeuge nach Funktion organisiert |
+| [shared/TOOLS.md](../../shared/TOOLS.md) | Verweis: Werkzeuge und Lösungen stehen in der [OWASP AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/) |
 | [shared/GLOSSARY.md](../../shared/GLOSSARY.md) | Einheitliche Terminologie ueber die Quelllisten LLM, ASI und DSGAI |
 | [shared/SEVERITY.md](../../shared/SEVERITY.md) | Schweregrad-Definitionen und AIVSS-Abstimmung |
 | [shared/TEMPLATE.md](../../shared/TEMPLATE.md) | Kanonische Vorlage fuer neue Zuordnungsdatei-Beitragende |
@@ -246,7 +246,7 @@ crosswalk/
 │
 ├── shared/
 │   ├── RECIPES.md                   ← 13 Implementierungsmuster (Python-Code)
-│   ├── TOOLS.md                     ← Katalog von 40+ Open-Source-Werkzeugen
+│   ├── TOOLS.md                     ← Verweis auf die OWASP AI Security Solutions Landscape
 │   ├── GLOSSARY.md                  ← Einheitliche Terminologie
 │   ├── SEVERITY.md                  ← Schweregrad-Definitionen + AIVSS-Abstimmung
 │   └── TEMPLATE.md                  ← Kanonische Vorlage fuer neue Zuordnungsdateien

@@ -915,68 +915,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "Semgrep",
-      "type": "open-source",
-      "url": "https://semgrep.dev"
-    },
-    {
-      "name": "OWASP ZAP",
-      "type": "open-source",
-      "url": "https://www.zaproxy.org"
-    },
-    {
-      "name": "Immuta",
-      "type": "commercial",
-      "url": "https://www.immuta.com"
-    },
-    {
-      "name": "Rebuff",
-      "type": "open-source",
-      "url": "https://github.com/protectai/rebuff"
-    },
-    {
-      "name": "Garak",
-      "type": "open-source",
-      "url": "https://github.com/leondz/garak"
-    },
-    {
-      "name": "SQLFluff",
-      "type": "open-source",
-      "url": "https://github.com/sqlfluff/sqlfluff"
-    },
-    {
-      "name": "Collibra",
-      "type": "commercial",
-      "url": "https://www.collibra.com"
-    },
-    {
-      "name": "Alation",
-      "type": "commercial",
-      "url": "https://www.alation.com"
-    },
-    {
-      "name": "Apache Atlas",
-      "type": "open-source",
-      "url": "https://atlas.apache.org"
-    },
-    {
-      "name": "CycloneDX",
-      "type": "open-source",
-      "url": "https://cyclonedx.org"
-    },
-    {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    },
-    {
-      "name": "OneTrust",
-      "type": "commercial",
-      "url": "https://www.onetrust.com"
-    }
-  ],
   "incidents": [
     {
       "name": "NYT v OpenAI — copyright training data ruling implications",

@@ -1060,48 +1060,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [
-    {
-      "name": "OWASP ZAP",
-      "type": "open-source",
-      "url": "https://www.zaproxy.org"
-    },
-    {
-      "name": "DOMPurify",
-      "type": "open-source",
-      "url": "https://github.com/cure53/DOMPurify"
-    },
-    {
-      "name": "Semgrep",
-      "type": "open-source",
-      "url": "https://semgrep.dev"
-    },
-    {
-      "name": "Guardrails AI",
-      "type": "open-source",
-      "url": "https://github.com/guardrails-ai/guardrails"
-    },
-    {
-      "name": "LLM Guard",
-      "type": "open-source",
-      "url": "https://github.com/protectai/llm-guard"
-    },
-    {
-      "name": "FedRAMP",
-      "type": "open-source",
-      "url": "https://www.fedramp.gov"
-    },
-    {
-      "name": "DORA RTS/ITS",
-      "type": "open-source",
-      "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act"
-    },
-    {
-      "name": "Vigil",
-      "url": "https://github.com/deadbits/vigil-llm",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "GitHub Copilot Workspace prompt injection via repository content",

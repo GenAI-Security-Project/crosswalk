@@ -1063,43 +1063,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "gVisor",
-      "type": "open-source",
-      "url": "https://gvisor.dev"
-    },
-    {
-      "name": "Semgrep",
-      "type": "open-source",
-      "url": "https://semgrep.dev"
-    },
-    {
-      "name": "Bandit",
-      "type": "open-source",
-      "url": "https://github.com/PyCQA/bandit"
-    },
-    {
-      "name": "Firecracker",
-      "type": "open-source",
-      "url": "https://firecracker-microvm.github.io"
-    },
-    {
-      "name": "Dragos",
-      "type": "commercial",
-      "url": "https://www.dragos.com"
-    },
-    {
-      "name": "Garak",
-      "type": "open-source",
-      "url": "https://github.com/leondz/garak"
-    },
-    {
-      "name": "E2B",
-      "type": "open-source",
-      "url": "https://e2b.dev"
-    }
-  ],
   "incidents": [
     {
       "name": "LangChain and LlamaIndex RCE — agent code execution via prompt injection",

@@ -148,14 +148,6 @@ outputs, RAG over-retrieval, or training data memorisation.
 - Implement machine unlearning for sensitive data removal
 - Conduct model inversion red team exercises
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -203,13 +195,6 @@ or memory — a single compromise can propagate across all agent-accessible serv
 - SPIFFE/SPIRE workload identity in multi-agent environments
 - Per-session ephemeral credentials with automatic revocation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://github.com/hashicorp/vault> |
-| SPIRE | Open-source | <https://github.com/spiffe/spire> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -248,12 +233,6 @@ exfiltrating information to external providers without organisational visibility
 
 - Monitor network traffic for shadow AI patterns
 - Automated discovery of new AI tools
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenDLP | Open-source | <https://github.com/ezarko/opendlp> |
 
 #### Cross-references
 
@@ -300,14 +279,6 @@ stores alters model behaviour — introducing backdoors or misinformation.
 
 - Certified data provenance with cryptographic attestation
 - Differential privacy in training to limit poisoned sample influence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Cleanlab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
 
 #### Cross-references
 
@@ -356,13 +327,6 @@ attacks, silent corruption, and downstream security bypasses.
 - Continuous data quality monitoring across all pipeline stages
 - Integrity validation in CI/CD gates
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling
@@ -408,13 +372,6 @@ controls — enabling exposure, injection via tool outputs, or exfiltration.
 
 - Behaviour anomaly detection on tool invocation patterns
 - Formal security review of all plugin providers
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -531,12 +488,6 @@ through outputs — bypassing text-only DLP controls.
 - Multimodal-specific red team exercises
 - Output filtering for multimodal-derived responses
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -575,14 +526,6 @@ through linkage attacks against available external datasets.
 - Implement differential privacy (ε ≤ 1.0) for high-sensitivity datasets
 - Quarterly re-identification testing
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenDP | Open-source | <https://github.com/opendp/opendp> |
-| ARX | Open-source | <https://github.com/arx-deidentifier/arx> |
-| SDV | Open-source | <https://github.com/sdv-dev/SDV> |
-
 #### Cross-references
 
 - Other frameworks: ISO 27001 A.8.11 — GDPR Recital 26 — CIS 3.7
@@ -620,12 +563,6 @@ shared model state or inadequate context isolation.
 
 - Adversarial testing targeting cross-session leakage
 - Context isolation verification as automated deployment test
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
 
 #### Cross-references
 
@@ -673,13 +610,6 @@ validated NL-to-query translation to bypass access controls.
 - Red team specifically for NL-to-SQL injection vectors
 - Query intent verification — flag enumeration patterns
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| SQLFluff | Open-source | <https://github.com/sqlfluff/sqlfluff> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling, LLM01 Prompt Injection
@@ -718,13 +648,6 @@ adversarial vector injection, and source content reconstruction.
 
 - Embedding inversion red team exercises
 - Differential privacy in embedding generation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
 
 #### Cross-references
 
@@ -765,13 +688,6 @@ high-value targets for attackers who compromise logging infrastructure.
 - Log integrity monitoring
 - Anomaly detection on log access patterns
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Fluent Bit | Open-source | <https://github.com/fluent/fluent-bit> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -811,12 +727,6 @@ cross-source leakage and context poisoning.
 
 - Context window policy enforcement as independent control
 - Red team context population logic
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
 
 #### Cross-references
 
@@ -904,13 +814,6 @@ or inability to recover from data corruption events.
 - Chaos engineering targeting GenAI data store availability
 - Automated failover for critical endpoints
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Velero | Open-source | <https://github.com/vmware-tanzu/velero> |
-| Chaos Monkey | Open-source | <https://github.com/Netflix/chaosmonkey> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -955,13 +858,6 @@ training sets — even without direct access to model weights.
 
 - Machine unlearning for memorised sensitive records
 - Query-level anomaly detection
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenDP | Open-source | <https://github.com/opendp/opendp> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
 
 #### Cross-references
 
@@ -1039,12 +935,6 @@ stealing proprietary capabilities without access to model weights.
 - Model watermarking — embed detectable fingerprints in outputs
 - Extraction attack detection via query pattern analysis
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ART (Adversarial Robustness Toolbox) | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-
 #### Cross-references
 
 - Other frameworks: ISO 27001 A.5.12 — CIS 6.2 — ASVS V4
@@ -1081,13 +971,6 @@ systematically generate false outputs for targeted topics or entities.
 
 - Automated fact-checking pipelines for high-risk output domains
 - Red team RAG corpus injection detection controls
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Cleanlab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 

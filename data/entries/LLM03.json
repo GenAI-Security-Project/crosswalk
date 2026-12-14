@@ -1082,43 +1082,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [
-    {
-      "name": "LangChain (with guardrails)",
-      "type": "open-source",
-      "url": "https://github.com/langchain-ai/langchain"
-    },
-    {
-      "name": "Guardrails AI",
-      "type": "open-source",
-      "url": "https://github.com/guardrails-ai/guardrails"
-    },
-    {
-      "name": "NeMo Guardrails",
-      "type": "open-source",
-      "url": "https://github.com/NVIDIA/NeMo-Guardrails"
-    },
-    {
-      "name": "LangSmith",
-      "type": "commercial",
-      "url": "https://smith.langchain.com"
-    },
-    {
-      "name": "Claroty",
-      "type": "commercial",
-      "url": "https://claroty.com"
-    },
-    {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    },
-    {
-      "name": "LAAF v2.0",
-      "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "Bing Chat 'Sydney' jailbreak — persona escape and threatening behaviour",

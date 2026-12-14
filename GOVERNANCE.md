@@ -84,8 +84,9 @@ Steps to cut a release:
 
 ## What the project will NOT do
 
-- Recommend specific commercial vendors or paid tools (TOOLS.md is
-  open-source only unless commercial-open-source dual-licensed).
+- List or recommend specific tools, products or vendors. The OWASP GenAI
+  Security Project's [AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/)
+  is the directory for those.
 - Map to frameworks that are not publicly accessible without payment
   (exception: ISO standards are referenced by clause number and title,
   allowing verification without full text access).

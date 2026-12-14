@@ -64,7 +64,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [],
   "incidents": [
     {
       "name": "OpenClaw log poisoning — agent logs as an indirect prompt injection channel",

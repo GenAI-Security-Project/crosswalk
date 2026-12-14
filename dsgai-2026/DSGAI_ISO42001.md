@@ -176,13 +176,6 @@ ISO 42001 A.7.2 and A.7.3 provide the technical framework
 for EU AI Act Article 10 data governance compliance. Annex
 A A.5.2 supports Article 9 risk management obligations.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -236,13 +229,6 @@ responsibilities for credential ownership and policy.
   as an advanced AIMS operational control
 - A.6.2.6: Red team agent credential extraction paths —
   test as part of AI system verification activities
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://github.com/hashicorp/vault> |
-| AWS Secrets Manager | Commercial | <https://aws.amazon.com/secrets-manager/> |
 
 #### Cross-references
 
@@ -301,13 +287,6 @@ that covers all AI system use within the organisation.
 - Deploy network-level detection for unsanctioned
   AI service traffic as technical compensating control
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Netskope CASB | Commercial | <https://www.netskope.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-cloud-apps> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain
@@ -362,13 +341,6 @@ integrity throughout the AI data lifecycle.
 - A.6.2.6: Red team poisoning attacks against
   training pipeline — as part of AI system security
   testing under Clause 8 operational activities
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Armory | Open-source | <https://github.com/twosixlabs/armory> |
 
 #### Cross-references
 
@@ -426,13 +398,6 @@ concern throughout the AI system development and operation phases.
   test whether adversarially crafted inputs bypass
   validation gates
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
-| Pandera | Open-source | <https://github.com/unionai-oss/pandera> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning
@@ -488,13 +453,6 @@ AI system components subject to vendor management requirements.
   test whether tool responses can influence model
   behaviour or extract sensitive data
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP Dependency-Check | Open-source | <https://github.com/jeremylong/DependencyCheck> |
-| Semgrep | Open-source | <https://github.com/returntocorp/semgrep> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI02 Tool Misuse & Exploitation, ASI04 Agentic Supply Chain
@@ -549,13 +507,6 @@ and retention policies are core A.7 controls.
   in response to GDPR Article 17 requests
 - A.7.2: Automate classification at data ingestion —
   classify before storage, not after
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -615,13 +566,6 @@ programme.
   internal audit scope — verify controls address
   current obligations annually
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| IBM OpenPages | Commercial | <https://www.ibm.com/products/openpages> |
-
 #### Cross-references
 
 - DSGAI frameworks: DSGAI_EUAIAct.md (Art. 9/17), DSGAI_NISTAIRMF.md (GV-4.2)
@@ -668,13 +612,6 @@ from data governance scope.
 - A.7.2: Implement content watermarking for
   generated multimodal outputs as an advanced
   data governance control
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| AWS Rekognition | Commercial | <https://aws.amazon.com/rekognition/> |
-| Google Cloud DLP | Commercial | <https://cloud.google.com/dlp> |
 
 #### Cross-references
 
@@ -726,13 +663,6 @@ impact concern.
   against synthetic datasets as part of AI system
   security testing under Clause 8
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ARX Data Anonymization Tool | Open-source | <https://arx.deidentifier.org> |
-| TensorFlow Privacy | Open-source | <https://github.com/tensorflow/privacy> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI18 Inference & Data Reconstruction
@@ -783,13 +713,6 @@ governance and operational concern.
 - A.6.2.6: Red team session isolation — test whether
   crafted inputs can extract prior session context
   from shared infrastructure
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Azure AI Content Safety | Commercial | <https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety> |
 
 #### Cross-references
 
@@ -843,13 +766,6 @@ and adversarial testing are core lifecycle requirements.
 - A.7.2: Implement NL query output DLP — scan
   query results before delivery
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM10 Improper Output Handling
@@ -900,13 +816,6 @@ vector database vendors as third-party AI components.
 - A.6.2.6: Red team vector store for injection
   attacks and metadata extraction as part of AI
   system security testing under Clause 8
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://github.com/weaviate/weaviate> |
-| Qdrant | Open-source | <https://github.com/qdrant/qdrant> |
 
 #### Cross-references
 
@@ -961,13 +870,6 @@ monitoring systems.
   define permitted and prohibited fields in telemetry
   as a formal data governance control
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Grafana Loki | Open-source | <https://github.com/grafana/loki> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI07 Data Governance, Lifecycle & Classification
@@ -1018,13 +920,6 @@ a data governance and AI impact concern.
 
 - A.6.2.6: Red team context window extraction
   as part of AI system security testing under Clause 8
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LlamaIndex | Open-source | <https://github.com/run-llama/llama_index> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
 
 #### Cross-references
 
@@ -1079,13 +974,6 @@ AIMS use policy and operational controls.
   controls — test whether crafted inputs trigger
   access to data outside defined scope
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Intune | Commercial | <https://learn.microsoft.com/en-us/mem/intune/> |
-| Carbon Black | Commercial | <https://www.broadcom.com/products/carbon-black> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -1138,13 +1026,6 @@ as lifecycle management responsibilities.
   full validation of all recovery procedures
   documented as AIMS performance evaluation evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| DVC (Data Version Control) | Open-source | <https://github.com/iterative/dvc> |
-| MLflow | Open-source | <https://github.com/mlflow/mlflow> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -1191,13 +1072,6 @@ are the primary AIMS controls for inference attack risk.
 - A.6.2.6: Red team membership inference and model
   inversion attacks as part of AI system security
   testing under Clause 8
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-| TensorFlow Privacy | Open-source | <https://github.com/tensorflow/privacy> |
 
 #### Cross-references
 
@@ -1252,13 +1126,6 @@ services are third-party components of the AI development lifecycle.
 - A.10.1: Periodic labeling vendor re-assessment —
   verify controls are operating as contracted
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Label Studio | Open-source | <https://github.com/HumanSignal/label-studio> |
-| Scale AI | Commercial | <https://scale.com> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI07 Data Governance, Lifecycle & Classification
@@ -1309,13 +1176,6 @@ exfiltration as both a data security and AI system integrity risk.
   data governance control — enable forensic attribution
   of extracted models
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Knockoff Nets detection | Research | <https://arxiv.org/abs/1812.02766> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI04 Data, Model & Artifact Poisoning
@@ -1365,13 +1225,6 @@ governance and AI impact concern.
 - A.5.2: Treat systematic AI disinformation as a
   significant incident category for high-risk AI systems —
   include in incident response plan and reporting procedures
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| FactScore | Research | <https://github.com/shmsw25/FActScore> |
 
 #### Cross-references
 

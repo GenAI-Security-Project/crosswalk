@@ -1007,53 +1007,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [
-    {
-      "name": "Kong Gateway",
-      "type": "open-source",
-      "url": "https://github.com/Kong/kong"
-    },
-    {
-      "name": "Nginx (rate limiting)",
-      "type": "open-source",
-      "url": "https://nginx.org"
-    },
-    {
-      "name": "LiteLLM",
-      "type": "open-source",
-      "url": "https://github.com/BerriAI/litellm"
-    },
-    {
-      "name": "OpenTelemetry",
-      "type": "open-source",
-      "url": "https://opentelemetry.io"
-    },
-    {
-      "name": "Claroty",
-      "type": "commercial",
-      "url": "https://claroty.com"
-    },
-    {
-      "name": "Nozomi Networks",
-      "type": "commercial",
-      "url": "https://www.nozominetworks.com"
-    },
-    {
-      "name": "LiteLLM (rate limiting)",
-      "type": "open-source",
-      "url": "https://github.com/BerriAI/litellm"
-    },
-    {
-      "name": "AWS Budgets / Azure Cost Management",
-      "type": "commercial",
-      "url": "https://aws.amazon.com/aws-cost-management/aws-budgets/"
-    },
-    {
-      "name": "Inspect AI",
-      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "Clarkesworld magazine overwhelmed by AI-generated fiction submissions",

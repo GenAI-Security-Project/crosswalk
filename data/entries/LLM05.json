@@ -1095,58 +1095,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [
-    {
-      "name": "IBM Adversarial Robustness Toolbox",
-      "type": "open-source",
-      "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-    },
-    {
-      "name": "CleanLab",
-      "type": "open-source",
-      "url": "https://github.com/cleanlab/cleanlab"
-    },
-    {
-      "name": "BackdoorBench",
-      "type": "open-source",
-      "url": "https://github.com/SCLBD/BackdoorBench"
-    },
-    {
-      "name": "Great Expectations",
-      "type": "open-source",
-      "url": "https://greatexpectations.io"
-    },
-    {
-      "name": "Claroty (OT monitoring)",
-      "type": "commercial",
-      "url": "https://claroty.com"
-    },
-    {
-      "name": "Dragos",
-      "type": "commercial",
-      "url": "https://www.dragos.com"
-    },
-    {
-      "name": "Cleanlab",
-      "type": "open-source",
-      "url": "https://github.com/cleanlab/cleanlab"
-    },
-    {
-      "name": "Garak",
-      "type": "open-source",
-      "url": "https://github.com/leondz/garak"
-    },
-    {
-      "name": "ModelScan",
-      "type": "open-source",
-      "url": "https://github.com/protectai/modelscan"
-    },
-    {
-      "name": "Sigstore",
-      "type": "open-source",
-      "url": "https://www.sigstore.dev"
-    }
-  ],
   "incidents": [
     {
       "name": "Many-shot jailbreaking (Anthropic research)",

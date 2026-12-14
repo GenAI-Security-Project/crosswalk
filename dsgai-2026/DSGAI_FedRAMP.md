@@ -168,15 +168,6 @@ authenticated, logged access to AI data stores (AC-3).
 - AC-3: Deploy dynamic access control based on data sensitivity and
   user risk context
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| AWS CloudTrail / Azure Monitor | Commercial | <https://aws.amazon.com/cloudtrail/> |
-| Elasticsearch | Open-source | <https://www.elastic.co> |
-| Splunk | Commercial | <https://www.splunk.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -232,15 +223,6 @@ change control for data pipelines (CM-3).
 - CM-3: Implement drift detection for data pipeline configurations;
   alert on undocumented changes
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| OpenLineage | Open-source | <https://openlineage.io> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Collibra | Commercial | <https://www.collibra.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM07 Misinformation
@@ -295,15 +277,6 @@ preventing unauthorised AI tool usage (AC-3).
   AI services; alert on authorisation expiry
 - AC-3: Deploy advanced behavioural analytics to detect indirect
   shadow AI usage patterns
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Nightfall DLP | Commercial | <https://www.nightfall.ai> |
-| Netskope | Commercial | <https://www.netskope.com> |
-| Microsoft Defender for Cloud Apps | Commercial | <https://www.microsoft.com/en-us/security/business/cloud-apps-defender> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
 
 #### Cross-references
 
@@ -361,15 +334,6 @@ at rest (SC-28).
   on artefact modification or provenance changes
 - SC-28: Include artefact security in FedRAMP annual assessment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning
@@ -422,15 +386,6 @@ configuration change control for data pipeline changes (CM-3).
   quality issues affecting model performance
 - CM-3: Deploy automated data lineage tracking; maintain real-time
   data flow documentation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| OpenLineage | Open-source | <https://openlineage.io> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
 
 #### Cross-references
 
@@ -486,15 +441,6 @@ visibility (PM-9).
 - PM-9: Deploy lineage-based compliance verification; automate
   regulatory traceability checks
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenLineage | Open-source | <https://openlineage.io> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| dbt | Open-source | <https://www.getdbt.com> |
-| Collibra | Commercial | <https://www.collibra.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning
@@ -548,15 +494,6 @@ aggregation risk (PM-9).
 - PM-9: Deploy automated aggregation risk assessment; continuously
   evaluate combined dataset sensitivity
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Collibra | Commercial | <https://www.collibra.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -607,15 +544,6 @@ comprehensive logging (AU-2), and system monitoring for leakage indicators
 - Apply differential privacy to training; bound memorisation risk
 - SI-4: Include data leakage testing in FedRAMP annual assessment
 - Deploy output classifiers detecting and redacting sensitive content
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Nightfall DLP | Commercial | <https://www.nightfall.ai> |
-| AWS Macie / Azure Purview | Commercial | <https://aws.amazon.com/macie/> |
 
 #### Cross-references
 
@@ -668,15 +596,6 @@ for IP access tracking (AU-12).
 - AC-3: Implement hardware-backed key management for model weight
   encryption keys
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| Nightfall DLP | Commercial | <https://www.nightfall.ai> |
-| AWS KMS / Azure Key Vault | Commercial | <https://aws.amazon.com/kms/> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -724,15 +643,6 @@ covering synthetic data risks (RA-5).
 - Deploy formal privacy guarantees for synthetic data generation
 - Include synthetic data risk in FedRAMP assessment
 - Implement continuous privacy monitoring for synthetic data pipelines
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Gretel AI | Commercial | <https://gretel.ai> |
-| SDV | Open-source | <https://sdv.dev> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
 
 #### Cross-references
 
@@ -784,15 +694,6 @@ retention governance (PM-9).
   data stores
 - PM-9: Implement retention impact analysis for AI model retraining
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| AWS S3 Lifecycle / Azure Lifecycle Management | Commercial | <https://aws.amazon.com/s3/> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -838,15 +739,6 @@ access enforcement based on ownership (AC-3), and logging of data usage
 - PM-9: Include ownership in FedRAMP SSP
 - Deploy automated rights management for AI data
 - AU-2: Implement comprehensive usage auditing
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Collibra | Commercial | <https://www.collibra.com> |
-| Apache Atlas | Open-source | <https://atlas.apache.org> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Alation | Commercial | <https://www.alation.com> |
 
 #### Cross-references
 
@@ -895,15 +787,6 @@ enforcement restricting data usage (AC-3), logging of all data operations
 - Deploy automated purpose compliance verification
 - SI-4: Implement advanced misuse detection analytics
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Collibra | Commercial | <https://www.collibra.com> |
-| Splunk | Commercial | <https://www.splunk.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -949,15 +832,6 @@ covering consent governance (PM-9), access enforcement aligned with consent
 - PM-9: Include consent management in FedRAMP SSP
 - Deploy automated consent lifecycle management
 - AC-3: Implement real-time consent verification at data access
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| Collibra | Commercial | <https://www.collibra.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| TrustArc | Commercial | <https://trustarc.com> |
 
 #### Cross-references
 
@@ -1005,15 +879,6 @@ processing scope (CM-7), and risk management covering minimisation (PM-9).
 - Deploy privacy-enhancing technologies to reduce data requirements
 - Include minimisation in FedRAMP annual assessment
 - Implement continuous minimisation compliance monitoring
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
 
 #### Cross-references
 
@@ -1063,15 +928,6 @@ and system monitoring for privacy erosion indicators (SI-4).
 - Deploy privacy-preserving computation techniques
 - Include privacy erosion assessment in FedRAMP annual assessment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| ARX Data Anonymization | Open-source | <https://arx.deidentifier.org> |
-| Opacus | Open-source | <https://opacus.ai> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM02 Sensitive Information Disclosure
@@ -1117,15 +973,6 @@ scanning covering bias detection (RA-5).
 - Deploy formal fairness constraints in training pipelines
 - Include bias assessment in FedRAMP annual assessment
 - Implement continuous fairness monitoring with automated remediation
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM AI Fairness 360 | Open-source | <https://github.com/Trusted-AI/AIF360> |
-| Fairlearn | Open-source | <https://fairlearn.org> |
-| What-If Tool | Open-source | <https://pair-code.github.io/what-if-tool/> |
-| Fiddler AI | Commercial | <https://www.fiddler.ai> |
 
 #### Cross-references
 
@@ -1174,15 +1021,6 @@ assessment for governance completeness (RA-3).
 - Deploy automated governance monitoring
 - RA-3: Include governance in FedRAMP annual assessment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Collibra | Commercial | <https://www.collibra.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Alation | Commercial | <https://www.alation.com> |
-| ServiceNow GRC | Commercial | <https://www.servicenow.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM07 Misinformation
@@ -1227,15 +1065,6 @@ external service controls (SA-9), supply chain planning for data providers
 - SA-9: Conduct on-site assessments of critical data providers
 - SR-2: Include third-party data risk in board-level reporting
 - SR-3: Deploy continuous third-party data integrity monitoring
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| OneTrust Vendorpedia | Commercial | <https://www.onetrust.com> |
-| ServiceNow VRM | Commercial | <https://www.servicenow.com> |
 
 #### Cross-references
 
@@ -1284,15 +1113,6 @@ control for data location (CM-3).
 - SC-7: Include data localisation in FedRAMP annual assessment
 - Deploy automated cross-border transfer detection and blocking
 - PM-9: Implement continuous localisation compliance monitoring
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| AWS Region Controls / Azure Policy | Commercial | <https://aws.amazon.com/compliance/data-privacy/> |
-| Netskope | Commercial | <https://www.netskope.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| OneTrust | Commercial | <https://www.onetrust.com> |
 
 #### Cross-references
 
@@ -1345,15 +1165,6 @@ with legal requirements (AC-3).
 - PM-9: Include AI regulatory compliance in FedRAMP SSP
 - Deploy automated compliance monitoring across all AI systems
 - RA-3: Include regulatory compliance in FedRAMP annual assessment
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OneTrust | Commercial | <https://www.onetrust.com> |
-| TrustArc | Commercial | <https://trustarc.com> |
-| ServiceNow GRC | Commercial | <https://www.servicenow.com> |
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
 
 #### Cross-references
 

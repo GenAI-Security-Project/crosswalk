@@ -217,14 +217,6 @@ gateway at the conduit. The gateway enforces:
   Analysis (PHA) — assess what physical consequences are
   possible if each agent's goal is redirected
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Claroty | Commercial | <https://claroty.com> |
-| Dragos | Commercial | <https://www.dragos.com> |
-| Garak (adversarial testing) | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -325,14 +317,6 @@ All OT agent tools classified by reversibility:
 - SR 6.6: Integrate OT agent tool invocation logs into SIEM —
   unusual invocation patterns treated as potential security
   events with defined OT incident response procedures
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Claroty | Commercial | <https://claroty.com> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
 
 #### Cross-references
 
@@ -435,14 +419,6 @@ a Zone 3 historian proxy — never directly.
   attempt lateral movement using agent credentials across
   OT systems and document the access scope achievable
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Claroty (OT identity) | Commercial | <https://claroty.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -534,14 +510,6 @@ only. The conduit blocks agent connections to external tool registries.
 - Implement continuous component integrity monitoring in
   Zone 3 — runtime hash verification of loaded agent
   components, deviation triggers agent suspension
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
 
 #### Cross-references
 
@@ -641,14 +609,6 @@ the following sandbox requirements apply as a minimum:
 - Include agent code execution in OT incident response
   planning — defined containment procedure for agent-initiated
   code execution anomaly in Zone 3
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| gVisor | Open-source | <https://gvisor.dev> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| Dragos | Commercial | <https://www.dragos.com> |
 
 #### Cross-references
 
@@ -751,14 +711,6 @@ engineering review.
   planning — defined procedure for identifying affected
   operational decisions and assessing physical impact
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Langfuse (audit logging) | Open-source | <https://langfuse.com> |
-| Claroty | Commercial | <https://claroty.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -846,14 +798,6 @@ a dedicated VLAN or network segment with:
 - A2A communication anomaly detection — flag unexpected
   message patterns, unusual agent pairings, or out-of-scope
   content in OT agent communications
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Linkerd | Open-source | <https://linkerd.io> |
-| cert-manager | Open-source | <https://cert-manager.io> |
 
 #### Cross-references
 
@@ -965,14 +909,6 @@ cascade containment architecture specifying:
   detection — operator is notified and process reverts to
   defined safe state without waiting for agent investigation
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Resilience4j | Open-source | <https://resilience4j.readme.io> |
-| Claroty | Commercial | <https://claroty.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM06 Unbounded Consumption
@@ -1070,13 +1006,6 @@ verify before any alarm action.
 - Conduct safety case analysis for all agent decision-support
   functions — formal assessment of what happens if operators
   fully trust agent recommendations in each use case
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| Nozomi Networks | Commercial | <https://www.nozominetworks.com> |
 
 #### Cross-references
 
@@ -1186,14 +1115,6 @@ When a rogue agent is detected in Zone 3:
 - Include rogue agent scenarios in OT security exercises
   and Process Hazard Analysis — assess physical consequences
   of systematic recommendation bias for each agent use case
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Langfuse | Open-source | <https://langfuse.com> |
-| Helicone | Open-source | <https://www.helicone.ai> |
-| Dragos | Commercial | <https://www.dragos.com> |
 
 #### Cross-references
 

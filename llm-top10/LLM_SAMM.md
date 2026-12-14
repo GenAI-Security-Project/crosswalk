@@ -168,14 +168,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - D-TA: Threat model updated when new injection
   techniques emerge — proactive rather than reactive
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Promptfoo | Open-source | <https://github.com/promptfoo/promptfoo> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -234,13 +226,6 @@ and testing concern throughout the SDLC.
 - Apply differential privacy for sensitive training
   corpora — L3 proactive privacy engineering practice
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -298,13 +283,6 @@ a configuration choice.
 - D-TA: Threat model updated as agent capabilities
   expand — proactive assessment before each new
   tool or autonomous capability is enabled
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -368,14 +346,6 @@ dependency is clean.
 - G-PC: Metrics-driven supplier security programme —
   vendor security posture tracked, incidents measured,
   programme improved based on data
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Grype | Open-source | <https://github.com/anchore/grype> |
 
 #### Cross-references
 
@@ -445,13 +415,6 @@ stage that writes weights, not just the original training corpus.
 - D-TA: Threat model updated as new poisoning
   techniques emerge — proactive intelligence integration
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -509,14 +472,6 @@ resource exhaustion as a requirements, deployment, and operational concern.
   programme — sponge example attacks tested before
   each production deployment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -569,14 +524,6 @@ misinformation as both a training concern and a requirements concern
   times measured and improved quarterly
 - V-RT: Automated accuracy regression testing —
   domain-specific test suites run in CI/CD
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -688,13 +635,6 @@ verification-time testing concern.
   programme — validate sensitive source content
   cannot be reconstructed under realistic conditions
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -758,14 +698,6 @@ reaches a shell, a browser, or a database.
 - V-ST: Output security in red team programme —
   novel injection techniques tested against your
   specific downstream consumers
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
 
 #### Cross-references
 

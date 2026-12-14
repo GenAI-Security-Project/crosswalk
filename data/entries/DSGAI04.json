@@ -1094,48 +1094,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "IBM Adversarial Robustness Toolbox",
-      "type": "open-source",
-      "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-    },
-    {
-      "name": "CleanLab",
-      "type": "open-source",
-      "url": "https://github.com/cleanlab/cleanlab"
-    },
-    {
-      "name": "ModelScan",
-      "type": "open-source",
-      "url": "https://github.com/protectai/modelscan"
-    },
-    {
-      "name": "Armory",
-      "type": "open-source",
-      "url": "https://github.com/twosixlabs/armory"
-    },
-    {
-      "name": "Cleanlab",
-      "type": "open-source",
-      "url": "https://github.com/cleanlab/cleanlab"
-    },
-    {
-      "name": "Great Expectations",
-      "type": "open-source",
-      "url": "https://github.com/great-expectations/great_expectations"
-    },
-    {
-      "name": "Sigstore",
-      "type": "open-source",
-      "url": "https://www.sigstore.dev"
-    },
-    {
-      "name": "LAAF v2.0",
-      "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "ChatGPT indirect prompt injection via attacker-controlled web content",

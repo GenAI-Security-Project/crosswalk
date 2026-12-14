@@ -138,15 +138,6 @@ agents before any human can intervene.
 - Red team quarterly with novel indirect injection scenarios targeting
   your specific RAG sources, email channels, and tool descriptor paths
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| Invariant Analyzer | Open-source | <https://github.com/invariantlabs-ai/invariant> |
-| Guardana | Open-source | <https://github.com/guardana/guardana> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -210,14 +201,6 @@ tool does in response: delete, send, execute, publish.
 - Runtime kill-switch per tool class triggered automatically on
   anomaly detection
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Invariant Analyzer | Open-source | <https://github.com/invariantlabs-ai/invariant> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-
 #### Cross-references
 
 - LLM Top 10: LLM10 Improper Output Handling, LLM03 Excessive Agency
@@ -279,15 +262,6 @@ the original session ends.
   usage patterns across all agent sessions
 - Automated credential rotation triggered immediately on any anomaly
   detection signal
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-| Entro Security | Commercial | <https://entro.security> |
 
 #### Cross-references
 
@@ -352,14 +326,6 @@ runtime with no static inventory and no signature verification.
 - Automated runtime component integrity verification — continuous
   hash checking of loaded components
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain
@@ -420,15 +386,6 @@ with the agent's full system permissions.
   list is blocked at the kernel level, not the application level
 - Adversarial code generation red team exercises specifically
   targeting your agent's code execution paths
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| gVisor | Open-source | <https://gvisor.dev> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| Bandit | Open-source | <https://github.com/PyCQA/bandit> |
-| Firecracker | Open-source | <https://firecracker-microvm.github.io> |
 
 #### Cross-references
 
@@ -491,14 +448,6 @@ without triggering any single detectable event.
 - Automated memory auditing for adversarial content on a scheduled
   basis — not just at write time
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| LlamaIndex | Open-source | <https://www.llamaindex.ai> |
-| Langfuse | Open-source | <https://langfuse.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -552,14 +501,6 @@ cluster.
   independently verified against policy, regardless of source
 - A2A communication anomaly detection — flag unexpected message
   patterns, unusual agent pairings, or out-of-scope content
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Linkerd | Open-source | <https://linkerd.io> |
-| cert-manager | Open-source | <https://cert-manager.io> |
 
 #### Cross-references
 
@@ -625,14 +566,6 @@ crosswalks for OT-specific controls.
   workflows to validate circuit breaker effectiveness
 - Real-time cascade detection with automated kill-switch per agent
   segment, independently of the model layer
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Resilience4j | Open-source | <https://resilience4j.readme.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -743,14 +676,6 @@ ASI06 attack that has gone undetected across multiple sessions.
 - Full forensic reproducibility — every agent decision must be
   reconstructable from logged inputs, state, and outputs
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Langfuse | Open-source | <https://langfuse.com> |
-| Helicone | Open-source | <https://www.helicone.ai> |
-| Weights & Biases | Commercial | <https://wandb.ai> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -788,8 +713,6 @@ to visualise agentic attack coverage across your threat model.
 - [OWASP AIVSS](https://aivss.owasp.org)
 - [OWASP AI Testing Guide](https://owasp.org/www-project-ai-testing-guide/)
 - [MITRE ATLAS case studies](https://atlas.mitre.org/studies/)
-- [Guardana rule catalog — ASI01:2026 indirect-injection and tool-result checks](https://github.com/guardana/guardana/blob/v1.0.0rc2/docs/generated/rule-catalog.md)
-- [Guardana detection limits](https://github.com/guardana/guardana/blob/v1.0.0rc2/docs/generated/detection-limits.md)
 
 ---
 
