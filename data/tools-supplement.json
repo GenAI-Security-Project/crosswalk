@@ -41,7 +41,7 @@
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -89,7 +89,7 @@
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -113,7 +113,7 @@
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -130,7 +130,7 @@
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -174,7 +174,7 @@
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -191,7 +191,7 @@
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -253,7 +253,7 @@
     "ASI04": [
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -279,7 +279,7 @@
     "DSGAI02": [
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -303,7 +303,7 @@
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -315,13 +315,6 @@
       }
     ],
     "DSGAI09": [
-      {
-        "name": "TrustGuard",
-        "url": "https://neuraltrust.ai/ai-agent-security",
-        "type": "commercial"
-      }
-    ],
-    "DSGAI03": [
       {
         "name": "TrustGuard",
         "url": "https://neuraltrust.ai/ai-agent-security",

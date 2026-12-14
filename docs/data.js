@@ -3955,7 +3955,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -7719,7 +7719,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -16167,7 +16167,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -17731,7 +17731,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -18996,7 +18996,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -22805,7 +22805,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -24002,7 +24002,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
@@ -29121,7 +29121,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       },
       {
@@ -30197,11 +30197,6 @@ window.CROSSWALK_DATA = [
         "name": "Open Policy Agent",
         "type": "open-source",
         "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "TrustGuard",
-        "url": "https://neuraltrust.ai/ai-agent-security",
-        "type": "commercial"
       }
     ],
     "incidents": [
@@ -42840,7 +42835,7 @@ window.CROSSWALK_DATA = [
       },
       {
         "name": "TrustGate",
-        "url": "https://neuraltrust.ai/ai-gateway",
+        "url": "https://github.com/NeuralTrust/TrustGate",
         "type": "open-source"
       }
     ],
