@@ -380,36 +380,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§5.4",
-      "control_name": "Data confidentiality",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "OT data confidentiality requirements apply to training data",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§6.2",
-      "control_name": "Risk assessment",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Assess sensitivity of OT data in training sets",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-82 Rev 3",
-      "control_id": "§7.3",
-      "control_name": "Network monitoring",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Monitor for unexpected exfiltration of OT training data",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "NIST CSF 2.0",
       "control_id": "GV.OC-01",
       "control_name": "Organisational Context",
@@ -571,41 +541,31 @@
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "D-SR",
-      "control_name": "Design / Security Requirements",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Require data classification check before any dataset enters training pipeline",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP SAMM v2.0",
       "control_id": "G-PC",
       "control_name": "Governance / Policy & Compliance",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Policy mandating PII/sensitive data removal before training",
+      "notes": "Define which AI services may receive which data classifications",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "I-SB",
-      "control_name": "Implementation / Secure Build",
+      "control_id": "G-EG",
+      "control_name": "Governance / Education & Guidance",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Automated PII scanning of all training datasets before use",
+      "notes": "Staff know which AI tools are approved and what data they may share",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP SAMM v2.0",
-      "control_id": "V-RT",
-      "control_name": "Verification / Requirements-Driven Testing",
+      "control_id": "D-SA",
+      "control_name": "Design / Security Architecture",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Automated tests verifying PII detection coverage",
+      "notes": "Provide approved AI services so unsanctioned ones are not needed",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -615,7 +575,7 @@
       "control_name": "Operations / Operational Management",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Periodic probing of deployed models for sensitive data memorisation",
+      "notes": "Monitor egress for data sent to unapproved AI services",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
