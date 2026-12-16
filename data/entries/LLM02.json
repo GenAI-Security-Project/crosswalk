@@ -40,12 +40,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0024",
-      "control_name": "Model Inversion",
+      "control_id": "AML.T0137.002",
+      "control_name": "Training Data Information from AI Models: Invert AI Model",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0024",
-      "notes": "Reconstructing training data from model outputs or confidence scores — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0137.002",
+      "notes": "Reconstructing training data from model outputs or confidence scores",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

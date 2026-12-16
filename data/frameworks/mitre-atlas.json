@@ -67,10 +67,26 @@
       "kind": "technique"
     },
     {
+      "control_id": "AML.T0010.003",
+      "title": "Supply Chain Compromise: Model Repository",
+      "description": "Adversaries may abuse model repositories or other model distribution services to introduce compromised models into downstream AI systems.",
+      "parent": "AML.T0010",
+      "function": "Initial Access",
+      "kind": "technique"
+    },
+    {
       "control_id": "AML.T0011",
       "title": "User Execution",
       "description": "An adversary may rely upon a user to load, execute, interpret, or otherwise use a malicious or unsafe artifact.",
       "parent": null,
+      "function": "Execution",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0011.002",
+      "title": "User Execution: Poisoned AI Agent Tool",
+      "description": "A victim may invoke a poisoned tool when interacting with an AI agent.",
+      "parent": "AML.T0011",
       "function": "Execution",
       "kind": "technique"
     },
@@ -309,6 +325,14 @@
       "source_status": "absent-from-atlas-2026.10"
     },
     {
+      "control_id": "AML.T0046",
+      "title": "Spamming AI System with Chaff Data",
+      "description": "Adversaries may spam the AI system with chaff data that causes increase in the number of detections.",
+      "parent": null,
+      "function": "Impact",
+      "kind": "technique"
+    },
+    {
       "control_id": "AML.T0047",
       "title": "AI-Enabled Product or Service",
       "description": "Adversaries may use a product or service that uses artificial intelligence under the hood to gain access to the underlying AI model.",
@@ -321,6 +345,14 @@
       "title": "External Harms",
       "description": "Adversaries may abuse their access to a victim system and use its resources or capabilities to further their goals by causing harms external to that system.",
       "parent": null,
+      "function": "Impact",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0048.002",
+      "title": "External Harms: Societal Harm",
+      "description": "Societal harms might generate harmful outcomes that reach either the general public or specific vulnerable groups such as the exposure of children to vulgar content.",
+      "parent": "AML.T0048",
       "function": "Impact",
       "kind": "technique"
     },
@@ -423,6 +455,14 @@
       "source_status": "absent-from-atlas-2026.10 (moved to AML.T0085.002 \"Data from AI Services: Conversation Context and Memory\" per the v2026.10 release notes)"
     },
     {
+      "control_id": "AML.T0059",
+      "title": "Erode Dataset Integrity",
+      "description": "Adversaries may poison or manipulate portions of a dataset to reduce its usefulness, reduce trust, and cause users to waste resources correcting errors.",
+      "parent": null,
+      "function": "Impact",
+      "kind": "technique"
+    },
+    {
       "control_id": "AML.T0063",
       "title": "Discover AI Model Outputs",
       "description": "Adversaries may discover what information an AI model or service exposes through its outputs.",
@@ -435,6 +475,14 @@
       "description": "Adversaries may write content designed to be retrieved by user queries and influence a user of the system in some way.",
       "parent": null,
       "function": "AI Attack Adaptation",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0067",
+      "title": "LLM Trusted Output Components Manipulation",
+      "description": "Adversaries may utilize prompts to a large language model (LLM) which manipulate various components of its response in order to make it appear trustworthy to the user.",
+      "parent": null,
+      "function": "Defense Evasion",
       "kind": "technique"
     },
     {
@@ -453,10 +501,50 @@
       "kind": "technique"
     },
     {
+      "control_id": "AML.T0080.000",
+      "title": "AI Agent Context Poisoning: Memory",
+      "description": "Adversaries may manipulate the memory of a large language model (LLM) in order to persist changes to the LLM across future chat sessions.",
+      "parent": "AML.T0080",
+      "function": "Persistence",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0085",
+      "title": "Data from AI Services",
+      "description": "Adversaries may use their access to victim AI-enabled services to collect proprietary or otherwise sensitive information available to the system.",
+      "parent": null,
+      "function": "Collection",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0110",
+      "title": "AI Agent Tool Poisoning",
+      "description": "Adversaries may poison tools used by AI agents by introducing or modifying malicious content or behavior in a tool's model-visible definition, executable implementation, or runtime responses.",
+      "parent": null,
+      "function": "Persistence",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0115.000",
+      "title": "Publish Poisoned AI Artifacts: Datasets",
+      "description": "Adversaries may publish poisoned datasets intended for training or fine-tuning AI models.",
+      "parent": "AML.T0115",
+      "function": "Resource Development",
+      "kind": "technique"
+    },
+    {
       "control_id": "AML.T0126",
       "title": "Automated Collection",
       "description": "Adversaries may use automated techniques to collect data from AI systems and supporting enterprise environments.",
       "parent": null,
+      "function": "Collection",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0137.002",
+      "title": "Training Data Information from AI Models: Invert AI Model",
+      "description": "Adversaries may infer sensitive aggregate attributes or reconstruct representative examples of data used to train or fine-tune a target AI model by analyzing its behavior, outputs, or exposed representations.",
+      "parent": "AML.T0137",
       "function": "Collection",
       "kind": "technique"
     }
@@ -486,11 +574,16 @@
       "date": "2026-11-24",
       "change": "Re-synced titles, descriptions and tactics from ATLAS 2026.10 (dist/v6/ATLAS-2026.10.yaml, blob d04dfaec1176): 1 renamed (AML.T0010), 8 description(s) updated, 5 id(s) no longer in the release marked source_status (AML.T0024.000, AML.T0024.001, AML.T0024.002, AML.T0056, AML.T0057); 6 ids already absent stay marked. No mapping row changed.",
       "author": "OWASP GenAI Data Security Initiative"
+    },
+    {
+      "date": "2026-12-16",
+      "change": "Added 11 ATLAS 2026.10 technique(s) now cited by the #93 rulings: AML.T0010.003, AML.T0011.002, AML.T0046, AML.T0048.002, AML.T0059, AML.T0067, AML.T0080.000, AML.T0085, AML.T0110, AML.T0115.000, AML.T0137.002",
+      "author": "OWASP GenAI Data Security Initiative"
     }
   ],
   "inventory_completeness": {
     "status": "partial",
-    "included": 46,
+    "included": 57,
     "total": 221,
     "note": "Transcribed from ATLAS 2026.10. 11 further ids in this registry (AML.T0019, AML.T0022, AML.T0024.000, AML.T0024.001, AML.T0024.002, AML.T0027, AML.T0030, AML.T0032, AML.T0045, AML.T0056, AML.T0057) are not techniques in 2026.10; each carries a source_status and is left for review — see issue #93.",
     "source": "https://github.com/mitre-atlas/atlas-data/blob/v2026.10/dist/v6/ATLAS-2026.10.yaml"

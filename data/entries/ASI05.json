@@ -84,12 +84,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0040",
-      "control_name": "Unsafe Deserialisation via LLM",
+      "control_id": "AML.T0050",
+      "control_name": "Command and Scripting Interpreter",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0040",
-      "notes": "Agent-generated code or payloads executed by downstream components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0050",
+      "notes": "Agent-generated code or payloads executed by downstream components",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -106,14 +106,21 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0037",
-      "control_name": "Output Manipulation",
+      "control_id": "AML.T0053",
+      "control_name": "AI Agent Tool Invocation",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0037",
-      "notes": "Crafting inputs that produce malicious executable code in agent output — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0053",
+      "notes": "Crafting inputs that produce malicious executable code in agent output",
       "confidence": "unreviewed",
-      "reviewed_by": []
+      "reviewed_by": [],
+      "evidence_count": 0,
+      "evidence": {
+        "confirmed": [],
+        "drafted": [
+          "INC-132"
+        ]
+      }
     },
     {
       "framework": "NIST AI RMF 1.0",

@@ -85,11 +85,11 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0045",
-      "control_name": "Publish Poisoned Datasets",
+      "control_id": "AML.T0070",
+      "control_name": "RAG Poisoning",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Adversary publishes false content in public repositories, documentation sites, or knowledge bases indexed by RAG systems — **DRAFT — AML.T0045 is not an ATLAS technique id; retarget pending SME review (#93)**",
+      "notes": "Adversary publishes false content in public repositories, documentation sites, or knowledge bases indexed by RAG systems",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

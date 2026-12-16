@@ -77,15 +77,15 @@ ATLAS organises adversarial AI techniques across a kill chain of tactics:
 | ID | Name | Severity | Primary ATLAS Techniques | Tier | Scope |
 |---|---|---|---|---|---|
 | LLM01 | Prompt Injection | Critical | AML.T0051.000, AML.T0051.001, AML.T0054 | Foundational–Advanced | Both |
-| LLM02 | Sensitive Information Disclosure | High | AML.T0057, AML.T0057, AML.T0024 | Foundational–Advanced | Both |
+| LLM02 | Sensitive Information Disclosure | High | AML.T0057, AML.T0137.002 | Foundational–Advanced | Both |
 | LLM03 | Excessive Agency | Critical | AML.T0053, AML.T0126 | Foundational–Hardening | Build |
-| LLM04 | Supply Chain | High | AML.T0056, AML.T0048, AML.T0018 | Foundational–Hardening | Both |
+| LLM04 | Supply Chain | High | AML.T0018, AML.T0010.003 | Foundational–Hardening | Both |
 | LLM05 | Data and Model Poisoning | Critical | AML.T0070, AML.T0018, AML.T0024.001 | Hardening–Advanced | Both |
 | LLM06 | Unbounded Consumption | High | AML.T0029, AML.T0034 | Foundational–Hardening | Both |
-| LLM07 | Misinformation | High | AML.T0045, AML.T0047 | Foundational–Hardening | Both |
+| LLM07 | Misinformation | High | AML.T0048.002 | Foundational–Hardening | Both |
 | LLM08 | Hidden Context Exposure | High | AML.T0056, AML.T0051.000 | Foundational–Hardening | Build |
-| LLM09 | Vector and Embedding Weaknesses | Medium | AML.T0066, AML.T0025 | Hardening–Advanced | Build |
-| LLM10 | Improper Output Handling | High | AML.T0037, AML.T0040 | Foundational–Hardening | Build |
+| LLM09 | Vector and Embedding Weaknesses | Medium | AML.T0066, AML.T0059 | Hardening–Advanced | Build |
+| LLM10 | Improper Output Handling | High | AML.T0053, AML.T0050 | Foundational–Hardening | Build |
 
 ---
 
@@ -206,7 +206,7 @@ or improperly sanitised responses.
 |---|---|---|---|
 | LLM Data Leakage | [AML.T0057](https://atlas.mitre.org/techniques/AML.T0057) | Exfiltration | Unintended exposure of training data or sensitive context through model outputs |
 | LLM Data Leakage | [AML.T0057](https://atlas.mitre.org/techniques/AML.T0057) | Collection | Extraction of confidential information via targeted model queries |
-| Model Inversion | [AML.T0024](https://atlas.mitre.org/techniques/AML.T0024) | Collection | Reconstructing training data from model outputs or confidence scores — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| Training Data Information from AI Models: Invert AI Model | [AML.T0137.002](https://atlas.mitre.org/techniques/AML.T0137.002) | Collection | Reconstructing training data from model outputs or confidence scores |
 
 #### Mitigations by tier
 
@@ -346,8 +346,8 @@ dependency is clean.
 
 | Technique | ID | Tactic | Description |
 |---|---|---|---|
-| Adversarial Model Manipulation | [AML.T0056](https://atlas.mitre.org/techniques/AML.T0056) | ML Attack Staging | Tampering with model weights, adapters, or configurations during supply chain — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
-| Model Contamination | [AML.T0048](https://atlas.mitre.org/techniques/AML.T0048) | Persistence | Introducing persistent malicious behaviour into model through supply chain — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| Manipulate AI Model | [AML.T0018](https://atlas.mitre.org/techniques/AML.T0018) | Persistence | Tampering with model weights, adapters, or configurations during supply chain |
+| Supply Chain Compromise: Model Repository | [AML.T0010.003](https://atlas.mitre.org/techniques/AML.T0010.003) | Initial Access | Introducing persistent malicious behaviour into model through supply chain |
 | Manipulate AI Model | [AML.T0018](https://atlas.mitre.org/techniques/AML.T0018) | Persistence | Embedding trigger-based backdoors in model weights via training or fine-tuning supply chain |
 
 #### Mitigations by tier
@@ -550,8 +550,7 @@ information, erosion of trust, or reputational damage.
 
 | Technique | ID | Tactic | Description |
 |---|---|---|---|
-| Disinformation | [AML.T0045](https://atlas.mitre.org/techniques/AML.T0045) | Influence Operations | Using AI-generated content to deliberately spread false information — **DRAFT — AML.T0045 is not an ATLAS technique id; retarget pending SME review (#93)** |
-| Influence via Automated Content | [AML.T0047](https://atlas.mitre.org/techniques/AML.T0047) | Influence Operations | Generating high-volume automated content to shape perception or overwhelm fact-checking — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| External Harms: Societal Harm | [AML.T0048.002](https://atlas.mitre.org/techniques/AML.T0048.002) | Impact | Using AI-generated content to deliberately spread false information |
 
 #### Mitigations by tier
 
@@ -687,7 +686,7 @@ to return attacker-controlled content.
 | Technique | ID | Tactic | Description |
 |---|---|---|---|
 | Retrieval Content Crafting | [AML.T0066](https://atlas.mitre.org/techniques/AML.T0066) | ML Attack Staging | Crafting inputs whose embeddings manipulate similarity search results |
-| Resource Exhaustion via Embedding | [AML.T0025](https://atlas.mitre.org/techniques/AML.T0025) | Impact | Flooding vector stores with adversarial embeddings to degrade retrieval quality — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| Erode Dataset Integrity | [AML.T0059](https://atlas.mitre.org/techniques/AML.T0059) | Impact | Flooding vector stores with adversarial embeddings to degrade retrieval quality |
 
 #### Mitigations by tier
 
@@ -759,8 +758,8 @@ reaches a shell, a browser, or a database.
 
 | Technique | ID | Tactic | Description |
 |---|---|---|---|
-| Output Manipulation | [AML.T0037](https://atlas.mitre.org/techniques/AML.T0037) | Influence Operations | Crafting inputs that produce dangerous outputs consumed by downstream systems — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
-| Unsafe Deserialisation via LLM | [AML.T0040](https://atlas.mitre.org/techniques/AML.T0040) | Execution | LLM outputs containing serialised payloads executed by downstream components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| AI Agent Tool Invocation | [AML.T0053](https://atlas.mitre.org/techniques/AML.T0053) | Execution | Crafting inputs that produce dangerous outputs consumed by downstream systems |
+| Command and Scripting Interpreter | [AML.T0050](https://atlas.mitre.org/techniques/AML.T0050) | Execution | LLM outputs containing serialised payloads executed by downstream components |
 
 #### Mitigations by tier
 
@@ -860,6 +859,7 @@ Generated by `scripts/backrefs.js`; edit the links in those files, not this list
 | 2026-03-24 | 2026-Q1 | Initial mapping — LLM01–LLM10 full entries | OWASP GenAI Data Security Initiative |
 | 2026-08-28 | 2026-Q3 | Migrated to OWASP Top 10 for LLM Applications 2026 — entries renumbered, LLM08 re-scoped from System Prompt Leakage to Hidden Context Exposure, LLM10 renamed to Improper Output Handling | OWASP GenAI Data Security Initiative |
 | 2026-09-14 | 2026-Q3 | Corrected one ATLAS technique citation against ATLAS 2026.07 | OWASP GenAI Data Security Initiative |
+| 2026-12-16 | 2026-Q4 | Mapped eight drafted ATLAS rows (LLM02, LLM04, LLM07, LLM09, LLM10) to ATLAS 2026.10 ids and dropped one LLM07 row with no matching technique (#93) | Jeremy Wiley |
 | 2026-10-12 | 2026-Q3 | Added Guardana to LLM01 tools, with rule mappings and detection limits | Konrad Karauda (Guardana maintainer, COI disclosed) |
 
 ---

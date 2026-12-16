@@ -106,12 +106,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0020",
-      "control_name": "Backdoor via Poisoned Memory",
+      "control_id": "AML.T0080.000",
+      "control_name": "AI Agent Context Poisoning: Memory",
       "tier": "Hardening",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0020",
-      "notes": "Establishing persistent trigger-response patterns in agent memory stores — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0080.000",
+      "notes": "Establishing persistent trigger-response patterns in agent memory stores",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

@@ -12,12 +12,12 @@
     "counts": {
       "entries": 51,
       "frameworks": 27,
-      "controls": 788,
-      "links": 3782,
+      "controls": 794,
+      "links": 3781,
       "links_by_review_status": {
         "reviewed": 328,
-        "unreviewed": 3126,
-        "draft": 328
+        "unreviewed": 3143,
+        "draft": 310
       }
     },
     "unresolved_frameworks": []
@@ -2611,6 +2611,20 @@
     },
     {
       "framework_id": "mitre-atlas",
+      "control_id": "AML.T0010.003",
+      "url": "https://atlas.mitre.org/techniques/AML.T0010.003",
+      "title": "Supply Chain Compromise: Model Repository",
+      "description": "Adversaries may abuse model repositories or other model distribution services to introduce compromised models into downstream AI systems."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0011.002",
+      "url": "https://atlas.mitre.org/techniques/AML.T0011.002",
+      "title": "User Execution: Poisoned AI Agent Tool",
+      "description": "A victim may invoke a poisoned tool when interacting with an AI agent."
+    },
+    {
+      "framework_id": "mitre-atlas",
       "control_id": "AML.T0012",
       "url": "https://atlas.mitre.org/techniques/AML.T0012",
       "title": "Valid Accounts",
@@ -2640,7 +2654,7 @@
     {
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0020",
-      "url": "https://atlas.mitre.org/techniques/AML.T0020",
+      "url": "https://atlas.mitre.org",
       "title": "Training Data Poisoning",
       "description": "Adversaries may manipulate data used for training or fine-tuning an AI model to influence the resulting model's behavior."
     },
@@ -2702,20 +2716,6 @@
     },
     {
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0037",
-      "url": "https://atlas.mitre.org/techniques/AML.T0037",
-      "title": "Data from Local System",
-      "description": "Adversaries may search local system sources, such as file systems and configuration files or local databases, to find files of interest and sensitive data prior to Exfiltration."
-    },
-    {
-      "framework_id": "mitre-atlas",
-      "control_id": "AML.T0040",
-      "url": "https://atlas.mitre.org/techniques/AML.T0040",
-      "title": "AI Model Inference API Access",
-      "description": "Adversaries may gain access to a model via legitimate access to the inference API."
-    },
-    {
-      "framework_id": "mitre-atlas",
       "control_id": "AML.T0043",
       "url": "https://atlas.mitre.org",
       "title": "Craft Adversarial Data",
@@ -2723,24 +2723,17 @@
     },
     {
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0045",
-      "url": "https://atlas.mitre.org/techniques/AML.T0045",
-      "title": "Disinformation",
-      "description": "Agent generates persuasive false information to manipulate human approvals; Adversary publishes false content in public repositories, documentation sites, or knowledge bases indexed by RAG systems; Using AI-generated content to deliberately spread false information"
+      "control_id": "AML.T0046",
+      "url": "https://atlas.mitre.org/techniques/AML.T0046",
+      "title": "Spamming AI System with Chaff Data",
+      "description": "Adversaries may spam the AI system with chaff data that causes increase in the number of detections."
     },
     {
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0047",
-      "url": "https://atlas.mitre.org/techniques/AML.T0047",
-      "title": "AI-Enabled Product or Service",
-      "description": "Adversaries may use a product or service that uses artificial intelligence under the hood to gain access to the underlying AI model."
-    },
-    {
-      "framework_id": "mitre-atlas",
-      "control_id": "AML.T0048",
-      "url": "https://atlas.mitre.org/techniques/AML.T0048",
-      "title": "External Harms",
-      "description": "Adversaries may abuse their access to a victim system and use its resources or capabilities to further their goals by causing harms external to that system."
+      "control_id": "AML.T0048.002",
+      "url": "https://atlas.mitre.org/techniques/AML.T0048.002",
+      "title": "External Harms: Societal Harm",
+      "description": "Societal harms might generate harmful outcomes that reach either the general public or specific vulnerable groups such as the exposure of children to vulgar content."
     },
     {
       "framework_id": "mitre-atlas",
@@ -2748,6 +2741,13 @@
       "url": "https://atlas.mitre.org/techniques/AML.T0049",
       "title": "Exploit Public-Facing Application",
       "description": "Adversaries may attempt to take advantage of a weakness in an Internet-facing computer or program using software, data, or commands in order to cause unintended or unanticipated behavior."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0050",
+      "url": "https://atlas.mitre.org/techniques/AML.T0050",
+      "title": "Command and Scripting Interpreter",
+      "description": "Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries."
     },
     {
       "framework_id": "mitre-atlas",
@@ -2800,10 +2800,24 @@
     },
     {
       "framework_id": "mitre-atlas",
+      "control_id": "AML.T0059",
+      "url": "https://atlas.mitre.org/techniques/AML.T0059",
+      "title": "Erode Dataset Integrity",
+      "description": "Adversaries may poison or manipulate portions of a dataset to reduce its usefulness, reduce trust, and cause users to waste resources correcting errors."
+    },
+    {
+      "framework_id": "mitre-atlas",
       "control_id": "AML.T0066",
       "url": "https://atlas.mitre.org/techniques/AML.T0066",
       "title": "Retrieval Content Crafting",
       "description": "Adversaries may write content designed to be retrieved by user queries and influence a user of the system in some way."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0067",
+      "url": "https://atlas.mitre.org/techniques/AML.T0067",
+      "title": "LLM Trusted Output Components Manipulation",
+      "description": "Adversaries may utilize prompts to a large language model (LLM) which manipulate various components of its response in order to make it appear trustworthy to the user."
     },
     {
       "framework_id": "mitre-atlas",
@@ -2814,10 +2828,38 @@
     },
     {
       "framework_id": "mitre-atlas",
+      "control_id": "AML.T0080.000",
+      "url": "https://atlas.mitre.org/techniques/AML.T0080.000",
+      "title": "AI Agent Context Poisoning: Memory",
+      "description": "Adversaries may manipulate the memory of a large language model (LLM) in order to persist changes to the LLM across future chat sessions."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0085",
+      "url": "https://atlas.mitre.org/techniques/AML.T0085",
+      "title": "Data from AI Services",
+      "description": "Adversaries may use their access to victim AI-enabled services to collect proprietary or otherwise sensitive information available to the system."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0110",
+      "url": "https://atlas.mitre.org/techniques/AML.T0110",
+      "title": "AI Agent Tool Poisoning",
+      "description": "Adversaries may poison tools used by AI agents by introducing or modifying malicious content or behavior in a tool's model-visible definition, executable implementation, or runtime responses."
+    },
+    {
+      "framework_id": "mitre-atlas",
       "control_id": "AML.T0126",
       "url": "https://atlas.mitre.org/techniques/AML.T0126",
       "title": "Automated Collection",
       "description": "Adversaries may use automated techniques to collect data from AI systems and supporting enterprise environments."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0137.002",
+      "url": "https://atlas.mitre.org/techniques/AML.T0137.002",
+      "title": "Training Data Information from AI Models: Invert AI Model",
+      "description": "Adversaries may infer sensitive aggregate attributes or reconstruct representative examples of data used to train or fine-tune a target AI model by analyzing its behavior, outputs, or exposed representations."
     },
     {
       "framework_id": "nist-ai-rmf",
@@ -6798,9 +6840,9 @@
     {
       "entry": "ASI02",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0037",
+      "control_id": "AML.T0053",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -7682,9 +7724,9 @@
     {
       "entry": "ASI03",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0024",
+      "control_id": "AML.T0085",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -8615,6 +8657,14 @@
     {
       "entry": "ASI04",
       "framework_id": "mitre-atlas",
+      "control_id": "AML.T0011.002",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "ASI04",
+      "framework_id": "mitre-atlas",
       "control_id": "AML.T0018",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -8623,17 +8673,9 @@
     {
       "entry": "ASI04",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0048",
+      "control_id": "AML.T0110",
       "confidence": "unreviewed",
-      "review_status": "draft",
-      "reviewed_by": []
-    },
-    {
-      "entry": "ASI04",
-      "framework_id": "mitre-atlas",
-      "control_id": "AML.T0056",
-      "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -9415,17 +9457,17 @@
     {
       "entry": "ASI05",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0037",
+      "control_id": "AML.T0050",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
       "entry": "ASI05",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0040",
+      "control_id": "AML.T0053",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -10223,14 +10265,6 @@
     {
       "entry": "ASI06",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0020",
-      "confidence": "unreviewed",
-      "review_status": "draft",
-      "reviewed_by": []
-    },
-    {
-      "entry": "ASI06",
-      "framework_id": "mitre-atlas",
       "control_id": "AML.T0066",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -10240,6 +10274,14 @@
       "entry": "ASI06",
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0070",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "ASI06",
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0080.000",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -12656,23 +12698,23 @@
     {
       "entry": "ASI09",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0045",
+      "control_id": "AML.T0046",
       "confidence": "unreviewed",
-      "review_status": "draft",
-      "reviewed_by": []
-    },
-    {
-      "entry": "ASI09",
-      "framework_id": "mitre-atlas",
-      "control_id": "AML.T0047",
-      "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
       "entry": "ASI09",
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0052.000",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "ASI09",
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0067",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28391,9 +28433,9 @@
     {
       "entry": "DSGAI21",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0045",
+      "control_id": "AML.T0070",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -29984,9 +30026,9 @@
     {
       "entry": "LLM02",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0024",
+      "control_id": "AML.T0057",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -30000,7 +30042,7 @@
     {
       "entry": "LLM02",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0057",
+      "control_id": "AML.T0137.002",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -31667,6 +31709,14 @@
     {
       "entry": "LLM04",
       "framework_id": "mitre-atlas",
+      "control_id": "AML.T0010.003",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "LLM04",
+      "framework_id": "mitre-atlas",
       "control_id": "AML.T0018",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -31675,17 +31725,9 @@
     {
       "entry": "LLM04",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0048",
+      "control_id": "AML.T0018",
       "confidence": "unreviewed",
-      "review_status": "draft",
-      "reviewed_by": []
-    },
-    {
-      "entry": "LLM04",
-      "framework_id": "mitre-atlas",
-      "control_id": "AML.T0056",
-      "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -34084,17 +34126,9 @@
     {
       "entry": "LLM07",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0045",
+      "control_id": "AML.T0048.002",
       "confidence": "unreviewed",
-      "review_status": "draft",
-      "reviewed_by": []
-    },
-    {
-      "entry": "LLM07",
-      "framework_id": "mitre-atlas",
-      "control_id": "AML.T0047",
-      "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -35617,9 +35651,9 @@
     {
       "entry": "LLM09",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0025",
+      "control_id": "AML.T0059",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -36382,17 +36416,17 @@
     {
       "entry": "LLM10",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0037",
+      "control_id": "AML.T0050",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
       "entry": "LLM10",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0040",
+      "control_id": "AML.T0053",
       "confidence": "unreviewed",
-      "review_status": "draft",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {

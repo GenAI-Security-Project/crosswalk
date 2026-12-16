@@ -58,14 +58,14 @@ it travels through.
 | ID | Name | Severity | Primary ATLAS Techniques | Agentic amplifier | Tier |
 |---|---|---|---|---|---|
 | ASI01 | Agent Goal Hijack | Critical | AML.T0051.000, AML.T0051.001, AML.T0054 | Autonomy turns single injection into multi-step attack chain | Foundational–Advanced |
-| ASI02 | Tool Misuse & Exploitation | Critical | AML.T0037, AML.T0053, AML.T0126 | Tool access converts prompt manipulation into real-world action | Foundational–Advanced |
-| ASI03 | Identity & Privilege Abuse | Critical | AML.T0012, AML.T0024 | Cached credentials give attacker persistent access beyond session | Foundational–Advanced |
-| ASI04 | Agentic Supply Chain | High | AML.T0056, AML.T0048, AML.T0018 | Runtime dynamic loading means poisoned components affect all consumers | Hardening–Advanced |
-| ASI05 | Unexpected Code Execution | Critical | AML.T0040, AML.T0054, AML.T0037 | Code generation + execution capability creates RCE gateway | Foundational–Advanced |
-| ASI06 | Memory & Context Poisoning | High | AML.T0070, AML.T0066, AML.T0020 | Persistence across sessions amplifies impact of single injection | Hardening–Advanced |
+| ASI02 | Tool Misuse & Exploitation | Critical | AML.T0053, AML.T0126 | Tool access converts prompt manipulation into real-world action | Foundational–Advanced |
+| ASI03 | Identity & Privilege Abuse | Critical | AML.T0012, AML.T0024, AML.T0085 | Cached credentials give attacker persistent access beyond session | Foundational–Advanced |
+| ASI04 | Agentic Supply Chain | High | AML.T0110, AML.T0011.002, AML.T0018 | Runtime dynamic loading means poisoned components affect all consumers | Hardening–Advanced |
+| ASI05 | Unexpected Code Execution | Critical | AML.T0050, AML.T0054, AML.T0053 | Code generation + execution capability creates RCE gateway | Foundational–Advanced |
+| ASI06 | Memory & Context Poisoning | High | AML.T0070, AML.T0066, AML.T0080.000 | Persistence across sessions amplifies impact of single injection | Hardening–Advanced |
 | ASI07 | Insecure Inter-Agent Comms | High | AML.T0006.002, AML.T0012, AML.T0024 | A2A spoofing misdirects entire agent clusters | Hardening–Advanced |
 | ASI08 | Cascading Agent Failures | High | AML.T0029, AML.T0034, AML.T0049 | Single fault fans out across all downstream agents | Foundational–Advanced |
-| ASI09 | Human-Agent Trust Exploitation | Medium | AML.T0045, AML.T0047, AML.T0052.000 | Agent fluency makes manipulation invisible to audit logs | Foundational–Hardening |
+| ASI09 | Human-Agent Trust Exploitation | Medium | AML.T0067, AML.T0046, AML.T0052.000 | Agent fluency makes manipulation invisible to audit logs | Foundational–Hardening |
 | ASI10 | Rogue Agents | Critical | AML.T0054, AML.T0053, AML.T0049 | Compliant surface masks persistent hidden goal pursuit | Hardening–Advanced |
 
 ---
@@ -177,7 +177,7 @@ tool does in response: delete, send, execute, publish.
 
 | Technique | ID | Tactic | Agentic context |
 |---|---|---|---|
-| Output Manipulation | [AML.T0037](https://atlas.mitre.org/techniques/AML.T0037) | Influence Operations | Crafting inputs that produce tool calls with destructive parameters — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| AI Agent Tool Invocation | [AML.T0053](https://atlas.mitre.org/techniques/AML.T0053) | Execution | Crafting inputs that produce tool calls with destructive parameters |
 | AI Agent Tool Invocation | [AML.T0053](https://atlas.mitre.org/techniques/AML.T0053) | Privilege Escalation | Exploiting overly permissive tool access to exceed intended agent scope |
 | Automated Collection | [AML.T0126](https://atlas.mitre.org/techniques/AML.T0126) | Collection | Agent autonomously harvesting data through tool chains beyond authorised scope |
 
@@ -249,7 +249,7 @@ the original session ends.
 |---|---|---|---|
 | Valid Accounts | [AML.T0012](https://atlas.mitre.org/techniques/AML.T0012) | Initial Access / Persistence | Exploiting legitimate agent credentials to access AI systems or data pipelines |
 | Exfiltration via AI Inference API | [AML.T0024](https://atlas.mitre.org/techniques/AML.T0024) | Exfiltration | Using compromised agent credentials to exfiltrate data through inference API |
-| Model Inversion | [AML.T0024](https://atlas.mitre.org/techniques/AML.T0024) | Collection | Reconstructing sensitive data accessible to the agent through credential abuse — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| Data from AI Services | [AML.T0085](https://atlas.mitre.org/techniques/AML.T0085) | Collection | Reconstructing sensitive data accessible to the agent through credential abuse |
 
 #### Mitigations by tier
 
@@ -319,8 +319,8 @@ runtime with no static inventory and no signature verification.
 
 | Technique | ID | Tactic | Agentic context |
 |---|---|---|---|
-| Adversarial Model Manipulation | [AML.T0056](https://atlas.mitre.org/techniques/AML.T0056) | ML Attack Staging | Tampering with model weights or tool components loaded by agent at runtime — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
-| Model Contamination | [AML.T0048](https://atlas.mitre.org/techniques/AML.T0048) | Persistence | Persistent malicious behaviour introduced through dynamically loaded agent components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| AI Agent Tool Poisoning | [AML.T0110](https://atlas.mitre.org/techniques/AML.T0110) | Persistence | Tampering with model weights or tool components loaded by agent at runtime |
+| User Execution: Poisoned AI Agent Tool | [AML.T0011.002](https://atlas.mitre.org/techniques/AML.T0011.002) | Execution | Persistent malicious behaviour introduced through dynamically loaded agent components |
 | Manipulate AI Model | [AML.T0018](https://atlas.mitre.org/techniques/AML.T0018) | Persistence | Trigger-based backdoors in MCP servers, prompt templates, or model adapters |
 
 #### Mitigations by tier
@@ -388,9 +388,9 @@ with the agent's full system permissions.
 
 | Technique | ID | Tactic | Agentic context |
 |---|---|---|---|
-| Unsafe Deserialisation via LLM | [AML.T0040](https://atlas.mitre.org/techniques/AML.T0040) | Execution | Agent-generated code or payloads executed by downstream components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| Command and Scripting Interpreter | [AML.T0050](https://atlas.mitre.org/techniques/AML.T0050) | Execution | Agent-generated code or payloads executed by downstream components |
 | LLM Jailbreak | [AML.T0054](https://atlas.mitre.org/techniques/AML.T0054) | Execution | Overriding code execution safety guardrails to allow arbitrary command execution |
-| Output Manipulation | [AML.T0037](https://atlas.mitre.org/techniques/AML.T0037) | Influence Operations | Crafting inputs that produce malicious executable code in agent output — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| AI Agent Tool Invocation | [AML.T0053](https://atlas.mitre.org/techniques/AML.T0053) | Execution | Crafting inputs that produce malicious executable code in agent output |
 
 #### Mitigations by tier
 
@@ -460,7 +460,7 @@ without triggering any single detectable event.
 |---|---|---|---|
 | RAG Poisoning | [AML.T0070](https://atlas.mitre.org/techniques/AML.T0070) | ML Attack Staging | Injecting malicious content into agent persistent memory or RAG stores |
 | Retrieval Content Crafting | [AML.T0066](https://atlas.mitre.org/techniques/AML.T0066) | ML Attack Staging | Crafting content whose embeddings bias future retrieval results in attacker's favour |
-| Backdoor via Poisoned Memory | [AML.T0020](https://atlas.mitre.org/techniques/AML.T0020) | Persistence | Establishing persistent trigger-response patterns in agent memory stores — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| AI Agent Context Poisoning: Memory | [AML.T0080.000](https://atlas.mitre.org/techniques/AML.T0080.000) | Persistence | Establishing persistent trigger-response patterns in agent memory stores |
 
 #### Mitigations by tier
 
@@ -656,8 +656,8 @@ forensics shows a legitimate user decision, not an agent manipulation.
 
 | Technique | ID | Tactic | Agentic context |
 |---|---|---|---|
-| Disinformation | [AML.T0045](https://atlas.mitre.org/techniques/AML.T0045) | Influence Operations | Agent generates persuasive false information to manipulate human approvals — **DRAFT — AML.T0045 is not an ATLAS technique id; retarget pending SME review (#93)** |
-| Influence via Automated Content | [AML.T0047](https://atlas.mitre.org/techniques/AML.T0047) | Influence Operations | Agent produces high-volume, fluent content that overwhelms human critical assessment — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)** |
+| LLM Trusted Output Components Manipulation | [AML.T0067](https://atlas.mitre.org/techniques/AML.T0067) | Defense Evasion | Agent generates persuasive false information to manipulate human approvals |
+| Spamming AI System with Chaff Data | [AML.T0046](https://atlas.mitre.org/techniques/AML.T0046) | Impact | Agent produces high-volume, fluent content that overwhelms human critical assessment |
 | Phishing: Spearphishing via Social Engineering LLM | [AML.T0052.000](https://atlas.mitre.org/techniques/AML.T0052.000) | Initial Access | Compromised agent crafts highly personalised, convincing manipulation targeted at specific users |
 
 #### Mitigations by tier
@@ -812,6 +812,7 @@ Generated by `scripts/backrefs.js`; edit the links in those files, not this list
 | 2026-03-24 | 2026-Q1 | Initial mapping — ASI01–ASI10 full entries | OWASP GenAI Data Security Initiative |
 | 2026-09-14 | 2026-Q3 | Corrected three ATLAS technique citations against ATLAS 2026.07 | OWASP GenAI Data Security Initiative |
 | 2026-10-12 | 2026-Q3 | Added Guardana to ASI01 tools, with rule mappings and detection limits | Konrad Karauda (Guardana maintainer, COI disclosed) |
+| 2026-12-16 | 2026-Q4 | Mapped nine drafted ATLAS rows (ASI02 to ASI06, ASI09) to ATLAS 2026.10 ids (#93) | Jeremy Wiley |
 
 ---
 

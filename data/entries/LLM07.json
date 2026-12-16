@@ -18,23 +18,12 @@
   "mappings": [
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0045",
-      "control_name": "Disinformation",
+      "control_id": "AML.T0048.002",
+      "control_name": "External Harms: Societal Harm",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0045",
-      "notes": "Using AI-generated content to deliberately spread false information — **DRAFT — AML.T0045 is not an ATLAS technique id; retarget pending SME review (#93)**",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "MITRE ATLAS",
-      "control_id": "AML.T0047",
-      "control_name": "Influence via Automated Content",
-      "tier": "Foundational",
-      "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0047",
-      "notes": "Generating high-volume automated content to shape perception or overwhelm fact-checking — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0048.002",
+      "notes": "Using AI-generated content to deliberately spread false information",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
