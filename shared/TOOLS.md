@@ -169,6 +169,7 @@ behaviour in production.
 | Weave | Weights & Biases LLM evaluation and tracing framework — track experiments, evaluate outputs, and monitor production LLM applications | LLM07, LLM01, ASI01 | <https://github.com/wandb/weave> |
 | OpenLLMetry | OpenTelemetry instrumentation for LLMs — vendor-neutral observability with automatic tracing for OpenAI, Anthropic, Cohere, and 20+ providers | DSGAI01, DSGAI14, ASI07 | <https://github.com/traceloop/openllmetry> |
 | Deepchecks | ML testing and monitoring — data integrity checks, model performance monitoring, RAG evaluation, and drift detection | DSGAI05, DSGAI21 | <https://deepchecks.com> |
+| NeoMundi Evidence Verify | Open-source CLI that checks exported AI measurement records offline for integrity and verifies signatures when present | DSGAI14 (audit-log integrity verification) | <https://github.com/neomundi-io/neomundi-evidence-gateway> |
 
 ---
 
@@ -301,6 +302,7 @@ least one OWASP source list entry in this repo, not a duplicate.
 |---|---|---|
 | 2026-10-12 | Added Guardana for LLM01 and ASI01 testing, with references in the MITRE ATLAS mappings | Konrad Karauda (Guardana maintainer, COI disclosed) |
 | 2026-11-29 | Added SQLGuardLLM under Guardrails and Policy Enforcement | Juan Manuel Castillo Pinto (SQLGuardLLM maintainer, COI disclosed) |
+| 2026-12-16 | Added NeoMundi Evidence Verify under Observability and Monitoring | NeoMundi (affiliation disclosed) |
 
 ---
 
