@@ -106,12 +106,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0024",
-      "control_name": "Model Inversion",
+      "control_id": "AML.T0085",
+      "control_name": "Data from AI Services",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0024",
-      "notes": "Reconstructing sensitive data accessible to the agent through credential abuse — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0085",
+      "notes": "Reconstructing sensitive data accessible to the agent through credential abuse",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

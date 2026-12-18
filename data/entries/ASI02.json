@@ -84,14 +84,21 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0037",
-      "control_name": "Output Manipulation",
+      "control_id": "AML.T0053",
+      "control_name": "AI Agent Tool Invocation",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0037",
-      "notes": "Crafting inputs that produce tool calls with destructive parameters — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0053",
+      "notes": "Crafting inputs that produce tool calls with destructive parameters",
       "confidence": "unreviewed",
-      "reviewed_by": []
+      "reviewed_by": [],
+      "evidence_count": 0,
+      "evidence": {
+        "confirmed": [],
+        "drafted": [
+          "INC-132"
+        ]
+      }
     },
     {
       "framework": "MITRE ATLAS",
