@@ -122,15 +122,15 @@ model.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Security Requirements (D-SR) | A — Requirements | Output data classification requirements; Training data classification requirements | L2 required | Define what categories of data may appear in model outputs; Require data classification check before any dataset enters training pipeline |
+| Design / Security Requirements (D-SR) | A — Software Requirements | Output data classification requirements; Training data classification requirements | L2 required | Define what categories of data may appear in model outputs; Require data classification check before any dataset enters training pipeline |
 | Implementation / Secure Build (I-SB) | A — Build Process | Output content inspection; PII detection in data pipeline; Input sanitisation in data pipelines | L2 required | Apply DLP scanning to all model outputs before delivery; Automated PII scanning of all training datasets before use; Enforce sanitisation at every point where external data enters inference pipeline |
-| Verification / Security Testing (V-ST) | A — Automated; B — Deep Testing | Disclosure test cases; Data injection test suite | L2 required | Automated testing for memorisation and over-retrieval of sensitive content; Adversarial injection tests across all data input channels |
-| Operations / Operational Management (O-OM) | A — Monitoring | Output monitoring; Memorisation probing | L2 required | Continuous monitoring of production outputs for sensitive content patterns; Periodic probing of deployed models for sensitive data memorisation |
-| Governance / Policy & Compliance (G-PC) | A — Policy | Data disclosure policy; Data minimisation policy | L2 required | Documented policy on what data may be surfaced in model responses; Policy mandating PII/sensitive data removal before training |
-| Verification / Requirements-Driven Testing (V-RT) | A — Testing | Training data PII scanning tests | L2 required | Automated tests verifying PII detection coverage |
-| Design / Threat Assessment (D-TA) | A — Threat Modeling | Data injection surface model | L2 required | Model all channels where untrusted content reaches the model |
+| Verification / Security Testing (V-ST) | A — Scalable Baseline; B — Deep Understanding | Disclosure test cases; Data injection test suite | L2 required | Automated testing for memorisation and over-retrieval of sensitive content; Adversarial injection tests across all data input channels |
+| Operations / Operational Management (O-OM) | A — Data Protection | Output monitoring; Memorisation probing | L2 required | Continuous monitoring of production outputs for sensitive content patterns; Periodic probing of deployed models for sensitive data memorisation |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | Data disclosure policy; Data minimisation policy | L2 required | Documented policy on what data may be surfaced in model responses; Policy mandating PII/sensitive data removal before training |
+| Verification / Requirements-Driven Testing (V-RT) | A — Control Verification | Training data PII scanning tests | L2 required | Automated tests verifying PII detection coverage |
+| Design / Threat Assessment (D-TA) | B — Threat Modeling | Data injection surface model | L2 required | Model all channels where untrusted content reaches the model |
 | Operations / Incident Management (O-IM) | A — Incident Detection | Injection anomaly alerting | L2 required | Alert on unexpected model behaviour correlated with external data retrieval |
-| Governance / Education & Guidance (G-EG) | B — Training | Developer training on data injection | L1 minimum | Data engineers understand injection risk surface |
+| Governance / Education & Guidance (G-EG) | A — Training and Awareness | Developer training on data injection | L1 minimum | Data engineers understand injection risk surface |
 
 **Maturity target:** L2 minimum; output DLP is a pre-production gate;
 GDPR and CCPA create legal obligations that make G-PC L2 non-negotiable;
@@ -197,11 +197,11 @@ governance.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Security Architecture (D-SA) | A — Architecture | Data least-privilege architecture; Model asset protection architecture | L2 required | Define minimum data scope for each system component; Treat model weights as crown-jewel assets with appropriate access controls |
-| Governance / Strategy & Metrics (G-SM) | B — Roadmap | Data access governance programme; IP protection programme | L2 required | Formalise data access review as part of security programme; Document model IP protection controls in security programme roadmap |
-| Verification / Architecture Assessment (V-AA) | A — Assessment | Data access audit; Model storage security review | L2 required | Periodic review of declared vs actual data access per component; Periodic review of model storage access controls |
-| Operations / Operational Management (O-OM) | B — Review; A — Monitoring | Access drift detection; Model asset access monitoring | L2 required | Alert when component requests data outside declared scope; Alert on unexpected access to model weight storage |
-| Governance / Policy & Compliance (G-PC) | A — Policy | Data access policy; Model asset classification policy | L2 required | Documented policy requiring data access justification; Classify model weights; require formal access control and custodian assignment |
+| Design / Security Architecture (D-SA) | A — Architecture Design | Data least-privilege architecture; Model asset protection architecture | L2 required | Define minimum data scope for each system component; Treat model weights as crown-jewel assets with appropriate access controls |
+| Governance / Strategy & Metrics (G-SM) | A — Create and Promote | Data access governance programme; IP protection programme | L2 required | Formalise data access review as part of security programme; Document model IP protection controls in security programme roadmap |
+| Verification / Architecture Assessment (V-AA) | A — Architecture Validation | Data access audit; Model storage security review | L2 required | Periodic review of declared vs actual data access per component; Periodic review of model storage access controls |
+| Operations / Operational Management (O-OM) | A — Data Protection | Access drift detection; Model asset access monitoring | L2 required | Alert when component requests data outside declared scope; Alert on unexpected access to model weight storage |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | Data access policy; Model asset classification policy | L2 required | Documented policy requiring data access justification; Classify model weights; require formal access control and custodian assignment |
 | Implementation / Secure Deployment (I-SD) | B — Secret Management | Agent and service credential management | L2 required | Short-lived, task-scoped credentials for agents and services; no secrets in prompts, tool payloads or config |
 
 **Maturity target:** L2 minimum; L2 minimum for any organisation with proprietary fine-tuned models.
@@ -296,12 +296,12 @@ verification practices apply directly.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Threat Assessment (D-TA) | A — Threat Modeling | Training data supply chain threat model; Corpus integrity threat model; Model supply chain threat model | L2 required | Enumerate all sources, custodians, and transformation stages of training data; Enumerate all write paths to the corpus and attack scenarios for each; Model compromise scenarios for base models, adapters, and frameworks |
-| Implementation / Secure Build (I-SB) | A — Build Process; B — Dependencies | Training data integrity pipeline; Corpus write integrity controls; Model SBOM; Data source SBOM | L2 required | Hash verification, provenance tracking, and anomaly detection in training data; Authenticate and verify all corpus writes; hash embeddings at ingest; SBOM covering base models, adapters, and ML framework dependencies; Inventory of all external data sources with security contact and last-verified date |
-| Verification / Security Testing (V-ST) | B — Deep Testing | Backdoor and poisoning detection; Corpus poisoning simulation | L2 required | Statistical analysis and adversarial probing for poisoned behaviours; Attempt to inject manipulated documents; verify detection |
+| Design / Threat Assessment (D-TA) | B — Threat Modeling | Training data supply chain threat model; Corpus integrity threat model; Model supply chain threat model | L2 required | Enumerate all sources, custodians, and transformation stages of training data; Enumerate all write paths to the corpus and attack scenarios for each; Model compromise scenarios for base models, adapters, and frameworks |
+| Implementation / Secure Build (I-SB) | A — Build Process; B — Software Dependencies | Training data integrity pipeline; Corpus write integrity controls; Model SBOM; Data source SBOM | L2 required | Hash verification, provenance tracking, and anomaly detection in training data; Authenticate and verify all corpus writes; hash embeddings at ingest; SBOM covering base models, adapters, and ML framework dependencies; Inventory of all external data sources with security contact and last-verified date |
+| Verification / Security Testing (V-ST) | B — Deep Understanding | Backdoor and poisoning detection; Corpus poisoning simulation | L2 required | Statistical analysis and adversarial probing for poisoned behaviours; Attempt to inject manipulated documents; verify detection |
 | Operations / Incident Management (O-IM) | A — Incident Detection | Model behaviour drift alerting; Corpus integrity monitoring | L2 required | Alert on model output drift that may indicate active poisoning; Alert on unexpected corpus changes or embedding distribution shifts |
-| Governance / Policy & Compliance (G-PC) | A — Policy | Training data governance policy; Corpus change management policy; Model provenance policy; Third-party data source policy | L2 required | Formal policy for data source approval, verification, and chain of custody; All corpus changes go through a review and approval process; Only approved model sources; provenance verification required; Approved vendor list for all external data sources |
-| Verification / Architecture Assessment (V-AA) | A — Assessment | Model supply chain architecture review; Data dependency architecture review | L2 required | Architecture review validates model sourcing against policy; Architecture review validates all external data dependencies against policy |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | Training data governance policy; Corpus change management policy; Model provenance policy; Third-party data source policy | L2 required | Formal policy for data source approval, verification, and chain of custody; All corpus changes go through a review and approval process; Only approved model sources; provenance verification required; Approved vendor list for all external data sources |
+| Verification / Architecture Assessment (V-AA) | A — Architecture Validation | Model supply chain architecture review; Data dependency architecture review | L2 required | Architecture review validates model sourcing against policy; Architecture review validates all external data dependencies against policy |
 | Operations / Operational Management (O-OM) | B — Review | Model security advisory monitoring; Data source monitoring | L1 minimum | Track CVEs and security advisories for all model components; Track security advisories and availability for all integrated data sources |
 
 **Maturity target:** L2 minimum; L3 for foundation models or systems
@@ -376,11 +376,11 @@ architecture, hardened builds and deployment, and architecture review.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Security Architecture (D-SA) | A — Architecture | Data pipeline security architecture | L2 required | Design authentication and integrity controls for every pipeline stage |
+| Design / Security Architecture (D-SA) | A — Architecture Design | Data pipeline security architecture | L2 required | Design authentication and integrity controls for every pipeline stage |
 | Implementation / Secure Build (I-SB) | A — Build Process | Pipeline hardening | L2 required | mTLS, input validation, and access controls enforced across pipeline |
-| Implementation / Secure Deployment (I-SD) | A — Deployment | Secure pipeline deployment | L2 required | Infrastructure-as-code with security controls applied at provisioning |
-| Verification / Architecture Assessment (V-AA) | A — Assessment | Pipeline architecture review | L2 required | Review every pipeline component for authentication and integrity gaps |
-| Operations / Environment Management (O-EM) | A — Patching | Pipeline component patching | L1 minimum | Regular security updates for all pipeline components |
+| Implementation / Secure Deployment (I-SD) | A — Deployment Process | Secure pipeline deployment | L2 required | Infrastructure-as-code with security controls applied at provisioning |
+| Verification / Architecture Assessment (V-AA) | A — Architecture Validation | Pipeline architecture review | L2 required | Review every pipeline component for authentication and integrity gaps |
+| Operations / Environment Management (O-EM) | B — Patching and Updating | Pipeline component patching | L1 minimum | Regular security updates for all pipeline components |
 
 **Maturity target:** L2 minimum; pipeline security architecture review is a pre-production gate.
 
@@ -422,11 +422,11 @@ testing practices scope each integration to the data it needs.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Security Requirements (D-SR) | A — Requirements | Tool integration data security requirements | L2 required | Minimum data returned per tool; response scope limitations |
+| Design / Security Requirements (D-SR) | A — Software Requirements | Tool integration data security requirements | L2 required | Minimum data returned per tool; response scope limitations |
 | Implementation / Secure Build (I-SB) | A — Build Process | Tool response filtering | L2 required | Filter tool responses to minimum data required before passing to model |
-| Verification / Security Testing (V-ST) | A — Automated | Tool data leakage tests | L2 required | Automated tests verifying tool responses are scoped to minimum |
-| Governance / Policy & Compliance (G-PC) | A — Policy | Tool approval policy | L2 required | All tools reviewed for data scope before integration |
-| Operations / Operational Management (O-OM) | A — Monitoring | Tool response monitoring | L1 minimum | Log all tool responses; alert on anomalous data volumes |
+| Verification / Security Testing (V-ST) | A — Scalable Baseline | Tool data leakage tests | L2 required | Automated tests verifying tool responses are scoped to minimum |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | Tool approval policy | L2 required | All tools reviewed for data scope before integration |
+| Operations / Operational Management (O-OM) | A — Data Protection | Tool response monitoring | L1 minimum | Log all tool responses; alert on anomalous data volumes |
 
 **Maturity target:** L2 minimum.
 
@@ -469,11 +469,11 @@ management practices make provenance and retention enforceable.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Governance / Policy & Compliance (G-PC) | A — Policy | Data provenance policy; Data retention and deletion policy | L2 required | Policy requiring provenance metadata for all GenAI data; Documented retention periods and deletion procedures for all GenAI data |
-| Design / Security Requirements (D-SR) | A — Requirements | Provenance tracking requirements; Deletion requirements | L1 minimum | Provenance metadata built into data pipeline requirements; Right-to-erasure and retention limits built into system requirements |
-| Operations / Operational Management (O-OM) | A — Monitoring | Lineage monitoring; Retention compliance monitoring | L1 minimum | Alert on loss of provenance metadata in data flows; Automated verification that data is deleted per retention schedule |
-| Verification / Requirements-Driven Testing (V-RT) | A — Testing | Provenance coverage tests | L1 minimum | Tests verifying provenance metadata is preserved through pipeline |
-| Governance / Strategy & Metrics (G-SM) | B — Roadmap | Data governance roadmap; Privacy programme integration | L1 minimum | Provenance programme included in data governance roadmap; GenAI data lifecycle integrated into existing privacy programme |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | Data provenance policy; Data retention and deletion policy | L2 required | Policy requiring provenance metadata for all GenAI data; Documented retention periods and deletion procedures for all GenAI data |
+| Design / Security Requirements (D-SR) | A — Software Requirements | Provenance tracking requirements; Deletion requirements | L1 minimum | Provenance metadata built into data pipeline requirements; Right-to-erasure and retention limits built into system requirements |
+| Operations / Operational Management (O-OM) | A — Data Protection | Lineage monitoring; Retention compliance monitoring | L1 minimum | Alert on loss of provenance metadata in data flows; Automated verification that data is deleted per retention schedule |
+| Verification / Requirements-Driven Testing (V-RT) | A — Control Verification | Provenance coverage tests | L1 minimum | Tests verifying provenance metadata is preserved through pipeline |
+| Governance / Strategy & Metrics (G-SM) | A — Create and Promote | Data governance roadmap; Privacy programme integration | L1 minimum | Provenance programme included in data governance roadmap; GenAI data lifecycle integrated into existing privacy programme |
 
 **Maturity target:** L1 minimum for all deployments; L2 for regulated
 sectors (financial services, healthcare); L1 minimum before production;
@@ -528,11 +528,11 @@ monitored controls.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Governance / Policy & Compliance (G-PC) | A — Policy | Regulatory compliance programme | L2 required | Mapped regulatory obligations for all applicable jurisdictions |
-| Governance / Strategy & Metrics (G-SM) | A — Policy | Compliance metrics and reporting | L2 required | Compliance KPIs tracked and reported to leadership |
-| Design / Security Requirements (D-SR) | A — Requirements | Regulatory requirements in design | L2 required | Regulatory obligations surfaced as design requirements for all data flows |
-| Operations / Operational Management (O-OM) | A — Monitoring | Compliance monitoring | L2 required | Continuous monitoring for regulatory control effectiveness |
-| Governance / Education & Guidance (G-EG) | B — Training | Compliance training | L1 minimum | All staff handling regulated data understand applicable obligations |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | Regulatory compliance programme | L2 required | Mapped regulatory obligations for all applicable jurisdictions |
+| Governance / Strategy & Metrics (G-SM) | B — Measure and Improve | Compliance metrics and reporting | L2 required | Compliance KPIs tracked and reported to leadership |
+| Design / Security Requirements (D-SR) | A — Software Requirements | Regulatory requirements in design | L2 required | Regulatory obligations surfaced as design requirements for all data flows |
+| Operations / Operational Management (O-OM) | A — Data Protection | Compliance monitoring | L2 required | Continuous monitoring for regulatory control effectiveness |
+| Governance / Education & Guidance (G-EG) | A — Training and Awareness | Compliance training | L1 minimum | All staff handling regulated data understand applicable obligations |
 
 **Maturity target:** L2 minimum; G-PC at L2 is non-negotiable for any organisation processing personal data.
 
@@ -649,10 +649,10 @@ session and tenant boundaries.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Security Architecture (D-SA) | A — Architecture | Session isolation architecture | L2 required | Design session boundary enforcement; no cross-session data leakage |
+| Design / Security Architecture (D-SA) | A — Architecture Design | Session isolation architecture | L2 required | Design session boundary enforcement; no cross-session data leakage |
 | Implementation / Secure Build (I-SB) | A — Build Process | Session data integrity | L2 required | Encrypt, sign, and access-control all persistent session data |
-| Operations / Environment Management (O-EM) | A — Patching | Session store hardening | L2 required | Apply access controls and encryption to all session persistence stores |
-| Verification / Security Testing (V-ST) | B — Deep Testing | Cross-session leakage tests | L2 required | Test whether session data is accessible or injectable across user boundaries |
+| Operations / Environment Management (O-EM) | B — Patching and Updating | Session store hardening | L2 required | Apply access controls and encryption to all session persistence stores |
+| Verification / Security Testing (V-ST) | B — Deep Understanding | Cross-session leakage tests | L2 required | Test whether session data is accessible or injectable across user boundaries |
 
 **Maturity target:** L2 minimum.
 
@@ -732,11 +732,11 @@ entitlement filtering at retrieval time and test tenant isolation.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Threat Assessment (D-TA) | A — Threat Modeling | Retrieval entitlement threat model | L2 required | Model all paths where over-retrieval can expose unauthorised content |
+| Design / Threat Assessment (D-TA) | B — Threat Modeling | Retrieval entitlement threat model | L2 required | Model all paths where over-retrieval can expose unauthorised content |
 | Implementation / Secure Build (I-SB) | A — Build Process | Retrieval access control enforcement | L2 required | Enforce per-query entitlement filtering in retrieval pipeline |
-| Verification / Security Testing (V-ST) | B — Deep Testing | Cross-tenant retrieval leakage tests | L2 required | Test whether queries can retrieve documents from other tenants or restricted tiers |
-| Operations / Operational Management (O-OM) | A — Monitoring | Retrieval audit logging | L1 minimum | Log all retrieved documents with user identity for forensic review |
-| Governance / Policy & Compliance (G-PC) | A — Policy | RAG entitlement policy | L1 minimum | Policy mapping corpus access to user roles and data classification |
+| Verification / Security Testing (V-ST) | B — Deep Understanding | Cross-tenant retrieval leakage tests | L2 required | Test whether queries can retrieve documents from other tenants or restricted tiers |
+| Operations / Operational Management (O-OM) | A — Data Protection | Retrieval audit logging | L1 minimum | Log all retrieved documents with user identity for forensic review |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | RAG entitlement policy | L1 minimum | Policy mapping corpus access to user roles and data classification |
 
 **Maturity target:** L2 minimum; retrieval entitlement check is a pre-production gate for multi-tenant RAG.
 
@@ -778,10 +778,10 @@ logged and how logs are protected and retained.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Security Requirements (D-SR) | A — Requirements | Inference data handling requirements | L2 required | Define what inference data may be logged, retained, and shared |
+| Design / Security Requirements (D-SR) | A — Software Requirements | Inference data handling requirements | L2 required | Define what inference data may be logged, retained, and shared |
 | Implementation / Secure Build (I-SB) | A — Build Process | Inference data minimisation | L2 required | Log only what is operationally necessary; scrub sensitive data from logs |
-| Operations / Environment Management (O-EM) | A — Patching | Inference data store hardening | L2 required | Access controls, encryption, and retention policies for all inference logs |
-| Governance / Policy & Compliance (G-PC) | A — Policy | Inference data retention policy | L1 minimum | Documented policy on inference data retention periods and deletion |
+| Operations / Environment Management (O-EM) | B — Patching and Updating | Inference data store hardening | L2 required | Access controls, encryption, and retention policies for all inference logs |
+| Governance / Policy & Compliance (G-PC) | A — Policy and Standards | Inference data retention policy | L1 minimum | Documented policy on inference data retention periods and deletion |
 
 **Maturity target:** L2 minimum; GDPR creates legal obligations for inference data handling.
 
@@ -899,10 +899,10 @@ blast radius and detect cascades early.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Security Architecture (D-SA) | A — Architecture | Pipeline fault isolation | L2 required | Design circuit breakers and isolation boundaries between data pipeline stages |
-| Operations / Incident Management (O-IM) | A — Incident Detection; B — Response | Cascade detection alerting; Pipeline incident playbook | L2 required | Detect correlated failures across pipeline stages; alert before full cascade; Documented runbook for data pipeline cascade scenarios |
-| Operations / Environment Management (O-EM) | A — Patching | Pipeline health monitoring | L2 required | Continuous health checks across all pipeline components |
-| Verification / Architecture Assessment (V-AA) | A — Assessment | Cascade failure architecture review | L1 minimum | Verify blast radius containment design before deployment |
+| Design / Security Architecture (D-SA) | A — Architecture Design | Pipeline fault isolation | L2 required | Design circuit breakers and isolation boundaries between data pipeline stages |
+| Operations / Incident Management (O-IM) | A — Incident Detection; B — Incident Response | Cascade detection alerting; Pipeline incident playbook | L2 required | Detect correlated failures across pipeline stages; alert before full cascade; Documented runbook for data pipeline cascade scenarios |
+| Operations / Environment Management (O-EM) | B — Patching and Updating | Pipeline health monitoring | L2 required | Continuous health checks across all pipeline components |
+| Verification / Architecture Assessment (V-AA) | A — Architecture Validation | Cascade failure architecture review | L1 minimum | Verify blast radius containment design before deployment |
 
 **Maturity target:** L2 minimum; O-IM playbook required before production for complex multi-stage pipelines.
 
@@ -1020,10 +1020,10 @@ extraction-like query patterns.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Threat Assessment (D-TA) | A — Threat Modeling | Model extraction threat model | L2 required | Model extraction attack surface: API rate limits, confidence scores, output verbosity |
-| Verification / Security Testing (V-ST) | B — Deep Testing | Extraction and inversion simulation | L2 required | Attempt model extraction via systematic querying; verify detection and rate limiting |
-| Operations / Operational Management (O-OM) | A — Monitoring | Query pattern anomaly detection | L2 required | Alert on systematic query patterns consistent with extraction attempts |
-| Design / Security Requirements (D-SR) | A — Requirements | API output restriction requirements | L1 minimum | Minimise logit exposure, confidence scores, and internal state leakage |
+| Design / Threat Assessment (D-TA) | B — Threat Modeling | Model extraction threat model | L2 required | Model extraction attack surface: API rate limits, confidence scores, output verbosity |
+| Verification / Security Testing (V-ST) | B — Deep Understanding | Extraction and inversion simulation | L2 required | Attempt model extraction via systematic querying; verify detection and rate limiting |
+| Operations / Operational Management (O-OM) | A — Data Protection | Query pattern anomaly detection | L2 required | Alert on systematic query patterns consistent with extraction attempts |
+| Design / Security Requirements (D-SR) | A — Software Requirements | API output restriction requirements | L1 minimum | Minimise logit exposure, confidence scores, and internal state leakage |
 
 **Maturity target:** L2 minimum.
 
@@ -1066,9 +1066,9 @@ it is assembled.
 
 | Practice | Stream | Activity | Maturity Level | How it applies |
 |---|---|---|---|---|
-| Design / Threat Assessment (D-TA) | A — Threat Modeling | Context window injection model | L2 required | Map all sources that contribute to context window; assess trust level per source |
+| Design / Threat Assessment (D-TA) | B — Threat Modeling | Context window injection model | L2 required | Map all sources that contribute to context window; assess trust level per source |
 | Implementation / Secure Build (I-SB) | A — Build Process | Context assembly validation | L2 required | Validate and sanitise all content before context window assembly |
-| Verification / Security Testing (V-ST) | B — Deep Testing | Context poisoning test suite | L2 required | Adversarial tests injecting malicious content via each context source |
+| Verification / Security Testing (V-ST) | B — Deep Understanding | Context poisoning test suite | L2 required | Adversarial tests injecting malicious content via each context source |
 | Operations / Incident Management (O-IM) | A — Incident Detection | In-context manipulation alerting | L1 minimum | Alert on reasoning deviations correlated with external content in context |
 
 **Maturity target:** L2 minimum.
