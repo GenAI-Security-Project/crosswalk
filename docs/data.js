@@ -1520,6 +1520,30 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2026,
         "incident_id": "INC-165"
+      },
+      {
+        "name": "browser-use: two SecurityWatchdog allowlist bypasses let an LLM-controlled navigation reach private addresses or an attacker host",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-167"
+      },
+      {
+        "name": "Bagel (bagel-mcp): unsandboxed DuckDB SQL and rsync option injection let a prompt-injected LLM read and write files and run commands",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-168"
+      },
+      {
+        "name": "gemini-mcp-tool: the model argument passed options to the Gemini CLI, so a prompt-injected agent could turn on --yolo auto-approval",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-169"
+      },
+      {
+        "name": "markdownify-mcp: unbounded fetches let a prompt-injected agent exhaust the MCP server's memory",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-171"
       }
     ],
     "crossrefs": {
@@ -7788,6 +7812,12 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2026,
         "incident_id": "INC-162"
+      },
+      {
+        "name": "markdownify-mcp: unbounded fetches let a prompt-injected agent exhaust the MCP server's memory",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-171"
       }
     ],
     "crossrefs": {
@@ -12408,6 +12438,12 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2026,
         "incident_id": "INC-159"
+      },
+      {
+        "name": "LangChain4j: non-String metadata filter values were written into embedding-store queries unescaped, so LLM tool output could read other tenants' documents",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-170"
       }
     ],
     "crossrefs": {
@@ -16329,6 +16365,24 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2026,
         "incident_id": "INC-165"
+      },
+      {
+        "name": "browser-use: two SecurityWatchdog allowlist bypasses let an LLM-controlled navigation reach private addresses or an attacker host",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-167"
+      },
+      {
+        "name": "Bagel (bagel-mcp): unsandboxed DuckDB SQL and rsync option injection let a prompt-injected LLM read and write files and run commands",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-168"
+      },
+      {
+        "name": "gemini-mcp-tool: the model argument passed options to the Gemini CLI, so a prompt-injected agent could turn on --yolo auto-approval",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-169"
       }
     ],
     "crossrefs": {
@@ -20323,6 +20377,18 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2026,
         "incident_id": "INC-157"
+      },
+      {
+        "name": "Bagel (bagel-mcp): unsandboxed DuckDB SQL and rsync option injection let a prompt-injected LLM read and write files and run commands",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-168"
+      },
+      {
+        "name": "gemini-mcp-tool: the model argument passed options to the Gemini CLI, so a prompt-injected agent could turn on --yolo auto-approval",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-169"
       }
     ],
     "crossrefs": {
@@ -27862,6 +27928,12 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2026,
         "incident_id": "INC-165"
+      },
+      {
+        "name": "LangChain4j: non-String metadata filter values were written into embedding-store queries unescaped, so LLM tool output could read other tenants' documents",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-170"
       }
     ],
     "crossrefs": {
@@ -40646,6 +40718,12 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2026,
         "incident_id": "INC-135"
+      },
+      {
+        "name": "LangChain4j: non-String metadata filter values were written into embedding-store queries unescaped, so LLM tool output could read other tenants' documents",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-170"
       }
     ],
     "crossrefs": {
@@ -43680,6 +43758,12 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
         "year": 2024,
         "incident_id": "INC-068"
+      },
+      {
+        "name": "browser-use: two SecurityWatchdog allowlist bypasses let an LLM-controlled navigation reach private addresses or an attacker host",
+        "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+        "year": 2026,
+        "incident_id": "INC-167"
       }
     ],
     "crossrefs": {

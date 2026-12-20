@@ -995,6 +995,12 @@
       "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
       "year": 2024,
       "incident_id": "INC-068"
+    },
+    {
+      "name": "browser-use: two SecurityWatchdog allowlist bypasses let an LLM-controlled navigation reach private addresses or an attacker host",
+      "url": "https://github.com/GenAI-Security-Project/crosswalk/blob/main/data/incidents.json",
+      "year": 2026,
+      "incident_id": "INC-167"
     }
   ],
   "crossrefs": {
