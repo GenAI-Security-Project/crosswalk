@@ -1155,6 +1155,7 @@ personal data in GenAI systems operating in jurisdictions covered by GDPR or CCP
 |---|---|---|
 | 1.0.0 | 2026-03-27 | Initial release — full mapping DSGAI01–DSGAI21 to SAMM v2.0 |
 | 1.1.0 | 2026-12-01 | Aligned headings with the DSGAI 2026 v1.0 taxonomy ([#444](https://github.com/GenAI-Security-Project/crosswalk/issues/444)): moved existing sections to the entries they address, rewrote each entry's introduction to the 2026 definition, merged repeated practices within an entry into one row, added sections for DSGAI03, DSGAI09, DSGAI10, DSGAI12, DSGAI15, DSGAI16, DSGAI18 and DSGAI19, and removed the section with no 2026 counterpart (Guardrail Circumvention) |
+| 1.1.1 | 2026-12-15 | Stream column uses the SAMM v2 stream names and letters ([#444](https://github.com/GenAI-Security-Project/crosswalk/issues/444)) |
 
 ---
 
