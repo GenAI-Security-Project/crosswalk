@@ -675,36 +675,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — privacy preservation requirements",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements that mandate privacy impact assessments, privacy-preserving techniques, and limits on inference of sensitive attributes for all AI systems",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.2.1-PS",
-      "control_name": "Design software — privacy-preserving AI architecture",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Design AI systems with privacy preservation as a core architectural principle; embed differential privacy, federated learning, or secure computation where appropriate",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PS.1.1-PS",
-      "control_name": "Protect all code from unauthorised access — privacy boundary enforcement",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Implement access controls that prevent cross-context data combination enabling re-identification or sensitive attribute inference",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "SC-28",
       "control_name": "Protection of Information at Rest — privacy-preserving storage",
@@ -919,26 +889,6 @@
       "url": "https://www.crowdstrike.com"
     },
     {
-      "name": "OpenDP",
-      "type": "open-source",
-      "url": "https://opendp.org"
-    },
-    {
-      "name": "PySyft",
-      "type": "open-source",
-      "url": "https://github.com/OpenMined/PySyft"
-    },
-    {
-      "name": "TensorFlow Privacy",
-      "type": "open-source",
-      "url": "https://github.com/tensorflow/privacy"
-    },
-    {
-      "name": "Flower (Federated Learning)",
-      "type": "open-source",
-      "url": "https://flower.ai"
-    },
-    {
       "name": "Microsoft Presidio",
       "type": "open-source",
       "url": "https://github.com/microsoft/presidio"
@@ -1002,8 +952,8 @@
       "ASI10",
       "ASI02",
       "ASI03",
-      "ASI09",
-      "ASI07"
+      "ASI07",
+      "ASI09"
     ],
     "dsgai_2026": [
       "DSGAI03",
@@ -1012,9 +962,9 @@
     "llm_top10": [
       "LLM03",
       "LLM02",
+      "LLM04",
       "LLM09",
-      "LLM01",
-      "LLM04"
+      "LLM01"
     ]
   },
   "changelog": [

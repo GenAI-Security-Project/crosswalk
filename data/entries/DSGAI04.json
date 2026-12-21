@@ -871,7 +871,7 @@
       "control_name": "Reuse existing well-secured software — dataset and artefact vetting",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Vet all third-party datasets, pre-trained models, and pipeline components for provenance, integrity, and potential poisoning before use",
+      "notes": "Vet all third-party datasets, pre-trained models, and pipeline components for provenance, integrity, and potential poisoning before use Vet all third-party data sources, APIs, and pre-trained components for security, quality, compliance, and provenance before use in AI pipelines",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -882,6 +882,26 @@
       "tier": "Foundational",
       "scope": "Both",
       "notes": "When poisoning is detected, conduct forensic analysis to identify corrupted records, trace to source, and determine blast radius across dependent models",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "PS.2.1-PS",
+      "control_name": "Verify software integrity — third-party data integrity",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Verify integrity of all third-party data deliveries using checksums, signatures, or schema validation; detect tampering or corruption before pipeline ingestion",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "RV.1.1-PS",
+      "control_name": "Identify and confirm vulnerabilities — third-party monitoring",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Monitor for security advisories and quality issues from third-party data providers; establish triage procedures for third-party data incidents",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -1126,9 +1146,19 @@
       "url": "https://github.com/great-expectations/great_expectations"
     },
     {
+      "name": "CycloneDX",
+      "type": "open-source",
+      "url": "https://cyclonedx.org"
+    },
+    {
       "name": "Sigstore",
       "type": "open-source",
       "url": "https://www.sigstore.dev"
+    },
+    {
+      "name": "OWASP Dependency-Check",
+      "type": "open-source",
+      "url": "https://owasp.org/www-project-dependency-check/"
     },
     {
       "name": "LAAF v2.0",
@@ -1225,7 +1255,8 @@
     ],
     "agentic_top10": [
       "ASI06",
-      "ASI04"
+      "ASI04",
+      "ASI10"
     ]
   },
   "changelog": [

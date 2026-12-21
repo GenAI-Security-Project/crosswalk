@@ -27369,10 +27369,30 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST SP 800-218A",
         "control_id": "PS.1.1-PS",
-        "control_name": "Protect all code from unauthorised access — data access audit controls",
+        "control_name": "Protect all code from unauthorised access — data exfiltration prevention",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Implement comprehensive audit logging for all access to training data, model weights, embedding stores, and pipeline configuration; enforce tamper-evident log storage",
+        "notes": "Implement controls preventing sensitive data exfiltration through model interfaces, API endpoints, and pipeline outputs; enforce data classification boundaries Implement comprehensive audit logging for all access to training data, model weights, embedding stores, and pipeline configuration; enforce tamper-evident log storage",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "PW.5.1-PS",
+        "control_name": "Secure coding — data handling in AI pipelines",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Enforce secure coding practices for all data handling in AI pipelines; implement output filtering, PII detection, and data masking before model responses reach consumers",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "PW.7.2-PS",
+        "control_name": "Review for security vulnerabilities — data leakage review",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Include data leakage and memorisation scenarios in pre-release security reviews; verify that outputs cannot reveal training data or sensitive context",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -27615,6 +27635,16 @@ window.CROSSWALK_DATA = [
         "name": "Garak",
         "type": "open-source",
         "url": "https://github.com/leondz/garak"
+      },
+      {
+        "name": "Nightfall",
+        "type": "commercial",
+        "url": "https://www.nightfall.ai"
+      },
+      {
+        "name": "OpenDP",
+        "type": "open-source",
+        "url": "https://opendp.org"
       },
       {
         "name": "OpenTelemetry",
@@ -27868,15 +27898,15 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM01",
-        "LLM05",
         "LLM08",
+        "LLM05",
         "LLM04"
       ],
       "agentic_top10": [
         "ASI03",
         "ASI06",
-        "ASI02",
-        "ASI01"
+        "ASI01",
+        "ASI02"
       ]
     },
     "changelog": [
@@ -28759,26 +28789,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — data inventory and classification",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements mandating a complete data inventory covering all datasets used in training, fine-tuning, RAG, and evaluation; classify by sensitivity",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.2.1-PS",
-        "control_name": "Design software — data flow transparency",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Design AI pipelines with documented data flow diagrams showing data origins, transformations, storage locations, and access points; maintain as living artefacts",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "PM-9",
         "control_name": "Risk Management Strategy — data visibility requirements",
@@ -29020,21 +29030,6 @@ window.CROSSWALK_DATA = [
         "url": "https://atlas.apache.org"
       },
       {
-        "name": "Amundsen",
-        "type": "open-source",
-        "url": "https://www.amundsen.io"
-      },
-      {
-        "name": "Google Data Catalog",
-        "type": "commercial",
-        "url": "https://cloud.google.com/data-catalog"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
         "name": "OpenLineage",
         "type": "open-source",
         "url": "https://openlineage.io"
@@ -29043,6 +29038,11 @@ window.CROSSWALK_DATA = [
         "name": "OpenTelemetry",
         "type": "open-source",
         "url": "https://opentelemetry.io"
+      },
+      {
+        "name": "Collibra",
+        "type": "commercial",
+        "url": "https://www.collibra.com"
       },
       {
         "name": "Alation",
@@ -29134,8 +29134,8 @@ window.CROSSWALK_DATA = [
       "agentic_top10": [
         "ASI03",
         "ASI07",
-        "ASI04",
-        "ASI09"
+        "ASI09",
+        "ASI04"
       ],
       "dsgai_2026": [
         "DSGAI01"
@@ -29143,8 +29143,8 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM03",
         "LLM04",
-        "LLM05",
         "LLM07",
+        "LLM05",
         "LLM10"
       ]
     },
@@ -31019,7 +31019,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Reuse existing well-secured software — dataset and artefact vetting",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Vet all third-party datasets, pre-trained models, and pipeline components for provenance, integrity, and potential poisoning before use",
+        "notes": "Vet all third-party datasets, pre-trained models, and pipeline components for provenance, integrity, and potential poisoning before use Vet all third-party data sources, APIs, and pre-trained components for security, quality, compliance, and provenance before use in AI pipelines",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -31030,6 +31030,26 @@ window.CROSSWALK_DATA = [
         "tier": "Foundational",
         "scope": "Both",
         "notes": "When poisoning is detected, conduct forensic analysis to identify corrupted records, trace to source, and determine blast radius across dependent models",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "PS.2.1-PS",
+        "control_name": "Verify software integrity — third-party data integrity",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Verify integrity of all third-party data deliveries using checksums, signatures, or schema validation; detect tampering or corruption before pipeline ingestion",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "RV.1.1-PS",
+        "control_name": "Identify and confirm vulnerabilities — third-party monitoring",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Monitor for security advisories and quality issues from third-party data providers; establish triage procedures for third-party data incidents",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -31274,9 +31294,19 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/great-expectations/great_expectations"
       },
       {
+        "name": "CycloneDX",
+        "type": "open-source",
+        "url": "https://cyclonedx.org"
+      },
+      {
         "name": "Sigstore",
         "type": "open-source",
         "url": "https://www.sigstore.dev"
+      },
+      {
+        "name": "OWASP Dependency-Check",
+        "type": "open-source",
+        "url": "https://owasp.org/www-project-dependency-check/"
       },
       {
         "name": "LAAF v2.0",
@@ -31373,7 +31403,8 @@ window.CROSSWALK_DATA = [
       ],
       "agentic_top10": [
         "ASI06",
-        "ASI04"
+        "ASI04",
+        "ASI10"
       ]
     },
     "changelog": [
@@ -33243,26 +33274,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PS.3.1-PS",
-        "control_name": "Archive and protect software releases — lineage-aware artefact management",
-        "tier": "Foundational",
-        "scope": "Build",
-        "notes": "Maintain end-to-end data lineage records linking every model version to its training data, transformations, and intermediate artefacts",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.2.1-PS",
-        "control_name": "Design software — traceable data pipeline architecture",
-        "tier": "Foundational",
-        "scope": "Build",
-        "notes": "Design AI data pipelines with built-in lineage tracking; require lineage metadata capture at every transformation step as an explicit design requirement",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "CM-3",
         "control_name": "Configuration Change Control — pipeline lineage documentation",
@@ -33472,21 +33483,6 @@ window.CROSSWALK_DATA = [
         "url": "https://openlineage.io"
       },
       {
-        "name": "Marquez",
-        "type": "open-source",
-        "url": "https://marquezproject.ai"
-      },
-      {
-        "name": "MLflow",
-        "type": "open-source",
-        "url": "https://mlflow.org"
-      },
-      {
-        "name": "DataHub",
-        "type": "open-source",
-        "url": "https://datahubproject.io"
-      },
-      {
         "name": "Apache Atlas",
         "type": "open-source",
         "url": "https://atlas.apache.org"
@@ -33500,6 +33496,11 @@ window.CROSSWALK_DATA = [
         "name": "Collibra",
         "type": "commercial",
         "url": "https://www.collibra.com"
+      },
+      {
+        "name": "MLflow",
+        "url": "https://github.com/mlflow/mlflow",
+        "type": "open-source"
       }
     ],
     "incidents": [
@@ -34286,20 +34287,50 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST SP 800-218A",
         "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — data aggregation controls",
+        "control_name": "Define security requirements — data inventory and classification",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Define security requirements governing how datasets may be combined for AI training and inference; require aggregation impact assessments before merging datasets",
+        "notes": "Define security requirements mandating a complete data inventory covering all datasets used in training, fine-tuning, RAG, and evaluation; classify by sensitivity Define security requirements governing data retention periods, deletion procedures, and right-to-erasure compliance for all data in AI pipelines Define security requirements governing how",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "NIST SP 800-218A",
         "control_id": "PW.2.1-PS",
-        "control_name": "Design software — aggregation-aware data architecture",
+        "control_name": "Design software — data flow transparency",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Design AI data pipelines with aggregation controls that prevent combination of datasets whose joint sensitivity exceeds authorised classification levels",
+        "notes": "Design AI pipelines with documented data flow diagrams showing data origins, transformations, storage locations, and access points; maintain as living artefacts Design AI data pipelines with built-in lineage tracking; require lineage metadata capture at every transformation step as an explicit design requirement Design AI data pipelines with aggreg",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "PS.3.1-PS",
+        "control_name": "Archive and protect software releases — lineage-aware artefact management",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Maintain end-to-end data lineage records linking every model version to its training data, transformations, and intermediate artefacts Maintain versioned data and model artefacts with retention metadata; enable selective data removal and model retraining on deletion requests",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "RV.2.1-PS",
+        "control_name": "Assess, prioritise, and remediate — deletion request remediation",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Define procedures to assess and remediate data deletion requests including impact analysis on trained models and retraining requirements",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "RV.3.1-PS",
+        "control_name": "Analyse root causes — governance failure analysis",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "When data governance failures contribute to AI incidents, conduct root cause analysis to identify governance gaps and strengthen frameworks",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -34498,6 +34529,46 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/amundsen-io/amundsen"
       },
       {
+        "name": "Google Data Catalog",
+        "type": "commercial",
+        "url": "https://cloud.google.com/data-catalog"
+      },
+      {
+        "name": "OpenLineage",
+        "type": "open-source",
+        "url": "https://openlineage.io"
+      },
+      {
+        "name": "Marquez",
+        "type": "open-source",
+        "url": "https://marquezproject.ai"
+      },
+      {
+        "name": "MLflow",
+        "type": "open-source",
+        "url": "https://mlflow.org"
+      },
+      {
+        "name": "DataHub",
+        "type": "open-source",
+        "url": "https://datahubproject.io"
+      },
+      {
+        "name": "Immuta",
+        "type": "commercial",
+        "url": "https://www.immuta.com"
+      },
+      {
+        "name": "OneTrust",
+        "type": "commercial",
+        "url": "https://www.onetrust.com"
+      },
+      {
+        "name": "DVC (Data Version Control)",
+        "type": "open-source",
+        "url": "https://dvc.org"
+      },
+      {
         "name": "ARX Data Anonymization",
         "type": "open-source",
         "url": "https://arx.deidentifier.org"
@@ -34518,14 +34589,19 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/microsoft/presidio"
       },
       {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
+        "name": "Atlan",
+        "type": "commercial",
+        "url": "https://atlan.com"
       },
       {
         "name": "Open Policy Agent",
         "type": "open-source",
         "url": "https://www.openpolicyagent.org"
+      },
+      {
+        "name": "Microsoft Presidio",
+        "type": "open-source",
+        "url": "https://github.com/microsoft/presidio"
       }
     ],
     "incidents": [
@@ -34562,13 +34638,15 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM05",
+        "LLM04",
         "LLM09",
-        "LLM03",
-        "LLM04"
+        "LLM03"
       ],
       "agentic_top10": [
         "ASI03",
+        "ASI04",
         "ASI06",
+        "ASI09",
         "ASI02"
       ]
     },
@@ -35270,31 +35348,71 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "NIST SP 800-218A",
-        "control_id": "PS.1.1-PS",
-        "control_name": "Protect all code from unauthorised access — data exfiltration prevention",
+        "control_id": "PW.1.1-PS",
+        "control_name": "Define security requirements — regulatory compliance requirements",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Implement controls preventing sensitive data exfiltration through model interfaces, API endpoints, and pipeline outputs; enforce data classification boundaries",
+        "notes": "Define security requirements that mandate compliance with all applicable data protection, privacy, and AI-specific regulations for each AI system deployment Define security requirements mandating consent verification before personal data enters AI training, fine-tuning, or inference pipelines Define security requirements that establish clear data o",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "NIST SP 800-218A",
-        "control_id": "PW.5.1-PS",
-        "control_name": "Secure coding — data handling in AI pipelines",
+        "control_id": "PW.2.1-PS",
+        "control_name": "Design software — compliance-by-design",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Enforce secure coding practices for all data handling in AI pipelines; implement output filtering, PII detection, and data masking before model responses reach consumers",
+        "notes": "Design AI systems with regulatory compliance built into architecture; embed compliance controls, audit capabilities, and regulatory reporting into pipeline design Design AI systems with consent enforcement mechanisms that validate consent status before data processing and honour consent withdrawal across all pipeline stages",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "RV.3.1-PS",
+        "control_name": "Analyse root causes — compliance failure analysis",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "When regulatory non-compliance is identified, conduct root cause analysis to determine the gap, affected data subjects, and required remediation",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "PS.1.1-PS",
+        "control_name": "Protect all code from unauthorised access — ownership-based access controls",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Implement access controls that enforce data ownership boundaries; prevent use of datasets outside their licensed scope or ownership agreement Implement access controls that enforce data localization boundaries; prevent data transfer or processing outside authorised jurisdictions",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "NIST SP 800-218A",
         "control_id": "PW.7.2-PS",
-        "control_name": "Review for security vulnerabilities — data leakage review",
+        "control_name": "Review for security vulnerabilities — misuse and manipulation detection",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Include data leakage and memorisation scenarios in pre-release security reviews; verify that outputs cannot reveal training data or sensitive context",
+        "notes": "Include data misuse and manipulation scenarios in pre-release reviews; verify that purpose limitation controls are enforced and cannot be bypassed",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "RV.1.1-PS",
+        "control_name": "Identify and confirm vulnerabilities — production misuse monitoring",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Establish procedures to detect data misuse and manipulation in production including monitoring for purpose-scope violations and data manipulation patterns",
+        "confidence": "unreviewed",
+        "reviewed_by": []
+      },
+      {
+        "framework": "NIST SP 800-218A",
+        "control_id": "PS.3.1-PS",
+        "control_name": "Archive and protect software releases — jurisdiction-aware artefact management",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Maintain jurisdiction metadata on all data and model artefacts; enable verification that training and serving comply with localization requirements",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -35512,7 +35630,72 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/Privado-Inc/privado"
       },
       {
-        "name": "Presidio",
+        "name": "TrustArc",
+        "type": "commercial",
+        "url": "https://trustarc.com"
+      },
+      {
+        "name": "Open Policy Agent",
+        "type": "open-source",
+        "url": "https://www.openpolicyagent.org"
+      },
+      {
+        "name": "Transcend",
+        "type": "commercial",
+        "url": "https://transcend.io"
+      },
+      {
+        "name": "CookieYes",
+        "type": "open-source",
+        "url": "https://www.cookieyes.com"
+      },
+      {
+        "name": "Collibra",
+        "type": "commercial",
+        "url": "https://www.collibra.com"
+      },
+      {
+        "name": "Alation",
+        "type": "commercial",
+        "url": "https://www.alation.com"
+      },
+      {
+        "name": "Apache Atlas",
+        "type": "open-source",
+        "url": "https://atlas.apache.org"
+      },
+      {
+        "name": "CycloneDX",
+        "type": "open-source",
+        "url": "https://cyclonedx.org"
+      },
+      {
+        "name": "Immuta",
+        "type": "commercial",
+        "url": "https://www.immuta.com"
+      },
+      {
+        "name": "Privacera",
+        "type": "commercial",
+        "url": "https://privacera.com"
+      },
+      {
+        "name": "Apache Ranger",
+        "type": "open-source",
+        "url": "https://ranger.apache.org"
+      },
+      {
+        "name": "Azure Policy",
+        "type": "commercial",
+        "url": "https://azure.microsoft.com/en-us/products/azure-policy"
+      },
+      {
+        "name": "AWS Config",
+        "type": "commercial",
+        "url": "https://aws.amazon.com/config/"
+      },
+      {
+        "name": "Microsoft Presidio",
         "type": "open-source",
         "url": "https://github.com/microsoft/presidio"
       },
@@ -35520,16 +35703,6 @@ window.CROSSWALK_DATA = [
         "name": "LLM Guard",
         "type": "open-source",
         "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Nightfall",
-        "type": "commercial",
-        "url": "https://www.nightfall.ai"
-      },
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
       },
       {
         "name": "Nightfall DLP",
@@ -35658,11 +35831,16 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM02",
+        "LLM03",
         "LLM08",
-        "LLM01",
-        "LLM09"
+        "LLM05",
+        "LLM04",
+        "LLM09",
+        "LLM01"
       ],
       "agentic_top10": [
+        "ASI09",
+        "ASI04",
         "ASI01",
         "ASI02",
         "ASI03",
@@ -36316,26 +36494,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PS.1.1-PS",
-        "control_name": "Protect all code from unauthorised access — IP protection",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Protect model weights, architecture specifications, training data, and proprietary algorithms from unauthorised access; implement defence against model extraction attacks",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PS.3.1-PS",
-        "control_name": "Archive and protect software releases — IP asset management",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Maintain access-controlled, versioned registries for all IP-sensitive AI artefacts; enforce need-to-know access and log all access events",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "SC-28",
         "control_name": "Protection of Information at Rest — IP encryption",
@@ -36508,26 +36666,6 @@ window.CROSSWALK_DATA = [
         "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
       },
       {
-        "name": "ModelScan",
-        "type": "open-source",
-        "url": "https://github.com/protectai/modelscan"
-      },
-      {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      },
-      {
-        "name": "AWS Nitro Enclaves",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/ec2/nitro/nitro-enclaves/"
-      },
-      {
-        "name": "Azure Confidential Computing",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/solutions/confidential-compute/"
-      },
-      {
         "name": "HashiCorp Vault",
         "type": "commercial",
         "url": "https://www.vaultproject.io"
@@ -36541,6 +36679,11 @@ window.CROSSWALK_DATA = [
         "name": "AWS KMS / Azure Key Vault",
         "type": "commercial",
         "url": "https://aws.amazon.com/kms/"
+      },
+      {
+        "name": "ModelScan",
+        "type": "open-source",
+        "url": "https://github.com/protectai/modelscan"
       }
     ],
     "incidents": [
@@ -36607,8 +36750,8 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM05",
-        "LLM04",
         "LLM09",
+        "LLM04",
         "LLM10"
       ],
       "agentic_top10": [
@@ -38205,36 +38348,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — data retention and deletion policies",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements governing data retention periods, deletion procedures, and right-to-erasure compliance for all data in AI pipelines",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PS.3.1-PS",
-        "control_name": "Archive and protect software releases — retention-aware artefact management",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Maintain versioned data and model artefacts with retention metadata; enable selective data removal and model retraining on deletion requests",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "RV.2.1-PS",
-        "control_name": "Assess, prioritise, and remediate — deletion request remediation",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define procedures to assess and remediate data deletion requests including impact analysis on trained models and retraining requirements",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "CM-3",
         "control_name": "Configuration Change Control — retention policy management",
@@ -38455,26 +38568,6 @@ window.CROSSWALK_DATA = [
         "url": "https://portswigger.net/burp/communitydownload"
       },
       {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "Immuta",
-        "type": "commercial",
-        "url": "https://www.immuta.com"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      },
-      {
-        "name": "DVC (Data Version Control)",
-        "type": "open-source",
-        "url": "https://dvc.org"
-      },
-      {
         "name": "AWS S3 Lifecycle / Azure Lifecycle Management",
         "type": "commercial",
         "url": "https://aws.amazon.com/s3/"
@@ -38488,6 +38581,11 @@ window.CROSSWALK_DATA = [
         "name": "Open Policy Agent",
         "type": "open-source",
         "url": "https://www.openpolicyagent.org"
+      },
+      {
+        "name": "Apache Atlas",
+        "type": "open-source",
+        "url": "https://atlas.apache.org"
       }
     ],
     "incidents": [
@@ -38544,9 +38642,8 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM08",
-        "LLM05",
-        "LLM09",
-        "LLM04"
+        "LLM04",
+        "LLM09"
       ],
       "dsgai_2026": [
         "DSGAI13"
@@ -39290,26 +39387,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — data ownership and rights management",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements that establish clear data ownership, licensing terms, and permitted use for all datasets in AI pipelines",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PS.1.1-PS",
-        "control_name": "Protect all code from unauthorised access — ownership-based access controls",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Implement access controls that enforce data ownership boundaries; prevent use of datasets outside their licensed scope or ownership agreement",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "PM-9",
         "control_name": "Risk Management Strategy — ownership governance",
@@ -39519,24 +39596,19 @@ window.CROSSWALK_DATA = [
         "url": "https://www.collibra.com"
       },
       {
-        "name": "Alation",
-        "type": "commercial",
-        "url": "https://www.alation.com"
-      },
-      {
         "name": "Apache Atlas",
         "type": "open-source",
         "url": "https://atlas.apache.org"
       },
       {
-        "name": "CycloneDX",
-        "type": "open-source",
-        "url": "https://cyclonedx.org"
-      },
-      {
         "name": "Open Policy Agent",
         "type": "open-source",
         "url": "https://www.openpolicyagent.org"
+      },
+      {
+        "name": "Alation",
+        "type": "commercial",
+        "url": "https://www.alation.com"
       },
       {
         "name": "OneTrust",
@@ -39587,17 +39659,16 @@ window.CROSSWALK_DATA = [
         "LLM10",
         "LLM01",
         "LLM03",
-        "LLM04",
-        "LLM05",
         "LLM07",
-        "LLM02"
+        "LLM02",
+        "LLM04"
       ],
       "agentic_top10": [
         "ASI02",
         "ASI05",
         "ASI01",
-        "ASI04",
-        "ASI09"
+        "ASI09",
+        "ASI04"
       ],
       "dsgai_2026": [
         "DSGAI14"
@@ -40328,36 +40399,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — purpose limitation controls",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements enforcing data purpose limitation — each dataset must have documented permitted uses and technical controls preventing unauthorised repurposing",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.7.2-PS",
-        "control_name": "Review for security vulnerabilities — misuse and manipulation detection",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Include data misuse and manipulation scenarios in pre-release reviews; verify that purpose limitation controls are enforced and cannot be bypassed",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "RV.1.1-PS",
-        "control_name": "Identify and confirm vulnerabilities — production misuse monitoring",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Establish procedures to detect data misuse and manipulation in production including monitoring for purpose-scope violations and data manipulation patterns",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "AC-3",
         "control_name": "Access Enforcement — purpose-limited data access",
@@ -40557,26 +40598,6 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/qdrant/qdrant"
       },
       {
-        "name": "Immuta",
-        "type": "commercial",
-        "url": "https://www.immuta.com"
-      },
-      {
-        "name": "Privacera",
-        "type": "commercial",
-        "url": "https://privacera.com"
-      },
-      {
-        "name": "Apache Ranger",
-        "type": "open-source",
-        "url": "https://ranger.apache.org"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
         "name": "Open Policy Agent",
         "type": "open-source",
         "url": "https://www.openpolicyagent.org"
@@ -40585,6 +40606,11 @@ window.CROSSWALK_DATA = [
         "name": "OpenTelemetry",
         "type": "open-source",
         "url": "https://opentelemetry.io"
+      },
+      {
+        "name": "Collibra",
+        "type": "commercial",
+        "url": "https://www.collibra.com"
       },
       {
         "name": "Splunk",
@@ -40652,15 +40678,14 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM09",
         "LLM03",
-        "LLM05",
         "LLM08",
         "LLM04"
       ],
       "agentic_top10": [
         "ASI06",
-        "ASI01",
         "ASI02",
-        "ASI05"
+        "ASI05",
+        "ASI01"
       ]
     },
     "changelog": [
@@ -41379,26 +41404,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — consent management requirements",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements mandating consent verification before personal data enters AI training, fine-tuning, or inference pipelines",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.2.1-PS",
-        "control_name": "Design software — consent enforcement architecture",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Design AI systems with consent enforcement mechanisms that validate consent status before data processing and honour consent withdrawal across all pipeline stages",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "PM-9",
         "control_name": "Risk Management Strategy — consent governance",
@@ -41592,21 +41597,6 @@ window.CROSSWALK_DATA = [
         "url": "https://www.onetrust.com"
       },
       {
-        "name": "Transcend",
-        "type": "commercial",
-        "url": "https://transcend.io"
-      },
-      {
-        "name": "CookieYes",
-        "type": "open-source",
-        "url": "https://www.cookieyes.com"
-      },
-      {
-        "name": "Osano",
-        "type": "commercial",
-        "url": "https://www.osano.com"
-      },
-      {
         "name": "Collibra",
         "type": "commercial",
         "url": "https://www.collibra.com"
@@ -41716,13 +41706,12 @@ window.CROSSWALK_DATA = [
       ],
       "llm_top10": [
         "LLM02",
-        "LLM05",
-        "LLM03",
-        "LLM04"
+        "LLM04",
+        "LLM03"
       ],
       "agentic_top10": [
-        "ASI09",
-        "ASI02"
+        "ASI02",
+        "ASI09"
       ]
     },
     "changelog": [
@@ -43360,36 +43349,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — privacy preservation requirements",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements that mandate privacy impact assessments, privacy-preserving techniques, and limits on inference of sensitive attributes for all AI systems",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.2.1-PS",
-        "control_name": "Design software — privacy-preserving AI architecture",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Design AI systems with privacy preservation as a core architectural principle; embed differential privacy, federated learning, or secure computation where appropriate",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PS.1.1-PS",
-        "control_name": "Protect all code from unauthorised access — privacy boundary enforcement",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Implement access controls that prevent cross-context data combination enabling re-identification or sensitive attribute inference",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "SC-28",
         "control_name": "Protection of Information at Rest — privacy-preserving storage",
@@ -43604,26 +43563,6 @@ window.CROSSWALK_DATA = [
         "url": "https://www.crowdstrike.com"
       },
       {
-        "name": "OpenDP",
-        "type": "open-source",
-        "url": "https://opendp.org"
-      },
-      {
-        "name": "PySyft",
-        "type": "open-source",
-        "url": "https://github.com/OpenMined/PySyft"
-      },
-      {
-        "name": "TensorFlow Privacy",
-        "type": "open-source",
-        "url": "https://github.com/tensorflow/privacy"
-      },
-      {
-        "name": "Flower (Federated Learning)",
-        "type": "open-source",
-        "url": "https://flower.ai"
-      },
-      {
         "name": "Microsoft Presidio",
         "type": "open-source",
         "url": "https://github.com/microsoft/presidio"
@@ -43687,8 +43626,8 @@ window.CROSSWALK_DATA = [
         "ASI10",
         "ASI02",
         "ASI03",
-        "ASI09",
-        "ASI07"
+        "ASI07",
+        "ASI09"
       ],
       "dsgai_2026": [
         "DSGAI03",
@@ -43697,9 +43636,9 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM03",
         "LLM02",
+        "LLM04",
         "LLM09",
-        "LLM01",
-        "LLM04"
+        "LLM01"
       ]
     },
     "changelog": [
@@ -44398,36 +44337,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.7.2-PS",
-        "control_name": "Review for security vulnerabilities — bias and fairness review",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Include bias, fairness, and discrimination testing in pre-release model behaviour reviews; assess model outputs across protected attributes and demographic groups",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.8.2-PS",
-        "control_name": "Test for security vulnerabilities — adversarial fairness testing",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Conduct adversarial testing for discriminatory outputs; test model behaviour across demographic groups, intersectional categories, and edge cases",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "RV.3.1-PS",
-        "control_name": "Analyse root causes — bias source tracing",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "When discriminatory behaviour is identified, conduct root cause analysis tracing bias to specific training data sources, labelling processes, or preprocessing steps",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "SI-4",
         "control_name": "System Monitoring — bias detection",
@@ -44632,29 +44541,19 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/Netflix/chaosmonkey"
       },
       {
+        "name": "IBM AI Fairness 360",
+        "type": "open-source",
+        "url": "https://github.com/Trusted-AI/AIF360"
+      },
+      {
         "name": "Fairlearn",
         "type": "open-source",
         "url": "https://fairlearn.org"
       },
       {
-        "name": "AI Fairness 360",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/AIF360"
-      },
-      {
         "name": "What-If Tool",
         "type": "open-source",
-        "url": "https://pair-code.github.io/what-if-tool"
-      },
-      {
-        "name": "Aequitas",
-        "type": "open-source",
-        "url": "https://github.com/dssg/aequitas"
-      },
-      {
-        "name": "IBM AI Fairness 360",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/AIF360"
+        "url": "https://pair-code.github.io/what-if-tool/"
       },
       {
         "name": "Fiddler AI",
@@ -44750,8 +44649,8 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM06",
         "LLM07",
-        "LLM05",
-        "LLM04"
+        "LLM04",
+        "LLM05"
       ],
       "agentic_top10": [
         "ASI08",
@@ -45375,30 +45274,30 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST SP 800-218A",
         "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — AI data governance requirements",
+        "control_name": "Define security requirements — privacy preservation requirements",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Define security requirements mandating AI-specific data governance including data stewardship, accountability structures, and policy enforcement mechanisms",
+        "notes": "Define security requirements that mandate privacy impact assessments, privacy-preserving techniques, and limits on inference of sensitive attributes for all AI systems",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "NIST SP 800-218A",
         "control_id": "PW.2.1-PS",
-        "control_name": "Design software — governance-integrated AI architecture",
+        "control_name": "Design software — privacy-preserving AI architecture",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Design AI systems with governance controls integrated into pipeline architecture; embed policy enforcement, approval workflows, and audit capabilities",
+        "notes": "Design AI systems with privacy preservation as a core architectural principle; embed differential privacy, federated learning, or secure computation where appropriate",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "NIST SP 800-218A",
-        "control_id": "RV.3.1-PS",
-        "control_name": "Analyse root causes — governance failure analysis",
+        "control_id": "PS.1.1-PS",
+        "control_name": "Protect all code from unauthorised access — privacy boundary enforcement",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "When data governance failures contribute to AI incidents, conduct root cause analysis to identify governance gaps and strengthen frameworks",
+        "notes": "Implement access controls that prevent cross-context data combination enabling re-identification or sensitive attribute inference",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -45597,19 +45496,19 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/opendp/opendp"
       },
       {
+        "name": "PySyft",
+        "type": "open-source",
+        "url": "https://github.com/OpenMined/PySyft"
+      },
+      {
+        "name": "Flower (Federated Learning)",
+        "type": "open-source",
+        "url": "https://flower.ai"
+      },
+      {
         "name": "Collibra",
         "type": "commercial",
         "url": "https://www.collibra.com"
-      },
-      {
-        "name": "Atlan",
-        "type": "commercial",
-        "url": "https://atlan.com"
-      },
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
       },
       {
         "name": "Open Policy Agent",
@@ -45645,9 +45544,9 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM09",
-        "LLM03",
-        "LLM04",
+        "LLM01",
         "LLM07",
+        "LLM03",
         "LLM10"
       ],
       "dsgai_2026": [
@@ -45655,8 +45554,8 @@ window.CROSSWALK_DATA = [
         "DSGAI15"
       ],
       "agentic_top10": [
-        "ASI04",
-        "ASI09"
+        "ASI09",
+        "ASI04"
       ]
     },
     "changelog": [
@@ -46315,36 +46214,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.4.1-PS",
-        "control_name": "Reuse existing well-secured software — third-party data vetting",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Vet all third-party data sources, APIs, and pre-trained components for security, quality, compliance, and provenance before use in AI pipelines",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PS.2.1-PS",
-        "control_name": "Verify software integrity — third-party data integrity",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Verify integrity of all third-party data deliveries using checksums, signatures, or schema validation; detect tampering or corruption before pipeline ingestion",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "RV.1.1-PS",
-        "control_name": "Identify and confirm vulnerabilities — third-party monitoring",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Monitor for security advisories and quality issues from third-party data providers; establish triage procedures for third-party data incidents",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "SA-9",
         "control_name": "External Information System Services — third-party data controls",
@@ -46512,16 +46381,6 @@ window.CROSSWALK_DATA = [
         "url": "https://cyclonedx.org"
       },
       {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      },
-      {
-        "name": "OWASP Dependency-Check",
-        "type": "open-source",
-        "url": "https://owasp.org/www-project-dependency-check/"
-      },
-      {
         "name": "OneTrust Vendorpedia",
         "type": "commercial",
         "url": "https://www.onetrust.com"
@@ -46590,7 +46449,6 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM04",
-        "LLM05",
         "LLM10"
       ],
       "agentic_top10": [
@@ -47306,31 +47164,21 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — data localization requirements",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements mandating compliance with data localization laws for all AI pipeline data; document jurisdictional restrictions for each dataset",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
         "control_id": "PS.1.1-PS",
-        "control_name": "Protect all code from unauthorised access — jurisdictional access controls",
+        "control_name": "Protect all code from unauthorised access — IP protection",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Implement access controls that enforce data localization boundaries; prevent data transfer or processing outside authorised jurisdictions",
+        "notes": "Protect model weights, architecture specifications, training data, and proprietary algorithms from unauthorised access; implement defence against model extraction attacks",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "NIST SP 800-218A",
         "control_id": "PS.3.1-PS",
-        "control_name": "Archive and protect software releases — jurisdiction-aware artefact management",
+        "control_name": "Archive and protect software releases — IP asset management",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Maintain jurisdiction metadata on all data and model artefacts; enable verification that training and serving comply with localization requirements",
+        "notes": "Maintain access-controlled, versioned registries for all IP-sensitive AI artefacts; enforce need-to-know access and log all access events",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -47576,24 +47424,19 @@ window.CROSSWALK_DATA = [
         "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
       },
       {
-        "name": "Azure Policy",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/products/azure-policy"
-      },
-      {
-        "name": "AWS Config",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/config/"
-      },
-      {
-        "name": "Open Policy Agent",
+        "name": "Sigstore",
         "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
+        "url": "https://www.sigstore.dev"
       },
       {
-        "name": "Privacera",
+        "name": "AWS Nitro Enclaves",
         "type": "commercial",
-        "url": "https://privacera.com"
+        "url": "https://aws.amazon.com/ec2/nitro/nitro-enclaves/"
+      },
+      {
+        "name": "Azure Confidential Computing",
+        "type": "commercial",
+        "url": "https://azure.microsoft.com/en-us/solutions/confidential-compute/"
       },
       {
         "name": "AWS Region Controls / Azure Policy",
@@ -47604,6 +47447,11 @@ window.CROSSWALK_DATA = [
         "name": "Netskope",
         "type": "commercial",
         "url": "https://www.netskope.com"
+      },
+      {
+        "name": "Open Policy Agent",
+        "type": "open-source",
+        "url": "https://www.openpolicyagent.org"
       },
       {
         "name": "OneTrust",
@@ -47641,8 +47489,8 @@ window.CROSSWALK_DATA = [
       "llm_top10": [
         "LLM02",
         "LLM05",
-        "LLM08",
         "LLM04",
+        "LLM08",
         "LLM10"
       ],
       "dsgai_2026": [
@@ -48347,36 +48195,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       },
       {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.1.1-PS",
-        "control_name": "Define security requirements — regulatory compliance requirements",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Define security requirements that mandate compliance with all applicable data protection, privacy, and AI-specific regulations for each AI system deployment",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "PW.2.1-PS",
-        "control_name": "Design software — compliance-by-design",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Design AI systems with regulatory compliance built into architecture; embed compliance controls, audit capabilities, and regulatory reporting into pipeline design",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "NIST SP 800-218A",
-        "control_id": "RV.3.1-PS",
-        "control_name": "Analyse root causes — compliance failure analysis",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "When regulatory non-compliance is identified, conduct root cause analysis to determine the gap, affected data subjects, and required remediation",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
         "framework": "FedRAMP",
         "control_id": "PM-9",
         "control_name": "Risk Management Strategy — regulatory compliance",
@@ -48632,19 +48450,14 @@ window.CROSSWALK_DATA = [
         "url": "https://trustarc.com"
       },
       {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "Transcend",
-        "type": "commercial",
-        "url": "https://transcend.io"
-      },
-      {
         "name": "ServiceNow GRC",
         "type": "commercial",
         "url": "https://www.servicenow.com"
+      },
+      {
+        "name": "Open Policy Agent",
+        "type": "open-source",
+        "url": "https://www.openpolicyagent.org"
       }
     ],
     "incidents": [
@@ -48691,14 +48504,14 @@ window.CROSSWALK_DATA = [
         "LLM07",
         "LLM01",
         "LLM09",
+        "LLM02",
         "LLM03",
-        "LLM08",
-        "LLM02"
+        "LLM08"
       ],
       "agentic_top10": [
         "ASI06",
-        "ASI09",
-        "ASI02"
+        "ASI02",
+        "ASI09"
       ],
       "dsgai_2026": [
         "DSGAI01",

@@ -869,26 +869,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — data inventory and classification",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements mandating a complete data inventory covering all datasets used in training, fine-tuning, RAG, and evaluation; classify by sensitivity",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.2.1-PS",
-      "control_name": "Design software — data flow transparency",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Design AI pipelines with documented data flow diagrams showing data origins, transformations, storage locations, and access points; maintain as living artefacts",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "PM-9",
       "control_name": "Risk Management Strategy — data visibility requirements",
@@ -1130,21 +1110,6 @@
       "url": "https://atlas.apache.org"
     },
     {
-      "name": "Amundsen",
-      "type": "open-source",
-      "url": "https://www.amundsen.io"
-    },
-    {
-      "name": "Google Data Catalog",
-      "type": "commercial",
-      "url": "https://cloud.google.com/data-catalog"
-    },
-    {
-      "name": "Collibra",
-      "type": "commercial",
-      "url": "https://www.collibra.com"
-    },
-    {
       "name": "OpenLineage",
       "type": "open-source",
       "url": "https://openlineage.io"
@@ -1153,6 +1118,11 @@
       "name": "OpenTelemetry",
       "type": "open-source",
       "url": "https://opentelemetry.io"
+    },
+    {
+      "name": "Collibra",
+      "type": "commercial",
+      "url": "https://www.collibra.com"
     },
     {
       "name": "Alation",
@@ -1244,8 +1214,8 @@
     "agentic_top10": [
       "ASI03",
       "ASI07",
-      "ASI04",
-      "ASI09"
+      "ASI09",
+      "ASI04"
     ],
     "dsgai_2026": [
       "DSGAI01"
@@ -1253,8 +1223,8 @@
     "llm_top10": [
       "LLM03",
       "LLM04",
-      "LLM05",
       "LLM07",
+      "LLM05",
       "LLM10"
     ]
   },

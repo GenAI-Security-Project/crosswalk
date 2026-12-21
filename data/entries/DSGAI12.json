@@ -723,26 +723,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — data ownership and rights management",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements that establish clear data ownership, licensing terms, and permitted use for all datasets in AI pipelines",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PS.1.1-PS",
-      "control_name": "Protect all code from unauthorised access — ownership-based access controls",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Implement access controls that enforce data ownership boundaries; prevent use of datasets outside their licensed scope or ownership agreement",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "PM-9",
       "control_name": "Risk Management Strategy — ownership governance",
@@ -952,24 +932,19 @@
       "url": "https://www.collibra.com"
     },
     {
-      "name": "Alation",
-      "type": "commercial",
-      "url": "https://www.alation.com"
-    },
-    {
       "name": "Apache Atlas",
       "type": "open-source",
       "url": "https://atlas.apache.org"
     },
     {
-      "name": "CycloneDX",
-      "type": "open-source",
-      "url": "https://cyclonedx.org"
-    },
-    {
       "name": "Open Policy Agent",
       "type": "open-source",
       "url": "https://www.openpolicyagent.org"
+    },
+    {
+      "name": "Alation",
+      "type": "commercial",
+      "url": "https://www.alation.com"
     },
     {
       "name": "OneTrust",
@@ -1020,17 +995,16 @@
       "LLM10",
       "LLM01",
       "LLM03",
-      "LLM04",
-      "LLM05",
       "LLM07",
-      "LLM02"
+      "LLM02",
+      "LLM04"
     ],
     "agentic_top10": [
       "ASI02",
       "ASI05",
       "ASI01",
-      "ASI04",
-      "ASI09"
+      "ASI09",
+      "ASI04"
     ],
     "dsgai_2026": [
       "DSGAI14"

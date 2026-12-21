@@ -737,20 +737,50 @@
     {
       "framework": "NIST SP 800-218A",
       "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — data aggregation controls",
+      "control_name": "Define security requirements — data inventory and classification",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Define security requirements governing how datasets may be combined for AI training and inference; require aggregation impact assessments before merging datasets",
+      "notes": "Define security requirements mandating a complete data inventory covering all datasets used in training, fine-tuning, RAG, and evaluation; classify by sensitivity Define security requirements governing data retention periods, deletion procedures, and right-to-erasure compliance for all data in AI pipelines Define security requirements governing how",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-218A",
       "control_id": "PW.2.1-PS",
-      "control_name": "Design software — aggregation-aware data architecture",
+      "control_name": "Design software — data flow transparency",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Design AI data pipelines with aggregation controls that prevent combination of datasets whose joint sensitivity exceeds authorised classification levels",
+      "notes": "Design AI pipelines with documented data flow diagrams showing data origins, transformations, storage locations, and access points; maintain as living artefacts Design AI data pipelines with built-in lineage tracking; require lineage metadata capture at every transformation step as an explicit design requirement Design AI data pipelines with aggreg",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "PS.3.1-PS",
+      "control_name": "Archive and protect software releases — lineage-aware artefact management",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Maintain end-to-end data lineage records linking every model version to its training data, transformations, and intermediate artefacts Maintain versioned data and model artefacts with retention metadata; enable selective data removal and model retraining on deletion requests",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "RV.2.1-PS",
+      "control_name": "Assess, prioritise, and remediate — deletion request remediation",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Define procedures to assess and remediate data deletion requests including impact analysis on trained models and retraining requirements",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "RV.3.1-PS",
+      "control_name": "Analyse root causes — governance failure analysis",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "When data governance failures contribute to AI incidents, conduct root cause analysis to identify governance gaps and strengthen frameworks",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -949,6 +979,46 @@
       "url": "https://github.com/amundsen-io/amundsen"
     },
     {
+      "name": "Google Data Catalog",
+      "type": "commercial",
+      "url": "https://cloud.google.com/data-catalog"
+    },
+    {
+      "name": "OpenLineage",
+      "type": "open-source",
+      "url": "https://openlineage.io"
+    },
+    {
+      "name": "Marquez",
+      "type": "open-source",
+      "url": "https://marquezproject.ai"
+    },
+    {
+      "name": "MLflow",
+      "type": "open-source",
+      "url": "https://mlflow.org"
+    },
+    {
+      "name": "DataHub",
+      "type": "open-source",
+      "url": "https://datahubproject.io"
+    },
+    {
+      "name": "Immuta",
+      "type": "commercial",
+      "url": "https://www.immuta.com"
+    },
+    {
+      "name": "OneTrust",
+      "type": "commercial",
+      "url": "https://www.onetrust.com"
+    },
+    {
+      "name": "DVC (Data Version Control)",
+      "type": "open-source",
+      "url": "https://dvc.org"
+    },
+    {
       "name": "ARX Data Anonymization",
       "type": "open-source",
       "url": "https://arx.deidentifier.org"
@@ -969,14 +1039,19 @@
       "url": "https://github.com/microsoft/presidio"
     },
     {
-      "name": "Microsoft Presidio",
-      "type": "open-source",
-      "url": "https://github.com/microsoft/presidio"
+      "name": "Atlan",
+      "type": "commercial",
+      "url": "https://atlan.com"
     },
     {
       "name": "Open Policy Agent",
       "type": "open-source",
       "url": "https://www.openpolicyagent.org"
+    },
+    {
+      "name": "Microsoft Presidio",
+      "type": "open-source",
+      "url": "https://github.com/microsoft/presidio"
     }
   ],
   "incidents": [
@@ -1013,13 +1088,15 @@
     "llm_top10": [
       "LLM02",
       "LLM05",
+      "LLM04",
       "LLM09",
-      "LLM03",
-      "LLM04"
+      "LLM03"
     ],
     "agentic_top10": [
       "ASI03",
+      "ASI04",
       "ASI06",
+      "ASI09",
       "ASI02"
     ]
   },

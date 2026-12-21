@@ -724,26 +724,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PS.3.1-PS",
-      "control_name": "Archive and protect software releases — lineage-aware artefact management",
-      "tier": "Foundational",
-      "scope": "Build",
-      "notes": "Maintain end-to-end data lineage records linking every model version to its training data, transformations, and intermediate artefacts",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.2.1-PS",
-      "control_name": "Design software — traceable data pipeline architecture",
-      "tier": "Foundational",
-      "scope": "Build",
-      "notes": "Design AI data pipelines with built-in lineage tracking; require lineage metadata capture at every transformation step as an explicit design requirement",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "CM-3",
       "control_name": "Configuration Change Control — pipeline lineage documentation",
@@ -953,21 +933,6 @@
       "url": "https://openlineage.io"
     },
     {
-      "name": "Marquez",
-      "type": "open-source",
-      "url": "https://marquezproject.ai"
-    },
-    {
-      "name": "MLflow",
-      "type": "open-source",
-      "url": "https://mlflow.org"
-    },
-    {
-      "name": "DataHub",
-      "type": "open-source",
-      "url": "https://datahubproject.io"
-    },
-    {
       "name": "Apache Atlas",
       "type": "open-source",
       "url": "https://atlas.apache.org"
@@ -981,6 +946,11 @@
       "name": "Collibra",
       "type": "commercial",
       "url": "https://www.collibra.com"
+    },
+    {
+      "name": "MLflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "type": "open-source"
     }
   ],
   "incidents": [

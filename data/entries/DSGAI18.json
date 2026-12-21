@@ -605,30 +605,30 @@
     {
       "framework": "NIST SP 800-218A",
       "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — AI data governance requirements",
+      "control_name": "Define security requirements — privacy preservation requirements",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Define security requirements mandating AI-specific data governance including data stewardship, accountability structures, and policy enforcement mechanisms",
+      "notes": "Define security requirements that mandate privacy impact assessments, privacy-preserving techniques, and limits on inference of sensitive attributes for all AI systems",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-218A",
       "control_id": "PW.2.1-PS",
-      "control_name": "Design software — governance-integrated AI architecture",
+      "control_name": "Design software — privacy-preserving AI architecture",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Design AI systems with governance controls integrated into pipeline architecture; embed policy enforcement, approval workflows, and audit capabilities",
+      "notes": "Design AI systems with privacy preservation as a core architectural principle; embed differential privacy, federated learning, or secure computation where appropriate",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-218A",
-      "control_id": "RV.3.1-PS",
-      "control_name": "Analyse root causes — governance failure analysis",
+      "control_id": "PS.1.1-PS",
+      "control_name": "Protect all code from unauthorised access — privacy boundary enforcement",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "When data governance failures contribute to AI incidents, conduct root cause analysis to identify governance gaps and strengthen frameworks",
+      "notes": "Implement access controls that prevent cross-context data combination enabling re-identification or sensitive attribute inference",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -827,19 +827,19 @@
       "url": "https://github.com/opendp/opendp"
     },
     {
+      "name": "PySyft",
+      "type": "open-source",
+      "url": "https://github.com/OpenMined/PySyft"
+    },
+    {
+      "name": "Flower (Federated Learning)",
+      "type": "open-source",
+      "url": "https://flower.ai"
+    },
+    {
       "name": "Collibra",
       "type": "commercial",
       "url": "https://www.collibra.com"
-    },
-    {
-      "name": "Atlan",
-      "type": "commercial",
-      "url": "https://atlan.com"
-    },
-    {
-      "name": "Apache Atlas",
-      "type": "open-source",
-      "url": "https://atlas.apache.org"
     },
     {
       "name": "Open Policy Agent",
@@ -875,9 +875,9 @@
     "llm_top10": [
       "LLM02",
       "LLM09",
-      "LLM03",
-      "LLM04",
+      "LLM01",
       "LLM07",
+      "LLM03",
       "LLM10"
     ],
     "dsgai_2026": [
@@ -885,8 +885,8 @@
       "DSGAI15"
     ],
     "agentic_top10": [
-      "ASI04",
-      "ASI09"
+      "ASI09",
+      "ASI04"
     ]
   },
   "changelog": [
