@@ -4170,7 +4170,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Supply chain data governance — policies for third-party model and data provenance",
@@ -9097,7 +9097,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Build",
         "notes": "System prompts classified as sensitive configuration — subject to data governance policy",
@@ -16473,7 +16473,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Agent identity and credential governance policy — NHI inventory, short-lived credentials, scope controls",
@@ -17966,7 +17966,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Supply chain governance policy — approved sources for agent tools, MCP servers, and model components",
@@ -20471,7 +20471,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Agent memory treated as sensitive data asset — classification, access controls, retention policy",
@@ -21702,7 +21702,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Hardening",
         "scope": "Build",
         "notes": "A2A communication security policy — authentication, encryption, schema validation requirements",
@@ -26643,7 +26643,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Organisational policy on data classification, handling, and disclosure controls for GenAI data assets",
@@ -28006,7 +28006,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Agent identity and credential governance policy — NHI inventory, lifecycle, and access controls",
@@ -32635,7 +32635,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Third-party data handling policy covering all tool and plugin integrations",
@@ -33665,7 +33665,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Data governance policy extended to all GenAI-derived assets — embeddings, caches, memory, telemetry",
@@ -34699,7 +34699,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Legal and regulatory compliance obligations for GenAI documented in governance policy",
@@ -35796,7 +35796,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Multimodal data governance policy — classification propagation from source modality to all extracted forms",
@@ -36743,7 +36743,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Hardening",
         "scope": "Build",
         "notes": "Anonymisation governance policy — legal standard, not technical checkbox",
@@ -40790,7 +40790,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Build",
         "notes": "Telemetry governance policy — least-logging defaults, classification of captured data, retention limits",
@@ -44886,7 +44886,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Privacy policy extended to cover inference attack resistance — not just direct disclosure",
@@ -45786,7 +45786,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "NIST AI RMF 1.0",
         "control_id": "GV-1.6",
-        "control_name": "Policies for data privacy",
+        "control_name": "Mechanisms for inventory",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "HITL data governance policy — data minimisation, contractor handling requirements, retention limits",

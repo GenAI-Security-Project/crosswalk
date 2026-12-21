@@ -118,7 +118,7 @@
     {
       "framework": "NIST AI RMF 1.0",
       "control_id": "GV-1.6",
-      "control_name": "Policies for data privacy",
+      "control_name": "Mechanisms for inventory",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Agent memory treated as sensitive data asset — classification, access controls, retention policy",
