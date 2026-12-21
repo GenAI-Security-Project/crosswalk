@@ -100,7 +100,7 @@
       "tier": "Hardening",
       "scope": "Both",
       "url": "https://atlas.mitre.org/techniques/AML.T0110",
-      "notes": "Tampering with model weights or tool components loaded by agent at runtime",
+      "notes": "Tampering with tool components loaded by agent at runtime",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

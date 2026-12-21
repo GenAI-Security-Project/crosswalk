@@ -19744,15 +19744,6 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Exploiting overly permissive LLM tool access to perform actions beyond intended scope"
       },
       {
-        "id": "LLM10",
-        "name": "Improper Output Handling",
-        "source_list": "LLM-Top10-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Build",
-        "notes": "Crafting inputs that produce dangerous outputs consumed by downstream systems"
-      },
-      {
         "id": "ASI02",
         "name": "Tool Misuse and Exploitation",
         "source_list": "Agentic-Top10-2026",
@@ -19760,15 +19751,6 @@ window.CROSSWALK_BACKLINKS = [
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Crafting inputs that produce tool calls with destructive parameters"
-      },
-      {
-        "id": "ASI05",
-        "name": "Unexpected Code Execution",
-        "source_list": "Agentic-Top10-2026",
-        "severity": "Critical",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Crafting inputs that produce malicious executable code in agent output"
       },
       {
         "id": "ASI10",
@@ -19991,7 +19973,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Tampering with model weights or tool components loaded by agent at runtime"
+        "notes": "Tampering with tool components loaded by agent at runtime"
       }
     ]
   },

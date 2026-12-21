@@ -13,10 +13,10 @@
       "entries": 51,
       "frameworks": 27,
       "controls": 794,
-      "links": 3781,
+      "links": 3779,
       "links_by_review_status": {
         "reviewed": 328,
-        "unreviewed": 3143,
+        "unreviewed": 3141,
         "draft": 310
       }
     },
@@ -9465,14 +9465,6 @@
     {
       "entry": "ASI05",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0053",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "ASI05",
-      "framework_id": "mitre-atlas",
       "control_id": "AML.T0054",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -36417,14 +36409,6 @@
       "entry": "LLM10",
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0050",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "LLM10",
-      "framework_id": "mitre-atlas",
-      "control_id": "AML.T0053",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []

@@ -105,24 +105,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "MITRE ATLAS",
-      "control_id": "AML.T0053",
-      "control_name": "AI Agent Tool Invocation",
-      "tier": "Foundational",
-      "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0053",
-      "notes": "Crafting inputs that produce malicious executable code in agent output",
-      "confidence": "unreviewed",
-      "reviewed_by": [],
-      "evidence_count": 0,
-      "evidence": {
-        "confirmed": [],
-        "drafted": [
-          "INC-132"
-        ]
-      }
-    },
-    {
       "framework": "NIST AI RMF 1.0",
       "control_id": "GV-1.7",
       "control_name": "Policies for trustworthy AI",

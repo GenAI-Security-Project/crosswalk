@@ -11271,17 +11271,6 @@ window.CROSSWALK_DATA = [
     "mappings": [
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0053",
-        "control_name": "AI Agent Tool Invocation",
-        "tier": "Foundational",
-        "scope": "Build",
-        "url": "https://atlas.mitre.org/techniques/AML.T0053",
-        "notes": "Crafting inputs that produce dangerous outputs consumed by downstream systems",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "MITRE ATLAS",
         "control_id": "AML.T0050",
         "control_name": "Command and Scripting Interpreter",
         "tier": "Foundational",
@@ -17933,7 +17922,7 @@ window.CROSSWALK_DATA = [
         "tier": "Hardening",
         "scope": "Both",
         "url": "https://atlas.mitre.org/techniques/AML.T0110",
-        "notes": "Tampering with model weights or tool components loaded by agent at runtime",
+        "notes": "Tampering with tool components loaded by agent at runtime",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -19190,24 +19179,6 @@ window.CROSSWALK_DATA = [
         "notes": "Overriding code execution safety guardrails to allow arbitrary command execution",
         "confidence": "unreviewed",
         "reviewed_by": []
-      },
-      {
-        "framework": "MITRE ATLAS",
-        "control_id": "AML.T0053",
-        "control_name": "AI Agent Tool Invocation",
-        "tier": "Foundational",
-        "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0053",
-        "notes": "Crafting inputs that produce malicious executable code in agent output",
-        "confidence": "unreviewed",
-        "reviewed_by": [],
-        "evidence_count": 0,
-        "evidence": {
-          "confirmed": [],
-          "drafted": [
-            "INC-132"
-          ]
-        }
       },
       {
         "framework": "NIST AI RMF 1.0",

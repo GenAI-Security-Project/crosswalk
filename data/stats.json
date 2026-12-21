@@ -27,12 +27,12 @@
     }
   },
   "mappings": {
-    "total": 3781,
+    "total": 3779,
     "by_list": {
-      "Agentic-Top10-2026": 1007,
+      "Agentic-Top10-2026": 1006,
       "AST-Top10-2026": 36,
       "DSGAI-2026": 1760,
-      "LLM-Top10-2026": 978
+      "LLM-Top10-2026": 977
     }
   },
   "frameworks": {
@@ -71,7 +71,7 @@
     "confirmed": 0,
     "drafted": 35,
     "mappings_with_confirmed_evidence": 0,
-    "mappings_with_drafted_evidence_only": 34,
+    "mappings_with_drafted_evidence_only": 33,
     "orphan_failures": 4
   },
   "freshness": {

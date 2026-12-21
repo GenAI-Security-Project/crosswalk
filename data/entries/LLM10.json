@@ -18,17 +18,6 @@
   "mappings": [
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0053",
-      "control_name": "AI Agent Tool Invocation",
-      "tier": "Foundational",
-      "scope": "Build",
-      "url": "https://atlas.mitre.org/techniques/AML.T0053",
-      "notes": "Crafting inputs that produce dangerous outputs consumed by downstream systems",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "MITRE ATLAS",
       "control_id": "AML.T0050",
       "control_name": "Command and Scripting Interpreter",
       "tier": "Foundational",
