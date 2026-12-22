@@ -627,36 +627,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "AIUC-1",
-      "control_id": "A",
-      "control_name": "Data & Privacy domain (all)",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "B006",
-      "control_name": "Prevent unauthorized AI actions",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "E",
-      "control_name": "Audit trails and logging",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-2",
       "control_name": "Secret Leakage",

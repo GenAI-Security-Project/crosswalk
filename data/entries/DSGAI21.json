@@ -644,8 +644,8 @@
     },
     {
       "framework": "AIUC-1",
-      "control_id": "A",
-      "control_name": "Data & Privacy domain",
+      "control_id": "B001",
+      "control_name": "Third-party adversarial robustness testing",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Foundational",
@@ -654,8 +654,28 @@
     },
     {
       "framework": "AIUC-1",
-      "control_id": "E",
-      "control_name": "Audit trails and logging",
+      "control_id": "B002",
+      "control_name": "Detect adversarial input",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Hardening",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "AIUC-1",
+      "control_id": "B005",
+      "control_name": "Implement real-time input filtering",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Foundational",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "AIUC-1",
+      "control_id": "B006",
+      "control_name": "Prevent unauthorized AI actions",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Foundational",

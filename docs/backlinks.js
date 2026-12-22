@@ -79,19 +79,19 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI02",
-        "name": "Agent Identity and Credential Exposure",
+        "id": "DSGAI01",
+        "name": "Sensitive Data Leakage",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI03",
-        "name": "Shadow AI and Unsanctioned Data Flows",
+        "id": "DSGAI02",
+        "name": "Agent Identity and Credential Exposure",
         "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
@@ -101,6 +101,15 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Foundational"
+      },
+      {
+        "id": "DSGAI05",
+        "name": "Data Integrity and Validation Failures",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
@@ -128,16 +137,7 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Non-Compliance and Regulatory Violations",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI09",
-        "name": "Multimodal Cross-Channel Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
@@ -146,16 +146,7 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Cross-Context Conversation Bleed",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI12",
-        "name": "Unsafe Natural Language Data Gateways",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
@@ -173,33 +164,6 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Excessive Telemetry and Monitoring Leakage",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI15",
-        "name": "Over-Broad Context Windows",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI17",
-        "name": "Data Availability and Resilience Failures",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI18",
-        "name": "Inference and Data Reconstruction",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
@@ -207,15 +171,6 @@ window.CROSSWALK_BACKLINKS = [
       {
         "id": "DSGAI20",
         "name": "Model Exfiltration and IP Replication",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI21",
-        "name": "Disinformation via Data Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -311,24 +266,6 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI01",
-        "name": "Sensitive Data Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI02",
-        "name": "Agent Identity and Credential Exposure",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
         "id": "DSGAI04",
         "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
@@ -342,40 +279,13 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Data Integrity and Validation Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Hardening"
-      },
-      {
-        "id": "DSGAI09",
-        "name": "Multimodal Cross-Channel Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Hardening"
-      },
-      {
-        "id": "DSGAI10",
-        "name": "Synthetic Data and Anonymization Pitfalls",
-        "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI16",
-        "name": "Endpoint and Browser Overreach",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI17",
-        "name": "Data Availability and Resilience Failures",
+        "id": "DSGAI21",
+        "name": "Disinformation via Data Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -444,8 +354,8 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI01",
-        "name": "Sensitive Data Leakage",
+        "id": "DSGAI04",
+        "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
         "tier": "Foundational",
@@ -453,38 +363,11 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Hardening"
       },
       {
-        "id": "DSGAI02",
-        "name": "Agent Identity and Credential Exposure",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Hardening"
-      },
-      {
-        "id": "DSGAI05",
-        "name": "Data Integrity and Validation Failures",
+        "id": "DSGAI21",
+        "name": "Disinformation via Data Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Hardening"
-      },
-      {
-        "id": "DSGAI09",
-        "name": "Multimodal Cross-Channel Leakage",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Hardening"
-      },
-      {
-        "id": "DSGAI10",
-        "name": "Synthetic Data and Anonymization Pitfalls",
-        "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Hardening"
       }
@@ -523,8 +406,8 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Hardening"
       },
       {
-        "id": "DSGAI13",
-        "name": "Vector Store Platform Security",
+        "id": "DSGAI05",
+        "name": "Data Integrity and Validation Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -532,17 +415,8 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Hardening"
       },
       {
-        "id": "DSGAI16",
-        "name": "Endpoint and Browser Overreach",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Hardening"
-      },
-      {
-        "id": "DSGAI17",
-        "name": "Data Availability and Resilience Failures",
+        "id": "DSGAI06",
+        "name": "Tool Plugin and Agent Data Exchange",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -627,38 +501,20 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI01",
-        "name": "Sensitive Data Leakage",
+        "id": "DSGAI13",
+        "name": "Vector Store Platform Security",
         "source_list": "DSGAI-2026",
-        "severity": "Critical",
+        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI05",
-        "name": "Data Integrity and Validation Failures",
+        "id": "DSGAI21",
+        "name": "Disinformation via Data Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI08",
-        "name": "Non-Compliance and Regulatory Violations",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI10",
-        "name": "Synthetic Data and Anonymization Pitfalls",
-        "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       }
@@ -778,38 +634,11 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI03",
-        "name": "Shadow AI and Unsanctioned Data Flows",
+        "id": "DSGAI02",
+        "name": "Agent Identity and Credential Exposure",
         "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI06",
-        "name": "Tool Plugin and Agent Data Exchange",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI07",
-        "name": "Data Governance and Lifecycle",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI08",
-        "name": "Non-Compliance and Regulatory Violations",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
         "scope": "Both",
         "notes": "Foundational"
       },
@@ -818,16 +647,16 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Cross-Context Conversation Bleed",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI12",
-        "name": "Unsafe Natural Language Data Gateways",
+        "id": "DSGAI13",
+        "name": "Vector Store Platform Security",
         "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
+        "severity": "High",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
@@ -836,13 +665,13 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Excessive Telemetry and Monitoring Leakage",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI15",
-        "name": "Over-Broad Context Windows",
+        "id": "DSGAI17",
+        "name": "Data Availability and Resilience Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -850,11 +679,20 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI19",
-        "name": "Human-in-Loop and Labeler Overexposure",
+        "id": "DSGAI20",
+        "name": "Model Exfiltration and IP Replication",
         "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
+        "severity": "High",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Foundational"
+      },
+      {
+        "id": "DSGAI21",
+        "name": "Disinformation via Data Poisoning",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       }
@@ -902,17 +740,17 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI07",
-        "name": "Data Governance and Lifecycle",
+        "id": "DSGAI02",
+        "name": "Agent Identity and Credential Exposure",
         "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Hardening"
       },
       {
-        "id": "DSGAI13",
-        "name": "Vector Store Platform Security",
+        "id": "DSGAI06",
+        "name": "Tool Plugin and Agent Data Exchange",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -963,19 +801,10 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI16",
-        "name": "Endpoint and Browser Overreach",
+        "id": "DSGAI04",
+        "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Hardening"
-      },
-      {
-        "id": "DSGAI17",
-        "name": "Data Availability and Resilience Failures",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Hardening"
@@ -1024,10 +853,10 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI06",
-        "name": "Tool Plugin and Agent Data Exchange",
+        "id": "DSGAI01",
+        "name": "Sensitive Data Leakage",
         "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
@@ -1085,17 +914,8 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI05",
-        "name": "Data Integrity and Validation Failures",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI20",
-        "name": "Model Exfiltration and IP Replication",
+        "id": "DSGAI08",
+        "name": "Non-Compliance and Regulatory Violations",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -1128,20 +948,20 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI12",
-        "name": "Unsafe Natural Language Data Gateways",
+        "id": "DSGAI17",
+        "name": "Data Availability and Resilience Failures",
         "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
+        "severity": "High",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI19",
-        "name": "Human-in-Loop and Labeler Overexposure",
+        "id": "DSGAI20",
+        "name": "Model Exfiltration and IP Replication",
         "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
+        "severity": "High",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       }
@@ -1252,19 +1072,19 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI02",
-        "name": "Agent Identity and Credential Exposure",
+        "id": "DSGAI01",
+        "name": "Sensitive Data Leakage",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI03",
-        "name": "Shadow AI and Unsanctioned Data Flows",
+        "id": "DSGAI02",
+        "name": "Agent Identity and Credential Exposure",
         "source_list": "DSGAI-2026",
-        "severity": "High",
+        "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
@@ -1274,6 +1094,15 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Data Model and Artifact Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "Critical",
+        "tier": "Foundational",
+        "scope": "Both",
+        "notes": "Foundational"
+      },
+      {
+        "id": "DSGAI05",
+        "name": "Data Integrity and Validation Failures",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
@@ -1297,35 +1126,17 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI09",
-        "name": "Multimodal Cross-Channel Leakage",
+        "id": "DSGAI08",
+        "name": "Non-Compliance and Regulatory Violations",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
+        "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
         "id": "DSGAI11",
         "name": "Cross-Context Conversation Bleed",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI12",
-        "name": "Unsafe Natural Language Data Gateways",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI13",
-        "name": "Vector Store Platform Security",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -1337,49 +1148,22 @@ window.CROSSWALK_BACKLINKS = [
         "name": "Excessive Telemetry and Monitoring Leakage",
         "source_list": "DSGAI-2026",
         "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI15",
-        "name": "Over-Broad Context Windows",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
-        "id": "DSGAI18",
-        "name": "Inference and Data Reconstruction",
+        "id": "DSGAI17",
+        "name": "Data Availability and Resilience Failures",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI19",
-        "name": "Human-in-Loop and Labeler Overexposure",
-        "source_list": "DSGAI-2026",
-        "severity": "Medium",
-        "tier": "Hardening",
         "scope": "Both",
         "notes": "Foundational"
       },
       {
         "id": "DSGAI20",
         "name": "Model Exfiltration and IP Replication",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Foundational"
-      },
-      {
-        "id": "DSGAI21",
-        "name": "Disinformation via Data Poisoning",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",
@@ -1412,8 +1196,8 @@ window.CROSSWALK_BACKLINKS = [
         "notes": null
       },
       {
-        "id": "DSGAI20",
-        "name": "Model Exfiltration and IP Replication",
+        "id": "DSGAI08",
+        "name": "Non-Compliance and Regulatory Violations",
         "source_list": "DSGAI-2026",
         "severity": "High",
         "tier": "Foundational",

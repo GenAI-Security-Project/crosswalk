@@ -605,36 +605,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "AIUC-1",
-      "control_id": "B001",
-      "control_name": "Third-party adversarial robustness testing",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "B003",
-      "control_name": "Third-party security assessment",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Hardening",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "B008",
-      "control_name": "Third-party NHI controls",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Hardening",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-6",
       "control_name": "Insecure Credential Storage",
