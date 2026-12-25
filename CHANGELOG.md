@@ -107,6 +107,27 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   recorded as a gap rather than forced. **Consumers that filter exports by
   framework name must update `OWASP AISVS 1.0` to `OWASP AISVS 1.01`.**
 
+### Removed
+
+- **The tools catalogue.** The crosswalk no longer lists security tools, products or vendors. The OWASP GenAI
+  Security Project's [AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/)
+  is the directory for those. `shared/TOOLS.md` is now a short pointer to it. Removed with it:
+  - the 482 per-entry `#### Tools` tables from 40 mapping files, and the Guardana reference links in the two
+    MITRE ATLAS files;
+  - `data/tools-supplement.json`, the `tools` array in every `data/entries/*.json` (and `docs/data.js`), and
+    the `tools` property in `data/schema.json`. **Consumers that read `entry.tools` must stop doing so.**
+    The field is gone, not empty;
+  - the generator's Tools parsing (`parseTools`, both `mergeTools` copies, the supplement loader);
+  - `node scripts/query.js --tools`, which now prints a pointer to the landscape, and the Tools column of its
+    entry list;
+  - in the web app, the embedded tools list, the `#/tools` page, the "N tools" card stat, and the Tools section
+    of the entry modal. The nav's Tools link already pointed to the landscape; old `#/tools` links now go there
+    too;
+  - the tool-contribution path in `CONTRIBUTING.md`, the PR template and `GOVERNANCE.md`, and the tools lines
+    in the README, `data/README.md`, `evals/README.md` and the i18n READMEs.
+  - A broken cross-reference in `dsgai-2026/DSGAI_SAMM.md` (labelled `DSGAI_AITG.md`, a file that does not
+    exist, but pointing at `TOOLS.md`) was removed.
+
 ### Fixed
 
 - **AISVS 1.01 follow-ups to #380.** The three-tier mitigation lists under each AISVS table now match the

@@ -815,53 +815,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "Label Studio",
-      "type": "open-source",
-      "url": "https://labelstud.io"
-    },
-    {
-      "name": "Scale AI",
-      "type": "commercial",
-      "url": "https://scale.com"
-    },
-    {
-      "name": "Presidio",
-      "type": "open-source",
-      "url": "https://github.com/microsoft/presidio"
-    },
-    {
-      "name": "Great Expectations",
-      "type": "open-source",
-      "url": "https://greatexpectations.io"
-    },
-    {
-      "name": "CycloneDX",
-      "type": "open-source",
-      "url": "https://cyclonedx.org"
-    },
-    {
-      "name": "Sigstore",
-      "type": "open-source",
-      "url": "https://www.sigstore.dev"
-    },
-    {
-      "name": "OWASP Dependency-Check",
-      "type": "open-source",
-      "url": "https://owasp.org/www-project-dependency-check/"
-    },
-    {
-      "name": "OneTrust Vendorpedia",
-      "type": "commercial",
-      "url": "https://www.onetrust.com"
-    },
-    {
-      "name": "ServiceNow VRM",
-      "type": "commercial",
-      "url": "https://www.servicenow.com"
-    }
-  ],
   "incidents": [
     {
       "name": "Scale AI / Sama contractor data exposure — third-party AI labeling workforce privacy violations",

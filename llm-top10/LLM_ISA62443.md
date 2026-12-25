@@ -244,14 +244,6 @@ verification.
 - Conduct tabletop exercises simulating LLM-mediated process
   disruption scenarios — include in OT incident response planning
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Claroty | Commercial | <https://claroty.com> |
-| Dragos | Commercial | <https://www.dragos.com> |
-| Garak (for adversarial testing) | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -328,13 +320,6 @@ physical or cyber attack on specific assets.
 - Conduct OT data disclosure red team exercises — attempt
   to extract operational intelligence through crafted LLM
   queries against your specific historian configuration
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Nozomi Networks | Commercial | <https://www.nozominetworks.com> |
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
 
 #### Cross-references
 
@@ -429,13 +414,6 @@ must do so through:
 - Include LLM excessive agency scenarios in Process Hazard
   Analysis (PHA) and Safety Integrity Level (SIL) assessments
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| Claroty | Commercial | <https://claroty.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -513,13 +491,6 @@ dependency is clean.
 - Establish responsible disclosure relationship with LLM
   vendors — OT-specific vulnerability notification path
   with defined SLA
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| CycloneDX | Open-source | <https://cyclonedx.org> |
 
 #### Cross-references
 
@@ -613,14 +584,6 @@ response to an actual process upset.
 - Establish OT-specific threat intelligence on AI model
   poisoning campaigns targeting industrial sectors
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| Claroty (OT monitoring) | Commercial | <https://claroty.com> |
-| Dragos | Commercial | <https://www.dragos.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -704,14 +667,6 @@ Zone 3 critical infrastructure availability under load. Specifically:
   response and business continuity planning — defined
   procedures for LLM service degradation during process
   operations
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Claroty | Commercial | <https://claroty.com> |
-| Nozomi Networks | Commercial | <https://www.nozominetworks.com> |
-| LiteLLM (rate limiting) | Open-source | <https://github.com/BerriAI/litellm> |
 
 #### Cross-references
 

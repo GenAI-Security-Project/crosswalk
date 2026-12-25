@@ -158,7 +158,7 @@
 | ファイル | 内容 |
 |---|---|
 | [shared/RECIPES.md](../../shared/RECIPES.md) | 動作するPythonによる13のセキュリティ実装パターン — RAG、MCP、OT、エージェント |
-| [shared/TOOLS.md](../../shared/TOOLS.md) | 機能別に整理された40以上のオープンソースセキュリティツール |
+| [shared/TOOLS.md](../../shared/TOOLS.md) | 参照先: ツールとソリューションは [OWASP AI Security Solutions Landscape](https://genai.owasp.org/ai-security-solutions-landscape/) に掲載 |
 | [shared/GLOSSARY.md](../../shared/GLOSSARY.md) | LLM、ASI、DSGAIソースリスト全体の統一用語集 |
 | [shared/SEVERITY.md](../../shared/SEVERITY.md) | 重大度の定義とAIVSS整合 |
 | [shared/TEMPLATE.md](../../shared/TEMPLATE.md) | 新規マッピングファイル貢献者向けの標準テンプレート |
@@ -244,7 +244,7 @@ crosswalk/
 │
 ├── shared/
 │   ├── RECIPES.md                   ← 13の実装パターン（Pythonコード）
-│   ├── TOOLS.md                     ← 40以上のオープンソースツールカタログ
+│   ├── TOOLS.md                     ← OWASP AI Security Solutions Landscape への参照
 │   ├── GLOSSARY.md                  ← 統一用語集
 │   ├── SEVERITY.md                  ← 重大度の定義 + AIVSS整合
 │   └── TEMPLATE.md                  ← 新規マッピングファイル向け標準テンプレート

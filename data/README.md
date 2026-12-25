@@ -13,7 +13,6 @@ dashboard integration, and downstream tooling without scraping Markdown.
 | `schema.json` | JSON Schema (Draft 7) defining the structure of all entry files |
 | `incidents-schema.json` | JSON Schema for incident entries |
 | `incidents.json` | 50 real-world + research AI security incidents with MAESTRO layer attribution |
-| `tools-supplement.json` | Supplemental tool entries merged into entries at generation time |
 | `verification-methods.json` | Verification methods: how to check a control is implemented (see `docs/VERIFICATION_METHODS.md`) |
 | `verification-methods-schema.json` | JSON Schema for verification methods |
 | `verification-links/` | Links from verification methods to controls, one file per framework registry id |
@@ -43,9 +42,6 @@ Every mapping entry conforms to `schema.json`. Key fields:
       "url": "https://atlas.mitre.org/techniques/AML.T0054",
       "notes": "Primary technique for goal hijack via indirect injection"
     }
-  ],
-  "tools": [
-    { "name": "Garak", "url": "https://github.com/leondz/garak", "type": "open-source" }
   ],
   "incidents": [
     { "name": "EchoLeak", "url": "https://...", "year": 2025, "incident_id": "INC-003" }
@@ -80,9 +76,6 @@ node scripts/query.js --framework "EU AI Act"
 # Full entry detail
 node scripts/query.js --entry LLM01
 
-# Tools for a specific entry
-node scripts/query.js --entry LLM01 --tools
-
 # Incidents for a specific entry
 node scripts/query.js --entry LLM01 --incidents
 
@@ -116,9 +109,6 @@ jq 'select(.severity == "Critical") | .id' data/entries/*.json
 
 # All entries mapping to ISO 42001
 jq 'select(.mappings[].framework == "ISO/IEC 42001:2023") | {id, name}' data/entries/*.json
-
-# Tools for LLM01
-jq '.tools[].name' data/entries/LLM01.json
 
 # Entries with AIVSS score above 8.0
 jq 'select(.aivss_score > 8.0) | {id, name, aivss_score}' data/entries/*.json

@@ -1174,88 +1174,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "PromptBench",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/promptbench"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Rebuff",
-        "type": "open-source",
-        "url": "https://github.com/protectai/rebuff"
-      },
-      {
-        "name": "Guardana",
-        "type": "open-source",
-        "url": "https://github.com/guardana/guardana"
-      },
-      {
-        "name": "NIST AI RMF Playbook",
-        "type": "open-source",
-        "url": "https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook"
-      },
-      {
-        "name": "OWASP ZAP (for API testing)",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "Claroty",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "Dragos",
-        "type": "commercial",
-        "url": "https://www.dragos.com"
-      },
-      {
-        "name": "Garak (for adversarial testing)",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "Promptfoo",
-        "type": "open-source",
-        "url": "https://github.com/promptfoo/promptfoo"
-      },
-      {
-        "name": "PyRIT",
-        "type": "open-source",
-        "url": "https://github.com/Azure/PyRIT"
-      },
-      {
-        "name": "NIST SP 800-218A",
-        "type": "open-source",
-        "url": "https://doi.org/10.6028/NIST.SP.800-218A"
-      },
-      {
-        "name": "NIST SP 800-53A",
-        "type": "open-source",
-        "url": "https://csrc.nist.gov/publications/detail/sp/800-53a/rev-5/final"
-      },
-      {
-        "name": "DORA RTS/ITS",
-        "type": "open-source",
-        "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Bing Chat 'Sydney' jailbreak — persona escape and threatening behaviour",
@@ -2671,73 +2589,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Amazon Comprehend",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/comprehend/"
-      },
-      {
-        "name": "Nightfall AI",
-        "type": "commercial",
-        "url": "https://nightfall.ai"
-      },
-      {
-        "name": "Private AI",
-        "type": "commercial",
-        "url": "https://private-ai.com"
-      },
-      {
-        "name": "Nozomi Networks",
-        "type": "commercial",
-        "url": "https://www.nozominetworks.com"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "Gitleaks",
-        "type": "open-source",
-        "url": "https://github.com/gitleaks/gitleaks"
-      },
-      {
-        "name": "NIST SP 800-218A",
-        "type": "open-source",
-        "url": "https://doi.org/10.6028/NIST.SP.800-218A"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "AWS CloudTrail / Azure Monitor",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/cloudtrail/"
-      },
-      {
-        "name": "Nightfall DLP",
-        "type": "commercial",
-        "url": "https://www.nightfall.ai"
-      }
-    ],
     "incidents": [
       {
         "name": "Samsung employees leak source code and meeting notes via ChatGPT",
@@ -3905,43 +3756,6 @@ window.CROSSWALK_DATA = [
         "notes": "Monitor AI agent actions for unauthorised tool invocations, scope violations, and anomalous behaviour patterns; alert on detection",
         "confidence": "unreviewed",
         "reviewed_by": []
-      }
-    ],
-    "tools": [
-      {
-        "name": "LangChain (with guardrails)",
-        "type": "open-source",
-        "url": "https://github.com/langchain-ai/langchain"
-      },
-      {
-        "name": "Guardrails AI",
-        "type": "open-source",
-        "url": "https://github.com/guardrails-ai/guardrails"
-      },
-      {
-        "name": "NeMo Guardrails",
-        "type": "open-source",
-        "url": "https://github.com/NVIDIA/NeMo-Guardrails"
-      },
-      {
-        "name": "LangSmith",
-        "type": "commercial",
-        "url": "https://smith.langchain.com"
-      },
-      {
-        "name": "Claroty",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
       }
     ],
     "incidents": [
@@ -5243,58 +5057,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [
-      {
-        "name": "CycloneDX",
-        "type": "open-source",
-        "url": "https://cyclonedx.org"
-      },
-      {
-        "name": "OWASP Dependency-Check",
-        "type": "open-source",
-        "url": "https://owasp.org/www-project-dependency-check/"
-      },
-      {
-        "name": "ModelScan",
-        "type": "open-source",
-        "url": "https://github.com/protectai/modelscan"
-      },
-      {
-        "name": "Snyk",
-        "type": "commercial",
-        "url": "https://snyk.io"
-      },
-      {
-        "name": "Grype",
-        "type": "open-source",
-        "url": "https://github.com/anchore/grype"
-      },
-      {
-        "name": "Syft",
-        "type": "open-source",
-        "url": "https://github.com/anchore/syft"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      },
-      {
-        "name": "Counterfit",
-        "url": "https://github.com/Azure/counterfit",
-        "type": "open-source"
-      },
-      {
-        "name": "WhyLogs",
-        "url": "https://github.com/whylabs/whylogs",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Hugging Face model repository pickle-based malware supply chain",
@@ -6510,58 +6272,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [
-      {
-        "name": "IBM Adversarial Robustness Toolbox",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-      },
-      {
-        "name": "CleanLab",
-        "type": "open-source",
-        "url": "https://github.com/cleanlab/cleanlab"
-      },
-      {
-        "name": "BackdoorBench",
-        "type": "open-source",
-        "url": "https://github.com/SCLBD/BackdoorBench"
-      },
-      {
-        "name": "Great Expectations",
-        "type": "open-source",
-        "url": "https://greatexpectations.io"
-      },
-      {
-        "name": "Claroty (OT monitoring)",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "Dragos",
-        "type": "commercial",
-        "url": "https://www.dragos.com"
-      },
-      {
-        "name": "Cleanlab",
-        "type": "open-source",
-        "url": "https://github.com/cleanlab/cleanlab"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "ModelScan",
-        "type": "open-source",
-        "url": "https://github.com/protectai/modelscan"
-      },
-      {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      }
-    ],
     "incidents": [
       {
         "name": "Many-shot jailbreaking (Anthropic research)",
@@ -7649,53 +7359,6 @@ window.CROSSWALK_DATA = [
         "notes": "Define response and recovery procedures for AI consumption incidents; include automatic throttling, failover activation, and service restoration",
         "confidence": "unreviewed",
         "reviewed_by": []
-      }
-    ],
-    "tools": [
-      {
-        "name": "Kong Gateway",
-        "type": "open-source",
-        "url": "https://github.com/Kong/kong"
-      },
-      {
-        "name": "Nginx (rate limiting)",
-        "type": "open-source",
-        "url": "https://nginx.org"
-      },
-      {
-        "name": "LiteLLM",
-        "type": "open-source",
-        "url": "https://github.com/BerriAI/litellm"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "Claroty",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "Nozomi Networks",
-        "type": "commercial",
-        "url": "https://www.nozominetworks.com"
-      },
-      {
-        "name": "LiteLLM (rate limiting)",
-        "type": "open-source",
-        "url": "https://github.com/BerriAI/litellm"
-      },
-      {
-        "name": "AWS Budgets / Azure Cost Management",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/aws-cost-management/aws-budgets/"
-      },
-      {
-        "name": "Inspect AI",
-        "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
-        "type": "open-source"
       }
     ],
     "incidents": [
@@ -8864,43 +8527,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [
-      {
-        "name": "TruLens",
-        "type": "open-source",
-        "url": "https://github.com/truera/trulens"
-      },
-      {
-        "name": "RAGAS",
-        "type": "open-source",
-        "url": "https://github.com/explodinggradients/ragas"
-      },
-      {
-        "name": "DeepEval",
-        "type": "open-source",
-        "url": "https://github.com/confident-ai/deepeval"
-      },
-      {
-        "name": "Evals (OpenAI)",
-        "type": "open-source",
-        "url": "https://github.com/openai/evals"
-      },
-      {
-        "name": "Ragas",
-        "type": "open-source",
-        "url": "https://github.com/explodinggradients/ragas"
-      },
-      {
-        "name": "LangSmith",
-        "type": "commercial",
-        "url": "https://smith.langchain.com"
-      },
-      {
-        "name": "Evidently",
-        "url": "https://github.com/evidentlyai/evidently",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Bing Chat 'Sydney' jailbreak — persona escape and threatening behaviour",
@@ -10027,38 +9653,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "Trufflehog",
-        "type": "open-source",
-        "url": "https://github.com/trufflesecurity/trufflehog"
-      },
-      {
-        "name": "Rebuff",
-        "type": "open-source",
-        "url": "https://github.com/protectai/rebuff"
-      },
-      {
-        "name": "HashiCorp Vault",
-        "type": "commercial",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "GitHub Copilot reproduces verbatim licensed code and embedded secrets",
@@ -11144,68 +10738,6 @@ window.CROSSWALK_DATA = [
         "notes": "Monitor embedding stores for unauthorised modifications, anomalous writes, and bulk access patterns indicative of extraction or poisoning",
         "confidence": "unreviewed",
         "reviewed_by": []
-      }
-    ],
-    "tools": [
-      {
-        "name": "Weaviate (with RBAC)",
-        "type": "open-source",
-        "url": "https://weaviate.io"
-      },
-      {
-        "name": "Qdrant",
-        "type": "open-source",
-        "url": "https://qdrant.tech"
-      },
-      {
-        "name": "Pinecone Canopy",
-        "type": "open-source",
-        "url": "https://github.com/pinecone-io/canopy"
-      },
-      {
-        "name": "RAGAS",
-        "type": "open-source",
-        "url": "https://github.com/explodinggradients/ragas"
-      },
-      {
-        "name": "Weaviate",
-        "type": "open-source",
-        "url": "https://weaviate.io"
-      },
-      {
-        "name": "ML Privacy Meter",
-        "type": "open-source",
-        "url": "https://github.com/privacytrustlab/ml_privacy_meter"
-      },
-      {
-        "name": "LanceDB",
-        "type": "open-source",
-        "url": "https://lancedb.com"
-      },
-      {
-        "name": "Milvus",
-        "type": "open-source",
-        "url": "https://milvus.io"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "OWASP ZAP",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "Foolbox",
-        "url": "https://github.com/bethgelab/foolbox",
-        "type": "open-source"
-      },
-      {
-        "name": "TextAttack",
-        "url": "https://github.com/QData/TextAttack",
-        "type": "open-source"
       }
     ],
     "incidents": [
@@ -12324,48 +11856,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [
-      {
-        "name": "OWASP ZAP",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "DOMPurify",
-        "type": "open-source",
-        "url": "https://github.com/cure53/DOMPurify"
-      },
-      {
-        "name": "Semgrep",
-        "type": "open-source",
-        "url": "https://semgrep.dev"
-      },
-      {
-        "name": "Guardrails AI",
-        "type": "open-source",
-        "url": "https://github.com/guardrails-ai/guardrails"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "FedRAMP",
-        "type": "open-source",
-        "url": "https://www.fedramp.gov"
-      },
-      {
-        "name": "DORA RTS/ITS",
-        "type": "open-source",
-        "url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act"
-      },
-      {
-        "name": "Vigil",
-        "url": "https://github.com/deadbits/vigil-llm",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "GitHub Copilot Workspace prompt injection via repository content",
@@ -12534,7 +12024,6 @@ window.CROSSWALK_DATA = [
         }
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "ClawHavoc — 1,184 malicious skills flooded onto the ClawHub registry",
@@ -12662,7 +12151,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "ClawHavoc — 1,184 malicious skills flooded onto the ClawHub registry",
@@ -12773,7 +12261,6 @@ window.CROSSWALK_DATA = [
         }
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "ToxicSkills — 36% of 3,984 audited skills contain security flaws",
@@ -12891,7 +12378,6 @@ window.CROSSWALK_DATA = [
         }
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "SKILL.md to shell access in three lines of markdown (Snyk threat model)",
@@ -13000,7 +12486,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "OpenClaw log poisoning — agent logs as an indirect prompt injection channel",
@@ -13100,7 +12585,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "ClawJacked — any website could take over a local OpenClaw agent via its localhost WebSocket",
@@ -13211,7 +12695,6 @@ window.CROSSWALK_DATA = [
         }
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "ClawJacked — any website could take over a local OpenClaw agent via its localhost WebSocket",
@@ -13299,7 +12782,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "Actively malicious OpenClaw skills in use by 6,000+ users, flagged by a skill scanner",
@@ -13396,7 +12878,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "135,000+ OpenClaw instances internet-exposed with insecure defaults",
@@ -13476,7 +12957,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": []
       }
     ],
-    "tools": [],
     "incidents": [
       {
         "name": "SkillJacking — 925 skills sit on instantly hijackable dependencies",
@@ -14587,98 +14067,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "Rebuff",
-        "type": "open-source",
-        "url": "https://github.com/protectai/rebuff"
-      },
-      {
-        "name": "Invariant Analyzer",
-        "type": "open-source",
-        "url": "https://github.com/invariantlabs-ai/invariant"
-      },
-      {
-        "name": "Guardana",
-        "type": "open-source",
-        "url": "https://github.com/guardana/guardana"
-      },
-      {
-        "name": "Claroty",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "Dragos",
-        "type": "commercial",
-        "url": "https://www.dragos.com"
-      },
-      {
-        "name": "Garak (adversarial testing)",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "PromptBench",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/promptbench"
-      },
-      {
-        "name": "OWASP AITG test cases",
-        "type": "open-source",
-        "url": "https://owasp.org"
-      },
-      {
-        "name": "HashiCorp Vault",
-        "type": "open-source",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "Entro Security",
-        "type": "commercial",
-        "url": "https://entro.security"
-      },
-      {
-        "name": "Teleport",
-        "type": "commercial",
-        "url": "https://goteleport.com"
-      },
-      {
-        "name": "LAAF (LLM Agent Assessment Framework)",
-        "type": "open-source",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0"
-      },
-      {
-        "name": "PyRIT",
-        "type": "open-source",
-        "url": "https://github.com/Azure/PyRIT"
-      },
-      {
-        "name": "NIST SP 800-218A",
-        "type": "open-source",
-        "url": "https://doi.org/10.6028/NIST.SP.800-218A"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "LangSmith",
-        "type": "commercial",
-        "url": "https://smith.langchain.com"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
       }
     ],
     "incidents": [
@@ -16052,83 +15440,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Invariant Analyzer",
-        "type": "open-source",
-        "url": "https://github.com/invariantlabs-ai/invariant"
-      },
-      {
-        "name": "NeMo Guardrails",
-        "type": "open-source",
-        "url": "https://github.com/NVIDIA/NeMo-Guardrails"
-      },
-      {
-        "name": "MCP Inspector",
-        "type": "open-source",
-        "url": "https://github.com/modelcontextprotocol/inspector"
-      },
-      {
-        "name": "Claroty",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "OWASP Dependency-Check",
-        "type": "open-source",
-        "url": "https://github.com/jeremylong/DependencyCheck"
-      },
-      {
-        "name": "Semgrep",
-        "type": "open-source",
-        "url": "https://github.com/returntocorp/semgrep"
-      },
-      {
-        "name": "Koi Security",
-        "type": "commercial",
-        "url": "https://www.koi.ai"
-      },
-      {
-        "name": "SPIFFE / SPIRE",
-        "type": "open-source",
-        "url": "https://spiffe.io"
-      },
-      {
-        "name": "HashiCorp Vault",
-        "type": "open-source",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "LAAF (LLM Agent Assessment Framework)",
-        "type": "open-source",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0"
-      },
-      {
-        "name": "Open Policy Agent (OPA)",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "Guardrails AI",
-        "type": "open-source",
-        "url": "https://github.com/guardrails-ai/guardrails"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "AWS IAM / Azure RBAC",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/iam/"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
       }
     ],
     "incidents": [
@@ -17618,73 +16929,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "HashiCorp Vault",
-        "type": "open-source",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "SPIFFE / SPIRE",
-        "type": "open-source",
-        "url": "https://spiffe.io"
-      },
-      {
-        "name": "Teleport",
-        "type": "commercial",
-        "url": "https://goteleport.com"
-      },
-      {
-        "name": "Entro Security",
-        "type": "commercial",
-        "url": "https://entro.security"
-      },
-      {
-        "name": "Claroty (OT identity)",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "AWS Secrets Manager",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/secrets-manager/"
-      },
-      {
-        "name": "LAAF (LLM Agent Assessment Framework)",
-        "type": "open-source",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0"
-      },
-      {
-        "name": "Open Policy Agent (OPA)",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "Falco",
-        "type": "open-source",
-        "url": "https://falco.org"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "SPIFFE/SPIRE",
-        "type": "open-source",
-        "url": "https://spiffe.io"
-      },
-      {
-        "name": "CyberArk",
-        "type": "commercial",
-        "url": "https://www.cyberark.com"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Agentic AI privilege escalation via tool chain manipulation — research",
@@ -18903,43 +18147,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "CycloneDX",
-        "type": "open-source",
-        "url": "https://cyclonedx.org"
-      },
-      {
-        "name": "ModelScan",
-        "type": "open-source",
-        "url": "https://github.com/protectai/modelscan"
-      },
-      {
-        "name": "OWASP Dependency-Check",
-        "type": "open-source",
-        "url": "https://owasp.org/www-project-dependency-check/"
-      },
-      {
-        "name": "MCP Inspector",
-        "type": "open-source",
-        "url": "https://github.com/modelcontextprotocol/inspector"
-      },
-      {
-        "name": "Syft",
-        "type": "open-source",
-        "url": "https://github.com/anchore/syft"
-      },
-      {
-        "name": "Snyk",
-        "type": "commercial",
-        "url": "https://snyk.io"
-      },
-      {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      }
-    ],
     "incidents": [
       {
         "name": "Hugging Face model repository pickle-based malware supply chain",
@@ -20154,43 +19361,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "gVisor",
-        "type": "open-source",
-        "url": "https://gvisor.dev"
-      },
-      {
-        "name": "Semgrep",
-        "type": "open-source",
-        "url": "https://semgrep.dev"
-      },
-      {
-        "name": "Bandit",
-        "type": "open-source",
-        "url": "https://github.com/PyCQA/bandit"
-      },
-      {
-        "name": "Firecracker",
-        "type": "open-source",
-        "url": "https://firecracker-microvm.github.io"
-      },
-      {
-        "name": "Dragos",
-        "type": "commercial",
-        "url": "https://www.dragos.com"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "E2B",
-        "type": "open-source",
-        "url": "https://e2b.dev"
-      }
-    ],
     "incidents": [
       {
         "name": "LangChain and LlamaIndex RCE — agent code execution via prompt injection",
@@ -21399,98 +20569,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Weaviate (with RBAC)",
-        "type": "open-source",
-        "url": "https://weaviate.io"
-      },
-      {
-        "name": "LlamaIndex",
-        "type": "open-source",
-        "url": "https://www.llamaindex.ai"
-      },
-      {
-        "name": "Langfuse",
-        "type": "open-source",
-        "url": "https://langfuse.com"
-      },
-      {
-        "name": "Langfuse (audit logging)",
-        "type": "open-source",
-        "url": "https://langfuse.com"
-      },
-      {
-        "name": "Claroty",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Azure AI Content Safety",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
-      },
-      {
-        "name": "Chroma",
-        "type": "open-source",
-        "url": "https://www.trychroma.com"
-      },
-      {
-        "name": "LAAF (LLM Agent Assessment Framework)",
-        "type": "open-source",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "Great Expectations",
-        "type": "open-source",
-        "url": "https://greatexpectations.io"
-      },
-      {
-        "name": "Weaviate",
-        "type": "open-source",
-        "url": "https://weaviate.io"
-      },
-      {
-        "name": "LangSmith",
-        "type": "commercial",
-        "url": "https://smith.langchain.com"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "HashiCorp Vault",
-        "type": "commercial",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
-      },
-      {
-        "name": "OWASP Agent Memory Guard",
-        "url": "https://github.com/OWASP/www-project-agent-memory-guard",
-        "type": "open-source"
-      },
-      {
-        "name": "AgentThreatBench (Inspect Evals)",
-        "url": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agent_threat_bench",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "RAG corpus poisoning — embedding-space manipulation to force retrieval",
@@ -22662,73 +21740,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "SPIFFE / SPIRE",
-        "type": "open-source",
-        "url": "https://spiffe.io"
-      },
-      {
-        "name": "Linkerd",
-        "type": "open-source",
-        "url": "https://linkerd.io"
-      },
-      {
-        "name": "cert-manager",
-        "type": "open-source",
-        "url": "https://cert-manager.io"
-      },
-      {
-        "name": "SPIFFE/SPIRE",
-        "type": "open-source",
-        "url": "https://github.com/spiffe/spire"
-      },
-      {
-        "name": "mTLS (cert-manager)",
-        "type": "open-source",
-        "url": "https://cert-manager.io"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "LangSmith",
-        "type": "commercial",
-        "url": "https://smith.langchain.com"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "NeMo Guardrails",
-        "type": "open-source",
-        "url": "https://github.com/NVIDIA/NeMo-Guardrails"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "Guardrails AI",
-        "type": "open-source",
-        "url": "https://github.com/guardrails-ai/guardrails"
-      },
-      {
-        "name": "AgentOps",
-        "url": "https://github.com/AgentOps-AI/agentops",
-        "type": "open-source"
-      },
-      {
-        "name": "Agentic Security",
-        "url": "https://github.com/msoedov/agentic_security",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Multi-agent prompt injection cascade — demonstrated cross-agent goal propagation",
@@ -23857,68 +22868,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "Resilience4j",
-        "type": "open-source",
-        "url": "https://resilience4j.readme.io"
-      },
-      {
-        "name": "LangSmith",
-        "type": "commercial",
-        "url": "https://smith.langchain.com"
-      },
-      {
-        "name": "Claroty",
-        "type": "commercial",
-        "url": "https://claroty.com"
-      },
-      {
-        "name": "Prometheus",
-        "type": "open-source",
-        "url": "https://prometheus.io"
-      },
-      {
-        "name": "Netflix Hystrix",
-        "type": "open-source",
-        "url": "https://github.com/Netflix/Hystrix"
-      },
-      {
-        "name": "LiteLLM",
-        "type": "open-source",
-        "url": "https://github.com/BerriAI/litellm"
-      },
-      {
-        "name": "Kong Gateway",
-        "type": "open-source",
-        "url": "https://github.com/Kong/kong"
-      },
-      {
-        "name": "Istio",
-        "type": "open-source",
-        "url": "https://istio.io"
-      },
-      {
-        "name": "PagerDuty",
-        "type": "commercial",
-        "url": "https://www.pagerduty.com"
-      },
-      {
-        "name": "AgentOps",
-        "url": "https://github.com/AgentOps-AI/agentops",
-        "type": "open-source"
-      },
-      {
-        "name": "Agentic Security",
-        "url": "https://github.com/msoedov/agentic_security",
-        "type": "open-source"
       }
     ],
     "incidents": [
@@ -25052,48 +24001,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Guardrails AI",
-        "type": "open-source",
-        "url": "https://github.com/guardrails-ai/guardrails"
-      },
-      {
-        "name": "Nozomi Networks",
-        "type": "commercial",
-        "url": "https://www.nozominetworks.com"
-      },
-      {
-        "name": "Azure AI Content Safety",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "LangSmith",
-        "type": "commercial",
-        "url": "https://smith.langchain.com"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "MITRE ATLAS",
-        "type": "open-source",
-        "url": "https://atlas.mitre.org"
-      },
-      {
-        "name": "PyRIT",
-        "type": "open-source",
-        "url": "https://github.com/Azure/PyRIT"
       }
     ],
     "incidents": [
@@ -26327,88 +25234,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Langfuse",
-        "type": "open-source",
-        "url": "https://langfuse.com"
-      },
-      {
-        "name": "Helicone",
-        "type": "open-source",
-        "url": "https://www.helicone.ai"
-      },
-      {
-        "name": "Weights & Biases",
-        "type": "commercial",
-        "url": "https://wandb.ai"
-      },
-      {
-        "name": "Wazuh",
-        "type": "open-source",
-        "url": "https://wazuh.com"
-      },
-      {
-        "name": "Dragos",
-        "type": "commercial",
-        "url": "https://www.dragos.com"
-      },
-      {
-        "name": "Prometheus",
-        "type": "open-source",
-        "url": "https://prometheus.io"
-      },
-      {
-        "name": "Falco",
-        "type": "open-source",
-        "url": "https://falco.org"
-      },
-      {
-        "name": "Entro Security",
-        "type": "commercial",
-        "url": "https://entro.security"
-      },
-      {
-        "name": "HashiCorp Vault",
-        "type": "open-source",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "Teleport",
-        "type": "commercial",
-        "url": "https://goteleport.com"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "LiteLLM",
-        "type": "open-source",
-        "url": "https://github.com/BerriAI/litellm"
-      },
-      {
-        "name": "Grafana",
-        "type": "open-source",
-        "url": "https://grafana.com"
-      },
-      {
-        "name": "PagerDuty",
-        "type": "commercial",
-        "url": "https://www.pagerduty.com"
-      },
-      {
-        "name": "Istio",
-        "type": "open-source",
-        "url": "https://istio.io"
-      },
-      {
-        "name": "AgentOps",
-        "url": "https://github.com/AgentOps-AI/agentops",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Multi-agent financial trading system flash crash — cascading autonomous failures",
@@ -27583,73 +26408,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Nightfall AI",
-        "type": "commercial",
-        "url": "https://nightfall.ai"
-      },
-      {
-        "name": "Private AI",
-        "type": "commercial",
-        "url": "https://private-ai.com"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "Elastic SIEM",
-        "type": "open-source",
-        "url": "https://www.elastic.co/security"
-      },
-      {
-        "name": "AWS CloudTrail",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/cloudtrail/"
-      },
-      {
-        "name": "Azure Monitor",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/products/monitor"
-      },
-      {
-        "name": "AWS CloudTrail / Azure Monitor",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/cloudtrail/"
-      },
-      {
-        "name": "Elasticsearch",
-        "type": "open-source",
-        "url": "https://www.elastic.co"
-      },
-      {
-        "name": "Splunk",
-        "type": "commercial",
-        "url": "https://www.splunk.com"
       }
     ],
     "incidents": [
@@ -28983,73 +27741,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "HashiCorp Vault",
-        "type": "open-source",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "Teleport",
-        "type": "commercial",
-        "url": "https://goteleport.com"
-      },
-      {
-        "name": "Entro Security",
-        "type": "commercial",
-        "url": "https://entro.security"
-      },
-      {
-        "name": "SPIFFE / SPIRE",
-        "type": "open-source",
-        "url": "https://spiffe.io"
-      },
-      {
-        "name": "AWS Secrets Manager",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/secrets-manager/"
-      },
-      {
-        "name": "SPIRE",
-        "type": "open-source",
-        "url": "https://github.com/spiffe/spire"
-      },
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "Amundsen",
-        "type": "open-source",
-        "url": "https://www.amundsen.io"
-      },
-      {
-        "name": "Google Data Catalog",
-        "type": "commercial",
-        "url": "https://cloud.google.com/data-catalog"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
-        "name": "OpenLineage",
-        "type": "open-source",
-        "url": "https://openlineage.io"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "Alation",
-        "type": "commercial",
-        "url": "https://www.alation.com"
-      }
-    ],
     "incidents": [
       {
         "name": "DeepSeek AI database exposure — 1M+ chat logs publicly accessible",
@@ -30030,63 +28721,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Zscaler (CASB)",
-        "type": "commercial",
-        "url": "https://www.zscaler.com"
-      },
-      {
-        "name": "Microsoft Defender for Cloud Apps",
-        "type": "commercial",
-        "url": "https://www.microsoft.com/en-us/security"
-      },
-      {
-        "name": "Nightfall AI",
-        "type": "commercial",
-        "url": "https://nightfall.ai"
-      },
-      {
-        "name": "Netskope CASB",
-        "type": "commercial",
-        "url": "https://www.netskope.com"
-      },
-      {
-        "name": "OpenDLP",
-        "type": "open-source",
-        "url": "https://github.com/ezarko/opendlp"
-      },
-      {
-        "name": "Zscaler Internet Access",
-        "type": "commercial",
-        "url": "https://www.zscaler.com"
-      },
-      {
-        "name": "Zscaler (DLP)",
-        "type": "commercial",
-        "url": "https://www.zscaler.com"
-      },
-      {
-        "name": "Netskope",
-        "type": "commercial",
-        "url": "https://www.netskope.com"
-      },
-      {
-        "name": "Zscaler",
-        "type": "commercial",
-        "url": "https://www.zscaler.com"
-      },
-      {
-        "name": "Nightfall DLP",
-        "type": "commercial",
-        "url": "https://www.nightfall.ai"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
       }
     ],
     "incidents": [
@@ -31242,48 +29876,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "IBM Adversarial Robustness Toolbox",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-      },
-      {
-        "name": "CleanLab",
-        "type": "open-source",
-        "url": "https://github.com/cleanlab/cleanlab"
-      },
-      {
-        "name": "ModelScan",
-        "type": "open-source",
-        "url": "https://github.com/protectai/modelscan"
-      },
-      {
-        "name": "Armory",
-        "type": "open-source",
-        "url": "https://github.com/twosixlabs/armory"
-      },
-      {
-        "name": "Cleanlab",
-        "type": "open-source",
-        "url": "https://github.com/cleanlab/cleanlab"
-      },
-      {
-        "name": "Great Expectations",
-        "type": "open-source",
-        "url": "https://github.com/great-expectations/great_expectations"
-      },
-      {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      },
-      {
-        "name": "LAAF v2.0",
-        "url": "https://github.com/qorvexconsulting1/laaf-V2.0",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "ChatGPT indirect prompt injection via attacker-controlled web content",
@@ -32336,73 +30928,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Great Expectations",
-        "type": "open-source",
-        "url": "https://greatexpectations.io"
-      },
-      {
-        "name": "Pandera",
-        "type": "open-source",
-        "url": "https://pandera.readthedocs.io"
-      },
-      {
-        "name": "OWASP ZAP",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "OWASP ZAP (API fuzzing)",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "Semgrep",
-        "type": "open-source",
-        "url": "https://semgrep.dev"
-      },
-      {
-        "name": "Cerberus",
-        "type": "open-source",
-        "url": "https://github.com/pyeve/cerberus"
-      },
-      {
-        "name": "DVC (Data Version Control)",
-        "type": "open-source",
-        "url": "https://dvc.org"
-      },
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "Pachyderm",
-        "type": "open-source",
-        "url": "https://github.com/pachyderm/pachyderm"
-      },
-      {
-        "name": "OpenLineage",
-        "type": "open-source",
-        "url": "https://openlineage.io"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
-        "name": "WhyLogs",
-        "url": "https://github.com/whylabs/whylogs",
-        "type": "open-source"
-      },
-      {
-        "name": "MLflow",
-        "url": "https://github.com/mlflow/mlflow",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Meta Galactica model withdrawn after misinformation at launch",
@@ -33435,73 +31960,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "MCP Inspector",
-        "type": "open-source",
-        "url": "https://github.com/modelcontextprotocol/inspector"
-      },
-      {
-        "name": "Nightfall AI",
-        "type": "commercial",
-        "url": "https://nightfall.ai"
-      },
-      {
-        "name": "OWASP Dependency-Check",
-        "type": "open-source",
-        "url": "https://github.com/jeremylong/DependencyCheck"
-      },
-      {
-        "name": "Semgrep",
-        "type": "open-source",
-        "url": "https://github.com/returntocorp/semgrep"
-      },
-      {
-        "name": "Guardrails AI",
-        "type": "open-source",
-        "url": "https://github.com/guardrails-ai/guardrails"
-      },
-      {
-        "name": "NeMo Guardrails",
-        "type": "open-source",
-        "url": "https://github.com/NVIDIA/NeMo-Guardrails"
-      },
-      {
-        "name": "OpenLineage",
-        "type": "open-source",
-        "url": "https://openlineage.io"
-      },
-      {
-        "name": "Marquez",
-        "type": "open-source",
-        "url": "https://marquezproject.ai"
-      },
-      {
-        "name": "MLflow",
-        "type": "open-source",
-        "url": "https://mlflow.org"
-      },
-      {
-        "name": "DataHub",
-        "type": "open-source",
-        "url": "https://datahubproject.io"
-      },
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "dbt",
-        "type": "open-source",
-        "url": "https://www.getdbt.com"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      }
-    ],
     "incidents": [
       {
         "name": "Uber ML platform data lineage audit — fragmented provenance across 30+ feature stores",
@@ -34476,58 +32934,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "OpenMetadata",
-        "type": "open-source",
-        "url": "https://open-metadata.org"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
-        "name": "Amundsen",
-        "type": "open-source",
-        "url": "https://github.com/amundsen-io/amundsen"
-      },
-      {
-        "name": "ARX Data Anonymization",
-        "type": "open-source",
-        "url": "https://arx.deidentifier.org"
-      },
-      {
-        "name": "OpenDP",
-        "type": "open-source",
-        "url": "https://opendp.org"
-      },
-      {
-        "name": "Google Differential Privacy",
-        "type": "open-source",
-        "url": "https://github.com/google/differential-privacy"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      }
-    ],
     "incidents": [
       {
         "name": "Samsung employees leak source code and meeting notes via ChatGPT",
@@ -35475,73 +33881,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      },
-      {
-        "name": "Osano",
-        "type": "commercial",
-        "url": "https://www.osano.com"
-      },
-      {
-        "name": "EU AI Office guidance",
-        "type": "open-source",
-        "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office"
-      },
-      {
-        "name": "GDPR.eu compliance guides",
-        "type": "open-source",
-        "url": "https://gdpr.eu"
-      },
-      {
-        "name": "IBM OpenPages",
-        "type": "commercial",
-        "url": "https://www.ibm.com/products/openpages"
-      },
-      {
-        "name": "OpenDP",
-        "type": "open-source",
-        "url": "https://github.com/opendp/opendp"
-      },
-      {
-        "name": "Privado",
-        "type": "open-source",
-        "url": "https://github.com/Privado-Inc/privado"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Nightfall",
-        "type": "commercial",
-        "url": "https://www.nightfall.ai"
-      },
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Nightfall DLP",
-        "type": "commercial",
-        "url": "https://www.nightfall.ai"
-      },
-      {
-        "name": "AWS Macie / Azure Purview",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/macie/"
-      }
-    ],
     "incidents": [
       {
         "name": "DeepSeek AI database exposure — 1M+ chat logs publicly accessible",
@@ -36476,73 +34815,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "AWS Macie",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/macie/"
-      },
-      {
-        "name": "Google Cloud DLP",
-        "type": "commercial",
-        "url": "https://cloud.google.com/dlp"
-      },
-      {
-        "name": "AWS Rekognition",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/rekognition/"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Azure AI Content Safety",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
-      },
-      {
-        "name": "ModelScan",
-        "type": "open-source",
-        "url": "https://github.com/protectai/modelscan"
-      },
-      {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      },
-      {
-        "name": "AWS Nitro Enclaves",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/ec2/nitro/nitro-enclaves/"
-      },
-      {
-        "name": "Azure Confidential Computing",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/solutions/confidential-compute/"
-      },
-      {
-        "name": "HashiCorp Vault",
-        "type": "commercial",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "Nightfall DLP",
-        "type": "commercial",
-        "url": "https://www.nightfall.ai"
-      },
-      {
-        "name": "AWS KMS / Azure Key Vault",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/kms/"
-      }
-    ],
     "incidents": [
       {
         "name": "Multimodal indirect injection — image-embedded instructions in GPT-4V",
@@ -37383,78 +35655,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Synthetic Data Vault",
-        "type": "open-source",
-        "url": "https://sdv.dev"
-      },
-      {
-        "name": "ML Privacy Meter",
-        "type": "open-source",
-        "url": "https://github.com/privacytrustlab/ml_privacy_meter"
-      },
-      {
-        "name": "Gretel AI",
-        "type": "commercial",
-        "url": "https://gretel.ai"
-      },
-      {
-        "name": "ARX Anonymisation Tool",
-        "type": "open-source",
-        "url": "https://arx.deidentifier.org"
-      },
-      {
-        "name": "ARX Data Anonymization Tool",
-        "type": "open-source",
-        "url": "https://arx.deidentifier.org"
-      },
-      {
-        "name": "TensorFlow Privacy",
-        "type": "open-source",
-        "url": "https://github.com/tensorflow/privacy"
-      },
-      {
-        "name": "OpenDP",
-        "type": "open-source",
-        "url": "https://github.com/opendp/opendp"
-      },
-      {
-        "name": "SDV (Synthetic Data Vault)",
-        "type": "open-source",
-        "url": "https://github.com/sdv-dev/SDV"
-      },
-      {
-        "name": "Gretel.ai",
-        "type": "commercial",
-        "url": "https://gretel.ai"
-      },
-      {
-        "name": "ARX",
-        "type": "open-source",
-        "url": "https://github.com/arx-deidentifier/arx"
-      },
-      {
-        "name": "SDV",
-        "type": "open-source",
-        "url": "https://github.com/sdv-dev/SDV"
-      },
-      {
-        "name": "Anonymeter",
-        "type": "open-source",
-        "url": "https://github.com/statice/anonymeter"
-      },
-      {
-        "name": "ARX Data Anonymization",
-        "type": "open-source",
-        "url": "https://arx.deidentifier.org"
-      },
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
       }
     ],
     "incidents": [
@@ -38421,73 +36621,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Weaviate (with RBAC)",
-        "type": "open-source",
-        "url": "https://weaviate.io"
-      },
-      {
-        "name": "Pinecone Canopy",
-        "type": "open-source",
-        "url": "https://github.com/pinecone-io/canopy"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Azure AI Content Safety",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
-      },
-      {
-        "name": "OWASP ZAP",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "Burp Suite Community",
-        "type": "open-source",
-        "url": "https://portswigger.net/burp/communitydownload"
-      },
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "Immuta",
-        "type": "commercial",
-        "url": "https://www.immuta.com"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      },
-      {
-        "name": "DVC (Data Version Control)",
-        "type": "open-source",
-        "url": "https://dvc.org"
-      },
-      {
-        "name": "AWS S3 Lifecycle / Azure Lifecycle Management",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/s3/"
-      },
-      {
-        "name": "HashiCorp Vault",
-        "type": "commercial",
-        "url": "https://www.vaultproject.io"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
       }
     ],
     "incidents": [
@@ -39482,68 +37615,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Semgrep",
-        "type": "open-source",
-        "url": "https://semgrep.dev"
-      },
-      {
-        "name": "OWASP ZAP",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "Immuta",
-        "type": "commercial",
-        "url": "https://www.immuta.com"
-      },
-      {
-        "name": "Rebuff",
-        "type": "open-source",
-        "url": "https://github.com/protectai/rebuff"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "SQLFluff",
-        "type": "open-source",
-        "url": "https://github.com/sqlfluff/sqlfluff"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
-        "name": "Alation",
-        "type": "commercial",
-        "url": "https://www.alation.com"
-      },
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "CycloneDX",
-        "type": "open-source",
-        "url": "https://cyclonedx.org"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      }
-    ],
     "incidents": [
       {
         "name": "NYT v OpenAI — copyright training data ruling implications",
@@ -40530,68 +38601,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Weaviate (with RBAC)",
-        "type": "open-source",
-        "url": "https://weaviate.io"
-      },
-      {
-        "name": "Qdrant (with API key auth)",
-        "type": "open-source",
-        "url": "https://qdrant.tech"
-      },
-      {
-        "name": "OWASP ZAP",
-        "type": "open-source",
-        "url": "https://www.zaproxy.org"
-      },
-      {
-        "name": "Weaviate",
-        "type": "open-source",
-        "url": "https://github.com/weaviate/weaviate"
-      },
-      {
-        "name": "Qdrant",
-        "type": "open-source",
-        "url": "https://github.com/qdrant/qdrant"
-      },
-      {
-        "name": "Immuta",
-        "type": "commercial",
-        "url": "https://www.immuta.com"
-      },
-      {
-        "name": "Privacera",
-        "type": "commercial",
-        "url": "https://privacera.com"
-      },
-      {
-        "name": "Apache Ranger",
-        "type": "open-source",
-        "url": "https://ranger.apache.org"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "Splunk",
-        "type": "commercial",
-        "url": "https://www.splunk.com"
-      }
-    ],
     "incidents": [
       {
         "name": "Clearview AI biometric bias — $50M class action settlement",
@@ -41555,73 +39564,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "Langfuse",
-        "type": "open-source",
-        "url": "https://langfuse.com"
-      },
-      {
-        "name": "Helicone",
-        "type": "open-source",
-        "url": "https://www.helicone.ai"
-      },
-      {
-        "name": "Grafana Loki",
-        "type": "open-source",
-        "url": "https://github.com/grafana/loki"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Fluent Bit",
-        "type": "open-source",
-        "url": "https://github.com/fluent/fluent-bit"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      },
-      {
-        "name": "Transcend",
-        "type": "commercial",
-        "url": "https://transcend.io"
-      },
-      {
-        "name": "CookieYes",
-        "type": "open-source",
-        "url": "https://www.cookieyes.com"
-      },
-      {
-        "name": "Osano",
-        "type": "commercial",
-        "url": "https://www.osano.com"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "TrustArc",
-        "type": "commercial",
-        "url": "https://trustarc.com"
-      }
-    ],
     "incidents": [
       {
         "name": "Cursor AI code agent leaking repository secrets via context window",
@@ -42555,63 +40497,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "LlamaIndex",
-        "type": "open-source",
-        "url": "https://www.llamaindex.ai"
-      },
-      {
-        "name": "Guardrails AI",
-        "type": "open-source",
-        "url": "https://github.com/guardrails-ai/guardrails"
-      },
-      {
-        "name": "LLM Guard",
-        "type": "open-source",
-        "url": "https://github.com/protectai/llm-guard"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "ARX Data Anonymization",
-        "type": "open-source",
-        "url": "https://arx.deidentifier.org"
-      },
-      {
-        "name": "Amnesia",
-        "type": "open-source",
-        "url": "https://amnesia.openaire.eu"
-      },
-      {
-        "name": "Google Differential Privacy",
-        "type": "open-source",
-        "url": "https://github.com/google/differential-privacy"
-      },
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
       }
     ],
     "incidents": [
@@ -43572,78 +41457,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "Akamai Workforce Protector (formerly LayerX)",
-        "type": "commercial",
-        "url": "https://www.akamai.com/products/akamai-workforce-protector"
-      },
-      {
-        "name": "Microsoft Intune",
-        "type": "commercial",
-        "url": "https://learn.microsoft.com/en-us/mem/intune/"
-      },
-      {
-        "name": "Carbon Black",
-        "type": "commercial",
-        "url": "https://www.broadcom.com/products/carbon-black"
-      },
-      {
-        "name": "osquery",
-        "type": "open-source",
-        "url": "https://github.com/osquery/osquery"
-      },
-      {
-        "name": "OpenDLP",
-        "type": "open-source",
-        "url": "https://github.com/ezarko/opendlp"
-      },
-      {
-        "name": "CrowdStrike Falcon",
-        "type": "commercial",
-        "url": "https://www.crowdstrike.com"
-      },
-      {
-        "name": "OpenDP",
-        "type": "open-source",
-        "url": "https://opendp.org"
-      },
-      {
-        "name": "PySyft",
-        "type": "open-source",
-        "url": "https://github.com/OpenMined/PySyft"
-      },
-      {
-        "name": "TensorFlow Privacy",
-        "type": "open-source",
-        "url": "https://github.com/tensorflow/privacy"
-      },
-      {
-        "name": "Flower (Federated Learning)",
-        "type": "open-source",
-        "url": "https://flower.ai"
-      },
-      {
-        "name": "Microsoft Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "ARX Data Anonymization",
-        "type": "open-source",
-        "url": "https://arx.deidentifier.org"
-      },
-      {
-        "name": "Opacus",
-        "type": "open-source",
-        "url": "https://opacus.ai"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      }
-    ],
     "incidents": [
       {
         "name": "Italy Garante orders ChatGPT GDPR enforcement — consent and data minimization failures",
@@ -44600,78 +42413,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "OpenTelemetry",
-        "type": "open-source",
-        "url": "https://opentelemetry.io"
-      },
-      {
-        "name": "Resilience4j",
-        "type": "open-source",
-        "url": "https://resilience4j.readme.io"
-      },
-      {
-        "name": "DVC (Data Version Control)",
-        "type": "open-source",
-        "url": "https://github.com/iterative/dvc"
-      },
-      {
-        "name": "MLflow",
-        "type": "open-source",
-        "url": "https://github.com/mlflow/mlflow"
-      },
-      {
-        "name": "Velero",
-        "type": "open-source",
-        "url": "https://github.com/vmware-tanzu/velero"
-      },
-      {
-        "name": "Chaos Monkey",
-        "type": "open-source",
-        "url": "https://github.com/Netflix/chaosmonkey"
-      },
-      {
-        "name": "Fairlearn",
-        "type": "open-source",
-        "url": "https://fairlearn.org"
-      },
-      {
-        "name": "AI Fairness 360",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/AIF360"
-      },
-      {
-        "name": "What-If Tool",
-        "type": "open-source",
-        "url": "https://pair-code.github.io/what-if-tool"
-      },
-      {
-        "name": "Aequitas",
-        "type": "open-source",
-        "url": "https://github.com/dssg/aequitas"
-      },
-      {
-        "name": "IBM AI Fairness 360",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/AIF360"
-      },
-      {
-        "name": "Fiddler AI",
-        "type": "commercial",
-        "url": "https://www.fiddler.ai"
-      },
-      {
-        "name": "Evidently",
-        "url": "https://github.com/evidentlyai/evidently",
-        "type": "open-source"
-      },
-      {
-        "name": "WhyLogs",
-        "url": "https://github.com/whylabs/whylogs",
-        "type": "open-source"
-      }
-    ],
     "incidents": [
       {
         "name": "Meta Galactica model withdrawn after misinformation at launch",
@@ -45575,58 +43316,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "IBM Adversarial Robustness Toolbox",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-      },
-      {
-        "name": "ML Privacy Meter",
-        "type": "open-source",
-        "url": "https://github.com/privacytrustlab/ml_privacy_meter"
-      },
-      {
-        "name": "TensorFlow Privacy",
-        "type": "open-source",
-        "url": "https://github.com/tensorflow/privacy"
-      },
-      {
-        "name": "OpenDP",
-        "type": "open-source",
-        "url": "https://github.com/opendp/opendp"
-      },
-      {
-        "name": "Collibra",
-        "type": "commercial",
-        "url": "https://www.collibra.com"
-      },
-      {
-        "name": "Atlan",
-        "type": "commercial",
-        "url": "https://atlan.com"
-      },
-      {
-        "name": "Apache Atlas",
-        "type": "open-source",
-        "url": "https://atlas.apache.org"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "Alation",
-        "type": "commercial",
-        "url": "https://www.alation.com"
-      },
-      {
-        "name": "ServiceNow GRC",
-        "type": "commercial",
-        "url": "https://www.servicenow.com"
-      }
-    ],
     "incidents": [
       {
         "name": "Synthetic data re-identification — de-anonymized patients from synthetic health records",
@@ -46483,53 +44172,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Label Studio",
-        "type": "open-source",
-        "url": "https://labelstud.io"
-      },
-      {
-        "name": "Scale AI",
-        "type": "commercial",
-        "url": "https://scale.com"
-      },
-      {
-        "name": "Presidio",
-        "type": "open-source",
-        "url": "https://github.com/microsoft/presidio"
-      },
-      {
-        "name": "Great Expectations",
-        "type": "open-source",
-        "url": "https://greatexpectations.io"
-      },
-      {
-        "name": "CycloneDX",
-        "type": "open-source",
-        "url": "https://cyclonedx.org"
-      },
-      {
-        "name": "Sigstore",
-        "type": "open-source",
-        "url": "https://www.sigstore.dev"
-      },
-      {
-        "name": "OWASP Dependency-Check",
-        "type": "open-source",
-        "url": "https://owasp.org/www-project-dependency-check/"
-      },
-      {
-        "name": "OneTrust Vendorpedia",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      },
-      {
-        "name": "ServiceNow VRM",
-        "type": "commercial",
-        "url": "https://www.servicenow.com"
       }
     ],
     "incidents": [
@@ -47539,78 +45181,6 @@ window.CROSSWALK_DATA = [
         ]
       }
     ],
-    "tools": [
-      {
-        "name": "LiteLLM",
-        "type": "open-source",
-        "url": "https://github.com/BerriAI/litellm"
-      },
-      {
-        "name": "Fiddler AI",
-        "type": "commercial",
-        "url": "https://www.fiddler.ai"
-      },
-      {
-        "name": "Watermarking via Watermark-Anything",
-        "type": "open-source",
-        "url": "https://github.com/facebookresearch/watermark-anything"
-      },
-      {
-        "name": "ModelScan",
-        "type": "open-source",
-        "url": "https://github.com/protectai/modelscan"
-      },
-      {
-        "name": "Knockoff Nets detection",
-        "type": "open-source",
-        "url": "https://arxiv.org/abs/1812.02766"
-      },
-      {
-        "name": "Garak",
-        "type": "open-source",
-        "url": "https://github.com/leondz/garak"
-      },
-      {
-        "name": "ART (Adversarial Robustness Toolbox)",
-        "type": "open-source",
-        "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
-      },
-      {
-        "name": "Azure Policy",
-        "type": "commercial",
-        "url": "https://azure.microsoft.com/en-us/products/azure-policy"
-      },
-      {
-        "name": "AWS Config",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/config/"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "Privacera",
-        "type": "commercial",
-        "url": "https://privacera.com"
-      },
-      {
-        "name": "AWS Region Controls / Azure Policy",
-        "type": "commercial",
-        "url": "https://aws.amazon.com/compliance/data-privacy/"
-      },
-      {
-        "name": "Netskope",
-        "type": "commercial",
-        "url": "https://www.netskope.com"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      }
-    ],
     "incidents": [
       {
         "name": "TikTok EU data localization enforcement — Project Clover + EUR 345M GDPR fine",
@@ -48583,68 +46153,6 @@ window.CROSSWALK_DATA = [
         "reviewed_by": [
           "Otto Sulin"
         ]
-      }
-    ],
-    "tools": [
-      {
-        "name": "Great Expectations",
-        "type": "open-source",
-        "url": "https://greatexpectations.io"
-      },
-      {
-        "name": "Deepchecks",
-        "type": "open-source",
-        "url": "https://deepchecks.com"
-      },
-      {
-        "name": "TruLens",
-        "type": "open-source",
-        "url": "https://github.com/truera/trulens"
-      },
-      {
-        "name": "CleanLab",
-        "type": "open-source",
-        "url": "https://github.com/cleanlab/cleanlab"
-      },
-      {
-        "name": "FactScore",
-        "type": "open-source",
-        "url": "https://github.com/shmsw25/FActScore"
-      },
-      {
-        "name": "Cleanlab",
-        "type": "open-source",
-        "url": "https://github.com/cleanlab/cleanlab"
-      },
-      {
-        "name": "RAGAS",
-        "type": "open-source",
-        "url": "https://github.com/explodinggradients/ragas"
-      },
-      {
-        "name": "OneTrust",
-        "type": "commercial",
-        "url": "https://www.onetrust.com"
-      },
-      {
-        "name": "TrustArc",
-        "type": "commercial",
-        "url": "https://trustarc.com"
-      },
-      {
-        "name": "Open Policy Agent",
-        "type": "open-source",
-        "url": "https://www.openpolicyagent.org"
-      },
-      {
-        "name": "Transcend",
-        "type": "commercial",
-        "url": "https://transcend.io"
-      },
-      {
-        "name": "ServiceNow GRC",
-        "type": "commercial",
-        "url": "https://www.servicenow.com"
       }
     ],
     "incidents": [

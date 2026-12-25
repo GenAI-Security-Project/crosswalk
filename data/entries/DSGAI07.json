@@ -927,58 +927,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "Apache Atlas",
-      "type": "open-source",
-      "url": "https://atlas.apache.org"
-    },
-    {
-      "name": "OpenMetadata",
-      "type": "open-source",
-      "url": "https://open-metadata.org"
-    },
-    {
-      "name": "Collibra",
-      "type": "commercial",
-      "url": "https://www.collibra.com"
-    },
-    {
-      "name": "Amundsen",
-      "type": "open-source",
-      "url": "https://github.com/amundsen-io/amundsen"
-    },
-    {
-      "name": "ARX Data Anonymization",
-      "type": "open-source",
-      "url": "https://arx.deidentifier.org"
-    },
-    {
-      "name": "OpenDP",
-      "type": "open-source",
-      "url": "https://opendp.org"
-    },
-    {
-      "name": "Google Differential Privacy",
-      "type": "open-source",
-      "url": "https://github.com/google/differential-privacy"
-    },
-    {
-      "name": "Presidio",
-      "type": "open-source",
-      "url": "https://github.com/microsoft/presidio"
-    },
-    {
-      "name": "Microsoft Presidio",
-      "type": "open-source",
-      "url": "https://github.com/microsoft/presidio"
-    },
-    {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    }
-  ],
   "incidents": [
     {
       "name": "Samsung employees leak source code and meeting notes via ChatGPT",

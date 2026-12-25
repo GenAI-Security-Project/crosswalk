@@ -27,7 +27,7 @@
     },
 
     // Every file repeats the same subsection headings once per entry
-    // (`#### Tools`, `#### Cross-references`, ...). They are unique within
+    // (`#### Cross-references`, `#### Three-tier mitigations`, ...). They are unique within
     // their parent entry, which is what `siblings_only` checks.
     "MD024": { "siblings_only": true },
 

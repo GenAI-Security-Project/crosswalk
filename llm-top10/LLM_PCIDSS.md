@@ -184,13 +184,6 @@ applications and assessors will test for it.
   controls as customised approach evidence where
   standard WAF rules do not cover LLM-specific vectors
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -261,13 +254,6 @@ Environment) and full PCI DSS scope applies.
 - Req 3.3.1: Verify SAD absence in all model artifacts —
   post-training audit of model outputs for SAD patterns
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity and Privilege Abuse
@@ -327,13 +313,6 @@ failure under Req 7 and Req 8.
 - Req 11.3.1: Test excessive agency via injection in
   penetration testing — results documented as CDE
   security testing evidence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -403,13 +382,6 @@ dependency is clean.
 - Customised approach: Document ML SBOM and component
   verification as a customised Req 12.8 monitoring control
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -476,13 +448,6 @@ stage that writes weights, not just the original training corpus.
 - Conduct training pipeline adversarial testing —
   Req 11.3 penetration testing evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory and Context Poisoning
@@ -541,13 +506,6 @@ against LLM applications in CDE are covered under Req 1
 - Req 11.3.1: Conduct adversarial load testing against
   CDE LLM applications — verify rate limiting holds,
   document as penetration testing evidence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
 
 #### Cross-references
 
@@ -609,13 +567,6 @@ payment contexts.
 - Req 11.3.1: Include misinformation scenarios in
   penetration testing for payment advisory LLM — document
   as CDE testing evidence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 
@@ -739,13 +690,6 @@ PCI scope assessments but within CDE data exposure risk.
 - Req 11.3.1: Conduct RBAC bypass testing for all vector
   stores in PCI scope — document as CDE testing evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory and Context Poisoning
@@ -809,13 +753,6 @@ reaches a shell, a browser, or a database.
 - Req 11.3.1: Adversarial output testing against
   specific payment logic consumers — document as
   CDE penetration testing evidence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
 
 #### Cross-references
 

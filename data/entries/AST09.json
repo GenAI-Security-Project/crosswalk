@@ -46,7 +46,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [],
   "incidents": [
     {
       "name": "135,000+ OpenClaw instances internet-exposed with insecure defaults",

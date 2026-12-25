@@ -61,7 +61,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [],
   "incidents": [
     {
       "name": "ClawJacked — any website could take over a local OpenClaw agent via its localhost WebSocket",

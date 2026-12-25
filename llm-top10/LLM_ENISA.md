@@ -168,13 +168,6 @@ For high-risk AI systems (Annex III), Article 15 requires technical
 robustness and cybersecurity — ENISA ASI adversarial testing practices
 are the technical implementation of Article 15 for prompt injection.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -241,13 +234,6 @@ Article 10 data governance obligations apply to all data used in
 training — ENISA DMS practices are the technical implementation
 guidance for Article 10 compliance.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -311,13 +297,6 @@ alignment.
 Article 14 human oversight is the primary EU AI Act article for
 excessive agency — ENISA GOV human oversight practices are the
 technical implementation guidance for Article 14 compliance.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -390,13 +369,6 @@ Article 25 value chain responsibilities and Article 17 quality
 management both require supply chain security documentation — ENISA
 SCS practices provide the technical evidence base.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -467,13 +439,6 @@ Article 9 risk management must cover poisoning as a foreseeable
 attack — ENISA ASI and DMS practices provide the technical controls
 that satisfy Article 9 risk treatment requirements.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -531,13 +496,6 @@ critical operations may constitute a significant incident under
 Article 23 — ENISA L1 availability practices and IRS incident
 response procedures support NIS2 incident notification obligations.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -588,13 +546,6 @@ technical integrity concern (accuracy monitoring, drift detection).
 Article 13 transparency obligations require disclosure of AI system
 limitations — ENISA GOV accuracy policy practices support Article 13
 compliance by defining and communicating accuracy thresholds.
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 
@@ -698,13 +649,6 @@ database practices.
   extraction and unusual query diversity detected
   through AI-specific anomaly detection
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| ML Privacy Meter | Open-source | <https://github.com/privacytrustlab/ml_privacy_meter> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -757,13 +701,6 @@ reaches a shell, a browser, or a database.
 - MON: Monitor LLM output channels for injection
   patterns — AI-specific anomaly detection covering
   output security
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
 
 #### Cross-references
 

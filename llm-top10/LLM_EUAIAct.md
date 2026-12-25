@@ -201,14 +201,6 @@ Violation of Art. 15 technical requirements for high-risk systems:
 up to **€15 million or 3% of global turnover**. Violation of Art. 55
 systemic risk obligations: up to **€35 million or 7% of global turnover**.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -277,14 +269,6 @@ GDPR violations: up to **€20 million or 4% of global turnover**.
 EU AI Act Art. 17 quality management failures: up to
 **€15 million or 3% of global turnover**.
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Private AI | Commercial | <https://private-ai.com> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -340,14 +324,6 @@ article in the entire regulation to this vulnerability.
   risk management — machine-verifiable where possible
 - Red team exercises testing human oversight effectiveness — document
   results as Art. 17 quality management evidence
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -411,14 +387,6 @@ dependency is clean.
 - Establish supply chain incident response — what happens when a
   third-party component is compromised post-deployment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -479,14 +447,6 @@ stage that writes weights, not just the original training corpus.
 - Apply differential privacy in training as an Art. 10 data
   governance measure — document privacy budget
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -541,14 +501,6 @@ continuity.
   document as Art. 15 cybersecurity measure
 - Art. 17: Include availability SLAs in post-market monitoring
   programme — reviewed quarterly against actual operational data
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
 
 #### Cross-references
 
@@ -606,14 +558,6 @@ and Article 13 requires high-risk systems to be sufficiently accurate.
   disinformation to the AI Office without undue delay
 - Deploy automated fact-checking for high-stakes output domains —
   document as Art. 55 systemic risk mitigation measure
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -684,13 +628,6 @@ treat it as a security boundary.
 - Conduct adversarial prompt extraction red team exercises and
   document results as Art. 17 quality management evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -744,14 +681,6 @@ whose outputs rely on retrieval-augmented generation.
   sensitive corpora — document as Art. 15 technical measure
 - Art. 17: Establish vector store integrity monitoring in post-market
   monitoring programme
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
 
 #### Cross-references
 
@@ -811,14 +740,6 @@ reaches a shell, a browser, or a database.
   cybersecurity measure
 - Art. 17: Include output security in product change management
   procedures — any change to output handling triggers re-testing
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
 
 #### Cross-references
 

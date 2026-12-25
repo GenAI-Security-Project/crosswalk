@@ -179,7 +179,6 @@ breach.
 - See also: [DSGAI_SOC2.md](DSGAI_SOC2.md),
   [DSGAI_PCIDSS.md](DSGAI_PCIDSS.md),
   [DSGAI_EUAIAct.md](DSGAI_EUAIAct.md),
-  [DSGAI_AITG.md](../shared/TOOLS.md),
   [DSGAI_MITREATLAS.md](DSGAI_MITREATLAS.md)
 
 ---

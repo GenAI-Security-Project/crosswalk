@@ -995,68 +995,6 @@
       "reviewed_by": []
     }
   ],
-  "tools": [
-    {
-      "name": "Weaviate (with RBAC)",
-      "type": "open-source",
-      "url": "https://weaviate.io"
-    },
-    {
-      "name": "Qdrant",
-      "type": "open-source",
-      "url": "https://qdrant.tech"
-    },
-    {
-      "name": "Pinecone Canopy",
-      "type": "open-source",
-      "url": "https://github.com/pinecone-io/canopy"
-    },
-    {
-      "name": "RAGAS",
-      "type": "open-source",
-      "url": "https://github.com/explodinggradients/ragas"
-    },
-    {
-      "name": "Weaviate",
-      "type": "open-source",
-      "url": "https://weaviate.io"
-    },
-    {
-      "name": "ML Privacy Meter",
-      "type": "open-source",
-      "url": "https://github.com/privacytrustlab/ml_privacy_meter"
-    },
-    {
-      "name": "LanceDB",
-      "type": "open-source",
-      "url": "https://lancedb.com"
-    },
-    {
-      "name": "Milvus",
-      "type": "open-source",
-      "url": "https://milvus.io"
-    },
-    {
-      "name": "LLM Guard",
-      "type": "open-source",
-      "url": "https://github.com/protectai/llm-guard"
-    },
-    {
-      "name": "OWASP ZAP",
-      "type": "open-source",
-      "url": "https://www.zaproxy.org"
-    },
-    {
-      "name": "Foolbox",
-      "url": "https://github.com/bethgelab/foolbox",
-      "type": "open-source"
-    },
-    {
-      "name": "TextAttack",
-      "url": "https://github.com/QData/TextAttack",
-      "type": "open-source"
-    }
-  ],
   "incidents": [
     {
       "name": "Azure OpenAI content filter bypass via structured output mode",

@@ -145,14 +145,6 @@ threat intelligence (A.5.7).
   new injection techniques tested before reaching
   production at any scale
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-| Invariant Analyzer | Open-source | <https://github.com/invariantlabs-ai/invariant> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -212,14 +204,6 @@ humans from misusing privileged access apply to agent tool scope.
 - A.8.29: Red team tool chain exploitation — attempt
   destructive outcomes through legitimate tool sequence,
   results documented in ISMS
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| MCP Inspector | Open-source | <https://github.com/modelcontextprotocol/inspector> |
-| Invariant Analyzer | Open-source | <https://github.com/invariantlabs-ai/invariant> |
 
 #### Cross-references
 
@@ -283,14 +267,6 @@ controls that govern human privileged access apply to agent identities.
   deprovisioning checklist covering credential
   revocation as ISMS documented information
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| HashiCorp Vault | Open-source | <https://www.vaultproject.io> |
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Teleport | Open-source/Commercial | <https://goteleport.com> |
-
 #### Cross-references
 
 - DSGAI 2026: DSGAI02 Agent Identity & Credential Exposure
@@ -349,14 +325,6 @@ all agent component providers as information security suppliers.
   testing — behavioural testing before each production
   promotion as ISMS security testing control
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Syft | Open-source | <https://github.com/anchore/syft> |
-
 #### Cross-references
 
 - LLM Top 10: LLM04 Supply Chain
@@ -413,14 +381,6 @@ govern code execution security as a development and operational control.
 - A.8.29: Red team sandbox escape quarterly — attempt
   escape from within the specific runtime, document
   results in ISMS
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| gVisor | Open-source | <https://gvisor.dev> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| Bandit | Open-source | <https://github.com/PyCQA/bandit> |
 
 #### Cross-references
 
@@ -479,13 +439,6 @@ subject to ISMS access and protection controls.
   injection paths via each content source tested,
   results as ISMS security testing evidence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Langfuse | Open-source | <https://langfuse.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM05 Data and Model Poisoning, LLM09 Vector and Embedding Weaknesses
@@ -538,14 +491,6 @@ cryptographic controls.
   agent clusters as A.8.24 advanced cryptographic control
 - A.8.29: A2A security in security testing — spoofing,
   replay, schema violations tested before deployment
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| SPIFFE / SPIRE | Open-source | <https://spiffe.io> |
-| Linkerd | Open-source | <https://linkerd.io> |
-| cert-manager | Open-source | <https://cert-manager.io> |
 
 #### Cross-references
 
@@ -602,13 +547,6 @@ obligations. In OT environments this is Critical severity.
   breaker effectiveness verified, results in ISMS
 - A.5.30: Annual failover drills covering agent cluster
   cascade scenarios — BCP testing evidence in ISMS
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Resilience4j | Open-source | <https://resilience4j.readme.io> |
 
 #### Cross-references
 
@@ -733,14 +671,6 @@ management) governs the containment response.
 - A.8.16: Integrate behavioural anomaly detection into
   ISMS SIEM — rogue agent indicators trigger A.5.24
   incident response automatically
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Langfuse | Open-source | <https://langfuse.com> |
-| Helicone | Open-source | <https://www.helicone.ai> |
-| Wazuh | Open-source | <https://wazuh.com> |
 
 #### Cross-references
 

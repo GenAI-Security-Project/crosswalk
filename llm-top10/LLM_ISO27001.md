@@ -179,14 +179,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - Document prompt injection controls in ISMS as a formal
   security objective with measurable targets
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -251,14 +243,6 @@ over-permissive RAG retrieval, or improperly sanitised responses.
 - A.8.12: Implement real-time DLP with automated blocking —
   not just alerting — on sensitive pattern detection
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Microsoft Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| Nightfall AI | Commercial | <https://nightfall.ai> |
-| Private AI | Commercial | <https://private-ai.com> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse
@@ -318,14 +302,6 @@ or misaligned goal-following.
 - Conduct red team exercises testing excessive agency via
   indirect prompt injection — document results in ISMS
   security testing records
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
 
 #### Cross-references
 
@@ -400,14 +376,6 @@ dependency is clean.
 - Establish responsible disclosure relationship with LLM
   vendors — defined vulnerability notification SLA
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -478,14 +446,6 @@ stage that writes weights, not just the original training corpus.
 - Include model poisoning in ISMS risk register as a
   formal risk with documented treatment and review cadence
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| IBM Adversarial Robustness Toolbox | Open-source | <https://github.com/Trusted-AI/adversarial-robustness-toolbox> |
-| CleanLab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Great Expectations | Open-source | <https://greatexpectations.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -551,14 +511,6 @@ runaway cost in production LLM deployments.
 - A.5.30: Include LLM availability SLAs in operational policy —
   reviewed quarterly against actual consumption data
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -618,14 +570,6 @@ reputational harm.
   hallucination rates exceed defined thresholds per domain
 - Include misinformation scenarios in ISMS risk register —
   formal risk with defined treatment and measurement criteria
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -703,13 +647,6 @@ treat it as a security boundary.
   reviews — formal security objective with measurable
   extraction resistance targets
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -767,14 +704,6 @@ search poisoning to return attacker-controlled content.
   reconnaissance or extraction activity
 - Conduct adversarial retrieval testing — attempt to
   manipulate retrieval results through crafted queries
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
-| Pinecone Canopy | Open-source | <https://github.com/pinecone-io/canopy> |
 
 #### Cross-references
 
@@ -847,14 +776,6 @@ reaches a shell, a browser, or a database.
   to output handling
 - A.8.28: Include output security in developer training —
   specific module on LLM output injection risks and mitigations
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
 
 #### Cross-references
 

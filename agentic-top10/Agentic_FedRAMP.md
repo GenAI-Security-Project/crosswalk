@@ -170,15 +170,6 @@ hijacking (CA-8), and logging of all agent actions (AU-2).
 - AU-2: Integrate agent action logs into FedRAMP continuous monitoring;
   automate detection of goal drift patterns
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| PyRIT | Open-source | <https://github.com/Azure/PyRIT> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection
@@ -235,15 +226,6 @@ decisions (AU-2).
   enforcement and audit of access policies
 - AU-2: Integrate access decision logs into FedRAMP continuous
   monitoring; automate detection of access control drift
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| AWS IAM / Azure RBAC | Commercial | <https://aws.amazon.com/iam/> |
 
 #### Cross-references
 
@@ -302,15 +284,6 @@ at tool boundaries (AC-3), and incident handling for escalation events (IR-4).
 - IA-2: Implement attestation-based agent identity with hardware-backed
   credentials where feasible
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| SPIFFE/SPIRE | Open-source | <https://spiffe.io> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
-| CyberArk | Commercial | <https://www.cyberark.com> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -368,15 +341,6 @@ development lifecycle for agent systems (SA-3).
   monitoring; reassess on significant change
 - Extend agent SBOM to cover runtime dynamic components — MCP servers
   and tools fetched at execution time
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| CycloneDX | Open-source | <https://cyclonedx.org> |
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Sigstore | Open-source | <https://www.sigstore.dev> |
-| OWASP Dependency-Check | Open-source | <https://owasp.org/www-project-dependency-check/> |
 
 #### Cross-references
 
@@ -437,15 +401,6 @@ sandboxes (SC-7), malicious code protection for agent-generated code
 - SC-7: Implement formal verification of sandbox boundary integrity;
   prove that no code path can escape the execution environment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| gVisor | Open-source | <https://gvisor.dev> |
-| Firecracker | Open-source | <https://firecracker-microvm.github.io> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| E2B | Open-source | <https://e2b.dev> |
-
 #### Cross-references
 
 - LLM Top 10: LLM01 Prompt Injection, LLM03 Excessive Agency
@@ -502,15 +457,6 @@ scanning covering memory infrastructure (RA-5).
   poisoning campaigns across multiple sessions
 - SC-28: Include memory store security in FedRAMP annual assessments;
   document memory architecture in SSP
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate | Open-source | <https://weaviate.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| HashiCorp Vault | Commercial | <https://www.vaultproject.io> |
 
 #### Cross-references
 
@@ -571,15 +517,6 @@ boundary (AC-3), and comprehensive tool invocation logging (AU-2).
 - AC-6: Include tool chain security in FedRAMP penetration testing;
   test for harmful combinations specific to your deployment
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Open Policy Agent | Open-source | <https://www.openpolicyagent.org> |
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
-
 #### Cross-references
 
 - LLM Top 10: LLM03 Excessive Agency
@@ -637,15 +574,6 @@ strategy covering automation risk (PM-9).
   beyond defined boundaries
 - PM-9: Include cascading automation risk in FedRAMP risk assessment;
   document multi-agent architecture in SSP
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Istio | Open-source | <https://istio.io> |
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| PagerDuty | Commercial | <https://www.pagerduty.com> |
 
 #### Cross-references
 
@@ -707,15 +635,6 @@ agent decisions (AU-6).
 - SI-4: Deploy advanced behaviour analysis for agentic systems;
   detect subtle capability emergence over time
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LangSmith | Commercial | <https://smith.langchain.com> |
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| PyRIT | Open-source | <https://github.com/Azure/PyRIT> |
-
 #### Cross-references
 
 - LLM Top 10: LLM07 Misinformation
@@ -773,15 +692,6 @@ failures (IR-4).
   verify fallback procedures under realistic conditions
 - SA-9: Include dependency provider security posture in FedRAMP
   continuous monitoring
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| OpenTelemetry | Open-source | <https://opentelemetry.io> |
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| PagerDuty | Commercial | <https://www.pagerduty.com> |
-| Istio | Open-source | <https://istio.io> |
 
 #### Cross-references
 

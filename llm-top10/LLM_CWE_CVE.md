@@ -143,14 +143,6 @@ invisible-Unicode carriers survive review of the rendered interface.
 - Implement cryptographically signed system prompts
 - Deploy independent input + output + action guardrail layers
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Garak | Open-source | <https://github.com/leondz/garak> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Rebuff | Open-source | <https://github.com/protectai/rebuff> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack, ASI02 Tool Misuse
@@ -202,14 +194,6 @@ or improperly sanitised responses.
 - Implement machine unlearning for targeted removal of sensitive data from weights
 - Conduct model inversion red team exercises to validate disclosure boundaries
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Presidio | Open-source | <https://github.com/microsoft/presidio> |
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI03 Identity & Privilege Abuse, ASI06 Memory & Context Poisoning
@@ -250,13 +234,6 @@ when manipulated through prompt injection or misaligned goal-following.
 
 - Formally specify permitted action graphs — only pre-approved sequences execute
 - Conduct red team exercises targeting excessive agency via indirect injection
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Guardrails AI | Open-source | <https://github.com/guardrails-ai/guardrails> |
-| NeMo Guardrails | Open-source | <https://github.com/NVIDIA/NeMo-Guardrails> |
 
 #### Cross-references
 
@@ -312,14 +289,6 @@ dependency is clean.
 - Implement reproducible training pipelines with verified source data
 - Deploy model provenance verification at inference time
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| ModelScan | Open-source | <https://github.com/protectai/modelscan> |
-| Syft | Open-source | <https://github.com/anchore/syft> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI04 Agentic Supply Chain Vulnerabilities
@@ -373,14 +342,6 @@ stage that writes weights, not just the original training corpus.
 - Implement certified data provenance with cryptographic attestation
 - Deploy differential privacy in training to limit influence of poisoned samples
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Cleanlab | Open-source | <https://github.com/cleanlab/cleanlab> |
-| Great Expectations | Open-source | <https://github.com/great-expectations/great_expectations> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI06 Memory & Context Poisoning
@@ -429,14 +390,6 @@ resulting in denial of service or runaway cost.
 - Deploy sponge example detection
 - Conduct load testing with adversarial inputs maximising cost and latency
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Kong Gateway | Open-source | <https://github.com/Kong/kong> |
-| LiteLLM | Open-source | <https://github.com/BerriAI/litellm> |
-| Nginx (rate limiting) | Open-source | <https://nginx.org> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI08 Cascading Agent Failures
@@ -476,14 +429,6 @@ or downstream systems act upon.
 
 - Build automated fact-checking pipelines for high-stakes outputs
 - Deploy adversarial probing to identify frequent hallucination topics
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| TruLens | Open-source | <https://github.com/truera/trulens> |
-| RAGAS | Open-source | <https://github.com/explodinggradients/ragas> |
-| DeepEval | Open-source | <https://github.com/confident-ai/deepeval> |
 
 #### Cross-references
 
@@ -542,13 +487,6 @@ treat it as a security boundary.
 - Implement system prompt tokenisation with runtime resolution
 - Deploy output classifiers blocking responses containing system prompt content
 
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| LLM Guard | Open-source | <https://github.com/protectai/llm-guard> |
-| Garak | Open-source | <https://github.com/leondz/garak> |
-
 #### Cross-references
 
 - Agentic Top 10: ASI01 Agent Goal Hijack
@@ -588,13 +526,6 @@ and inference of sensitive information from embeddings.
 
 - Conduct embedding inversion red team exercises
 - Implement differential privacy in embedding generation for sensitive corpora
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| Weaviate (with RBAC) | Open-source | <https://weaviate.io> |
-| Qdrant | Open-source | <https://qdrant.tech> |
 
 #### Cross-references
 
@@ -650,14 +581,6 @@ reaches a shell, a browser, or a database.
 
 - Conduct DAST on all interfaces consuming LLM output
 - Include output injection scenarios in the adversarial test suite
-
-#### Tools
-
-| Tool | Type | Link |
-|---|---|---|
-| DOMPurify | Open-source | <https://github.com/cure53/DOMPurify> |
-| Semgrep | Open-source | <https://semgrep.dev> |
-| OWASP ZAP | Open-source | <https://www.zaproxy.org> |
 
 #### Cross-references
 

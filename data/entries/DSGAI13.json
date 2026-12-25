@@ -916,68 +916,6 @@
       ]
     }
   ],
-  "tools": [
-    {
-      "name": "Weaviate (with RBAC)",
-      "type": "open-source",
-      "url": "https://weaviate.io"
-    },
-    {
-      "name": "Qdrant (with API key auth)",
-      "type": "open-source",
-      "url": "https://qdrant.tech"
-    },
-    {
-      "name": "OWASP ZAP",
-      "type": "open-source",
-      "url": "https://www.zaproxy.org"
-    },
-    {
-      "name": "Weaviate",
-      "type": "open-source",
-      "url": "https://github.com/weaviate/weaviate"
-    },
-    {
-      "name": "Qdrant",
-      "type": "open-source",
-      "url": "https://github.com/qdrant/qdrant"
-    },
-    {
-      "name": "Immuta",
-      "type": "commercial",
-      "url": "https://www.immuta.com"
-    },
-    {
-      "name": "Privacera",
-      "type": "commercial",
-      "url": "https://privacera.com"
-    },
-    {
-      "name": "Apache Ranger",
-      "type": "open-source",
-      "url": "https://ranger.apache.org"
-    },
-    {
-      "name": "Collibra",
-      "type": "commercial",
-      "url": "https://www.collibra.com"
-    },
-    {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    },
-    {
-      "name": "OpenTelemetry",
-      "type": "open-source",
-      "url": "https://opentelemetry.io"
-    },
-    {
-      "name": "Splunk",
-      "type": "commercial",
-      "url": "https://www.splunk.com"
-    }
-  ],
   "incidents": [
     {
       "name": "Clearview AI biometric bias — $50M class action settlement",
