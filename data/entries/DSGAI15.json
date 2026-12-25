@@ -1,6 +1,6 @@
 {
   "id": "DSGAI15",
-  "name": "Over-Broad Context Windows",
+  "name": "Over-Broad Context Windows & Prompt Over-Sharing",
   "source_list": "DSGAI-2026",
   "version": "2026-Q3",
   "severity": "High",

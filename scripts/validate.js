@@ -1106,6 +1106,53 @@ function checkVerificationData() {
   return r.errors.length === 0;
 }
 
+// ─── DSGAI 2026 v1.0 official title guard (issue #446) ───────────────────────
+// Guards against shortened or reworded DSGAI entry names drifting from the
+// published OWASP GenAI Data Security Risks and Mitigations 2026 v1.0 titles.
+const CANONICAL_DSGAI_TITLES = {
+  DSGAI01: 'Sensitive Data Leakage',
+  DSGAI02: 'Agent Identity & Credential Exposure',
+  DSGAI03: 'Shadow AI & Unsanctioned Data Flows',
+  DSGAI04: 'Data, Model & Artifact Poisoning',
+  DSGAI05: 'Data Integrity & Validation Failures',
+  DSGAI06: 'Tool, Plugin & Agent Data Exchange Risks',
+  DSGAI07: 'Data Governance, Lifecycle & Classification for AI Systems',
+  DSGAI08: 'Non-Compliance & Regulatory Violations',
+  DSGAI09: 'Multimodal Capture & Cross-Channel Data Leakage',
+  DSGAI10: 'Synthetic Data, Anonymization & Transformation Pitfalls',
+  DSGAI11: 'Cross-Context & Multi-User Conversation Bleed',
+  DSGAI12: 'Unsafe Natural-Language Data Gateways (LLM-to-SQL/Graph)',
+  DSGAI13: 'Vector Store Platform Data Security',
+  DSGAI14: 'Excessive Telemetry & Monitoring Leakage',
+  DSGAI15: 'Over-Broad Context Windows & Prompt Over-Sharing',
+  DSGAI16: 'Endpoint & Browser Assistant Overreach',
+  DSGAI17: 'Data Availability & Resilience Failures in AI Pipelines',
+  DSGAI18: 'Inference & Data Reconstruction',
+  DSGAI19: 'Human-in-the-Loop & Labeler Overexposure',
+  DSGAI20: 'Model Exfiltration & IP Replication',
+  DSGAI21: 'Disinformation & Integrity Attacks via Data Poisoning',
+};
+
+function checkDsgaOfficialTitles() {
+  const entriesDir = path.join(ROOT, 'data', 'entries');
+  let bad = 0;
+  for (const [id, expected] of Object.entries(CANONICAL_DSGAI_TITLES)) {
+    const fp = path.join(entriesDir, `${id}.json`);
+    if (!fs.existsSync(fp)) {
+      fail('DSGAI titles', `Missing generated entry file data/entries/${id}.json`);
+      bad++;
+      continue;
+    }
+    const entry = JSON.parse(fs.readFileSync(fp, 'utf8'));
+    if (entry.name !== expected) {
+      fail('DSGAI titles', `${id}: expected "${expected}", got "${entry.name}"`);
+      bad++;
+    }
+  }
+  if (!bad) pass('DSGAI titles', 'All 21 DSGAI entry names match the official 2026 v1.0 titles');
+  return bad === 0;
+}
+
 function run() {
   const args       = process.argv.slice(2);
   const quickMode  = args.includes('--quick');
@@ -1159,6 +1206,7 @@ function run() {
     checkIncidentIds();
     checkEvidence();
     checkVerificationData();
+    checkDsgaOfficialTitles();
   }
 
   // Encoding guard — mapping files plus the shared/root markdown they link to

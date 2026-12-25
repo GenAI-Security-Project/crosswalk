@@ -1,6 +1,6 @@
 {
   "id": "DSGAI19",
-  "name": "Human-in-Loop and Labeler Overexposure",
+  "name": "Human-in-the-Loop & Labeler Overexposure",
   "source_list": "DSGAI-2026",
   "version": "2026-Q3",
   "severity": "Medium",

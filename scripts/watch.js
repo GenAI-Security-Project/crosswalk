@@ -269,7 +269,7 @@ async function watchOwasp(state, sinceOverride) {
 const ARXIV_HINT_RULES = [
   { re: /\bprompt injection\b|\bjailbreak/,            ids: { LLM01: 'Prompt Injection' } },
   { re: /\b(data|model|training|rag|knowledge) poisoning\b|\bpoisoning attack/,
-    ids: { LLM05: 'Data and Model Poisoning', DSGAI04: 'Data Model and Artifact Poisoning' } },
+    ids: { LLM05: 'Data and Model Poisoning', DSGAI04: 'Data, Model & Artifact Poisoning' } },
   { re: /\bmemory\b.*\bagent|\bagent\b.*\bmemory\b|\bcontext poisoning\b/,
     ids: { ASI06: 'Memory and Context Poisoning' } },
   { re: /\btool (misuse|abuse|call)|\bagentic\b|\bllm agents?\b|\bai agents?\b/,
