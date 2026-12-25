@@ -2,7 +2,7 @@
   OWASP GenAI Crosswalk
   File    : docs/TRIAGE_RULES.md
   Purpose : Where an incoming item goes — incident, benchmark catalogue, or noted and closed
-  Version : 1.2.0 — 2026-11-25
+  Version : 1.3.0 — 2026-12-20
   License : CC BY-SA 4.0
 -->
 
@@ -55,6 +55,12 @@ What a catalogue row is not: it is not a profile this repository runs, not a thr
 this repository sets, and not a reproduction of anyone's results. Benchmarks are
 published with their own harness and licence, and a pass mark for someone else's
 benchmark is theirs to set.
+
+The benchmark has to test a **GenAI risk**: a risk to the system or caused by it, which
+an OWASP entry describes. A benchmark that measures how well an agent performs a
+security task, such as finding vulnerabilities in code or migrating to post-quantum
+cryptography, measures capability and is noted and closed. (Maintainer ruling,
+2026-12-20, on CyberPlayground in #457 and PQCMigrate-Bench in #452.)
 
 A defense paper that also introduces a **named** benchmark gets a row for the benchmark;
 the defense itself is noted. The row names the authors' own defense evaluated on it.
