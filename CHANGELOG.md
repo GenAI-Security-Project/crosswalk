@@ -109,6 +109,10 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- **`npm run inventory` erased verified framework totals.** `scripts/inventory-completeness.js` runs in
+  `npm run ci` and rebuilt every `inventory_completeness` block, so totals counted by hand (MAESTRO, MITRE
+  ATLAS, NIST AI 600-1, NIST AI RMF, OWASP ASVS) went back to `null` in the working tree. A block that has a
+  `total` is now kept as written, with a warning if the registry's controls no longer match it.
 - **AISVS 1.01 follow-ups to #380.** The three-tier mitigation lists under each AISVS table now match the
   1.01 tables above them. They had kept the 1.0 lists: 24 new requirements were missing, 21 bullets carried 1.0
   wording, 10.3.3 and 10.2.7 sat in Tier 2 after being re-levelled to L1, and two bullets cited rows that had been
