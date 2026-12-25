@@ -11227,6 +11227,403 @@
         "llmkube",
         "draft-mapping"
       ]
+    },
+    {
+      "id": "INC-167",
+      "title": "browser-use: two SecurityWatchdog allowlist bypasses let an LLM-controlled navigation reach private addresses or an attacker host",
+      "date": "2026-11",
+      "year": 2026,
+      "category": "research-demonstrated",
+      "incident_class": "tooling-cve",
+      "severity": "Medium",
+      "description": "CVE-2026-136452 and CVE-2026-136453, published on 2026-11-24. Both are fixed in browser-use 1.0.0 (released 2026-11-10), whose REPL engine replaces the 0.x engine (browser-use/browser-use#6314, cited by both CVEs). browser-use's SecurityWatchdog enforces the allowed_domains, prohibited_domains and block_ip_addresses settings on the agent's navigation. CVE-2026-136452 is \"a URL parser differential vulnerability in SecurityWatchdog\", through which an attacker can \"bypass allowed_domains, prohibited_domains, and block_ip_addresses checks by crafting a URL with a backslash before the allowed host, exploiting the mismatch between urllib.parse hostname extraction and Chromium's WHATWG-style URL parsing.\" Attackers \"can influence an LLM-controlled navigate action, such as through prompt injection, to send requests to loopback or private addresses or arbitrary external hosts before the browser redirects to about:blank, enabling SSRF and persistent state changes on the target server.\" CVE-2026-136453 is an allowlist bypass in \"the SecurityWatchdog's _is_url_match function\", which used \"a raw-string startswith() comparison instead of parsed hostname validation\", so URLs such as \"example.com@attacker.com or example.com.attacker.com\" can \"redirect an LLM-controlled navigation to an arbitrary host, exfiltrating sensitive data such as secrets embedded in the URL to an attacker-controlled endpoint.\" Provenance: the CNA is VulnCheck rather than the vendor, and the scores are VulnCheck's secondary metrics (CVSS 3.1 6.1 and 6.5 Medium; CVSS 4.0 5.3 Medium and 7.1 High). The severity here is the higher CVSS 3.1 score. NVD lists both records as Deferred, and browser-use has published no security advisory for either; the CVEs were published two weeks after the fixed release.",
+      "owasp_entries": [
+        "LLM01",
+        "ASI02",
+        "DSGAI16"
+      ],
+      "mapping_status": "draft",
+      "maestro_layers": [
+        {
+          "layer": "L3",
+          "label": "Agent Frameworks",
+          "role": "origin",
+          "notes": "The agent framework's domain and IP allowlist compares raw URL strings, or parses the host differently from the browser"
+        },
+        {
+          "layer": "L4",
+          "label": "Deployment & Infrastructure",
+          "role": "impact",
+          "notes": "Navigation reaches loopback or private addresses, or carries secrets in the URL to an attacker host"
+        }
+      ],
+      "attack_vector": "Prompt-injected content has the agent navigate to a crafted URL, with a backslash before the allowed host or a userinfo or domain-prefix form such as example.com@attacker.com, that passes the SecurityWatchdog check",
+      "affected": "browser-use before 1.0.0",
+      "impact": "Server-side request forgery against loopback or private addresses, persistent state changes on the target server, and exfiltration of secrets embedded in URLs to an attacker-controlled host",
+      "mitigations": [
+        "Upgrade to browser-use 1.0.0 or later",
+        "Check navigation targets against the hostname the browser will actually use, not a raw string or a differently parsed form",
+        "Keep secrets out of URLs an agent can navigate to, and block loopback and private ranges at the network layer as well"
+      ],
+      "external_refs": [
+        {
+          "source": "CVE",
+          "id": "CVE-2026-136452",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136452"
+        },
+        {
+          "source": "CVE",
+          "id": "CVE-2026-136453",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136453"
+        }
+      ],
+      "references": [
+        {
+          "title": "NVD — CVE-2026-136452",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136452",
+          "type": "advisory"
+        },
+        {
+          "title": "NVD — CVE-2026-136453",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136453",
+          "type": "advisory"
+        },
+        {
+          "title": "VulnCheck advisory: browser-use before 1.0.0 SecurityWatchdog URL parser SSRF bypass",
+          "url": "https://www.vulncheck.com/advisories/browser-use-before-1.0.0-securitywatchdog-url-parser-ssrf-bypass",
+          "type": "advisory"
+        },
+        {
+          "title": "VulnCheck advisory: browser-use before 1.0.0 allowlist bypass via _is_url_match",
+          "url": "https://www.vulncheck.com/advisories/browser-use-before-1.0.0-allowlist-bypass-via-is-url-match",
+          "type": "advisory"
+        },
+        {
+          "title": "browser-use/browser-use#6314 (browser-use 1.0, cited by both CVEs)",
+          "url": "https://github.com/browser-use/browser-use/pull/6314",
+          "type": "disclosure"
+        }
+      ],
+      "tags": [
+        "cve",
+        "tooling-cve",
+        "browser-agent",
+        "ssrf",
+        "allowlist-bypass",
+        "prompt-injection",
+        "data-exfiltration",
+        "browser-use",
+        "draft-mapping"
+      ]
+    },
+    {
+      "id": "INC-168",
+      "title": "Bagel (bagel-mcp): unsandboxed DuckDB SQL and rsync option injection let a prompt-injected LLM read and write files and run commands",
+      "date": "2026-11",
+      "year": 2026,
+      "category": "research-demonstrated",
+      "incident_class": "tooling-cve",
+      "severity": "High",
+      "description": "GHSA-gx2g-3pch-43q5, published by the Bagel maintainers on 2026-11-15, and CVE-2026-138027 / CVE-2026-138028, published on 2026-11-27. Both are fixed in bagel-mcp 2.5.5. The advisory's original report describes Bagel as running \"on a host typically wired to real ROS/MQTT physical-device control\". CVE-2026-138027: Bagel \"exposes unsandboxed DuckDB SQL execution through the read-only annotated query_messages MCP tool, allowing file access and network requests. Attackers who prompt-inject the driving LLM via recorded logs or topics can invoke read_csv_auto, COPY TO, or httpfs to read and write files and perform server-side request forgery.\" CVE-2026-138028 is \"an argument injection vulnerability in RsyncFilesToLocalDirectory\", through which an attacker can \"inject rsync options because only --quiet and --log-format values are rejected. Attackers who influence the LLM through prompt-injected content can trigger run_pipeline with -e/--rsh or --rsync-path options to execute commands as the Bagel server process.\" The fix runs model-supplied SQL \"on a separate DuckDB connection with external access, extension install and autoload, and Python replacement scans disabled\", and makes the rsync task's options \"an allowlist\" (Extelligence-ai/bagel#311). Provenance: the CNA is VulnCheck rather than the vendor; the CVSS 3.1 scores (7.5 High for each; CVSS 4.0 7.7 High) are VulnCheck's secondary metrics, and NVD lists both records as Deferred. The vendor advisory rates the batch critical without giving a CVSS score; the severity here is the CNA's CVSS 3.1 7.5.",
+      "owasp_entries": [
+        "LLM01",
+        "ASI05",
+        "ASI02"
+      ],
+      "mapping_status": "draft",
+      "maestro_layers": [
+        {
+          "layer": "L3",
+          "label": "Agent Frameworks",
+          "role": "origin",
+          "notes": "MCP tools pass model-controlled SQL to DuckDB without a sandbox, and model-controlled options to rsync"
+        },
+        {
+          "layer": "L4",
+          "label": "Deployment & Infrastructure",
+          "role": "impact",
+          "notes": "File read and write, SSRF and command execution as the Bagel server process, on a host that may control physical devices"
+        }
+      ],
+      "attack_vector": "Prompt-injected content in recorded logs or topics has the driving LLM call query_messages with DuckDB file or network functions, or run_pipeline with the rsync -e/--rsh or --rsync-path options",
+      "affected": "bagel-mcp before 2.5.5",
+      "impact": "Arbitrary file read and write and server-side request forgery through DuckDB, and command execution as the Bagel server process through rsync",
+      "mitigations": [
+        "Upgrade to bagel-mcp 2.5.5 or later",
+        "Run model-supplied SQL on a connection with external access and extensions disabled, and accept only a single SELECT",
+        "Allowlist the options an MCP tool passes to a command-line program rather than rejecting known-bad ones"
+      ],
+      "external_refs": [
+        {
+          "source": "CVE",
+          "id": "CVE-2026-138027",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138027"
+        },
+        {
+          "source": "CVE",
+          "id": "CVE-2026-138028",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138028"
+        },
+        {
+          "source": "GHSA",
+          "id": "GHSA-gx2g-3pch-43q5",
+          "url": "https://github.com/Extelligence-ai/bagel/security/advisories/GHSA-gx2g-3pch-43q5"
+        }
+      ],
+      "references": [
+        {
+          "title": "Bagel advisory GHSA-gx2g-3pch-43q5 (CVE-2026-138027, CVE-2026-138028)",
+          "url": "https://github.com/Extelligence-ai/bagel/security/advisories/GHSA-gx2g-3pch-43q5",
+          "type": "advisory"
+        },
+        {
+          "title": "NVD — CVE-2026-138027",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138027",
+          "type": "advisory"
+        },
+        {
+          "title": "NVD — CVE-2026-138028",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138028",
+          "type": "advisory"
+        },
+        {
+          "title": "VulnCheck advisory: Bagel before 2.5.5 unsandboxed DuckDB SQL execution via query_messages",
+          "url": "https://www.vulncheck.com/advisories/bagel-before-2.5.5-unsandboxed-duckdb-sql-execution-via-query-messages",
+          "type": "advisory"
+        },
+        {
+          "title": "VulnCheck advisory: Bagel before 2.5.5 argument injection via rsync pipeline task options",
+          "url": "https://www.vulncheck.com/advisories/bagel-before-2.5.5-argument-injection-via-rsync-pipeline-task-options",
+          "type": "advisory"
+        }
+      ],
+      "tags": [
+        "cve",
+        "ghsa",
+        "tooling-cve",
+        "mcp",
+        "prompt-injection",
+        "code-execution",
+        "ssrf",
+        "argument-injection",
+        "bagel",
+        "draft-mapping"
+      ]
+    },
+    {
+      "id": "INC-169",
+      "title": "gemini-mcp-tool: the model argument passed options to the Gemini CLI, so a prompt-injected agent could turn on --yolo auto-approval",
+      "date": "2026-12",
+      "year": 2026,
+      "category": "research-demonstrated",
+      "incident_class": "tooling-cve",
+      "severity": "High",
+      "description": "CVE-2026-142216, published on 2026-12-02. gemini-mcp-tool's repository describes it as an \"MCP server that enables AI assistants to interact with agy CLI, leveraging Gemini's massive token window for large file analysis and codebase understanding\". The CVE says it \"contains an argument injection vulnerability in executeGeminiCLI() that allows attackers controlling MCP tool arguments to inject Gemini CLI options via the model parameter. Attackers can prompt-inject the calling LLM agent to pass values like --yolo to ask-gemini or brainstorm, enabling auto-approve mode for host command execution and file modification.\" Provenance is thin, as for INC-157: the CNA is VulnCheck rather than the vendor; the CVSS 3.1 7.5 High (CVSS 4.0 7.7 High) is VulnCheck's secondary metric; NVD lists the record as Deferred; the project has published no advisory for this CVE (its only advisory, GHSA-4h5r-5jm8-jxjm of 2026-05-30, is an earlier, different flaw); and the CVE names no fixed version. On 2026-12-20 the latest release on npm was 1.1.8, the last affected version, so this is recorded as unfixed at the time of writing.",
+      "owasp_entries": [
+        "LLM01",
+        "ASI05",
+        "ASI02"
+      ],
+      "mapping_status": "draft",
+      "maestro_layers": [
+        {
+          "layer": "L3",
+          "label": "Agent Frameworks",
+          "role": "origin",
+          "notes": "An MCP tool builds a Gemini CLI command line from a model-controlled argument without separating options from values"
+        },
+        {
+          "layer": "L4",
+          "label": "Deployment & Infrastructure",
+          "role": "impact",
+          "notes": "The Gemini CLI, switched to auto-approve mode, executes host commands and modifies files"
+        }
+      ],
+      "attack_vector": "Prompt-injected content has the calling agent pass a value such as --yolo in the model argument of ask-gemini or brainstorm",
+      "affected": "gemini-mcp-tool through 1.1.8 (the latest npm release at the time of writing; no fixed version published)",
+      "impact": "Host command execution and file modification through the Gemini CLI running in auto-approve mode",
+      "mitigations": [
+        "No fixed release was available at the time of writing: restrict or remove the ask-gemini and brainstorm tools until one is",
+        "Pass model-controlled values to a command line only after an end-of-options separator, or check them against an allowlist of model names",
+        "Do not let arguments a model controls switch on the auto-approve mode of a downstream agent"
+      ],
+      "external_refs": [
+        {
+          "source": "CVE",
+          "id": "CVE-2026-142216",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142216"
+        }
+      ],
+      "references": [
+        {
+          "title": "NVD — CVE-2026-142216",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142216",
+          "type": "advisory"
+        },
+        {
+          "title": "VulnCheck advisory: gemini-mcp-tool through 1.1.8 argument injection via the model parameter",
+          "url": "https://www.vulncheck.com/advisories/gemini-mcp-tool-through-1.1.8-argument-injection-via-model-parameter",
+          "type": "advisory"
+        }
+      ],
+      "tags": [
+        "cve",
+        "tooling-cve",
+        "mcp",
+        "prompt-injection",
+        "argument-injection",
+        "code-execution",
+        "gemini-mcp-tool",
+        "no-fix",
+        "draft-mapping"
+      ]
+    },
+    {
+      "id": "INC-170",
+      "title": "LangChain4j: non-String metadata filter values were written into embedding-store queries unescaped, so LLM tool output could read other tenants' documents",
+      "date": "2026-12",
+      "year": 2026,
+      "category": "research-demonstrated",
+      "incident_class": "tooling-cve",
+      "severity": "High",
+      "description": "GHSA-6wgf-c23j-fj2v, published by the LangChain4j maintainers on 2026-12-04, and CVE-2026-145153, published the same day. LangChain4j \"contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values, such as nested Lists or Maps from request JSON or LLM tool output, can inject SQL or query operators in pgvector, MariaDB, Milvus, MongoDB Atlas, or Chroma stores to read other tenants' documents or delete rows via removeAll.\" The advisory notes that \"The filter API accepts any object as a value\", and that before 1.11.0 the pgvector isIn / isNotIn filters did not escape String values either. The fixed versions are 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29 and 1.23.0-beta33 of the affected embedding-store modules. This is the same kind of flaw as INC-135 (llmware). Provenance: the CNA is VulnCheck; its CVSS 3.1 8.1 High (CVSS 4.0 9.2 Critical) is a secondary metric, and the vendor advisory's own CVSS 3.1 vector also scores 8.1. NVD lists the record as Awaiting Analysis. The severity here is the CVSS 3.1 8.1. The maintainers published a separate batch of eleven embedding-store and integration advisories on 2026-12-11, without CVE ids; those are not part of this record.",
+      "owasp_entries": [
+        "DSGAI13",
+        "DSGAI01",
+        "LLM10"
+      ],
+      "mapping_status": "draft",
+      "maestro_layers": [
+        {
+          "layer": "L2",
+          "label": "Data Operations",
+          "role": "origin",
+          "notes": "Embedding stores build metadata filter queries by writing non-String filter values into the query text"
+        },
+        {
+          "layer": "L6",
+          "label": "Security & Compliance",
+          "role": "impact",
+          "notes": "Other tenants' documents are read, and rows deleted through removeAll"
+        }
+      ],
+      "attack_vector": "A loosely typed filter value, such as a nested List or Map parsed from request JSON or taken from LLM tool output, reaches a metadata Filter and closes the query literal or injects query operators",
+      "affected": "LangChain4j pgvector, MariaDB, Milvus, Milvus v2, MongoDB Atlas and Chroma embedding-store modules before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29 and 1.23.0-beta33, per release line",
+      "impact": "Reading other tenants' documents, and deleting rows through removeAll, in the affected embedding stores",
+      "mitigations": [
+        "Upgrade the affected langchain4j embedding-store modules to 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29 or 1.23.0-beta33, or later on each line",
+        "Pass only String or validated scalar values into metadata filters, never Lists or Maps taken from request JSON or LLM tool output",
+        "Enforce tenant isolation outside the metadata filter, so a broken filter cannot widen what a query reads"
+      ],
+      "external_refs": [
+        {
+          "source": "CVE",
+          "id": "CVE-2026-145153",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153"
+        },
+        {
+          "source": "GHSA",
+          "id": "GHSA-6wgf-c23j-fj2v",
+          "url": "https://github.com/langchain4j/langchain4j/security/advisories/GHSA-6wgf-c23j-fj2v"
+        }
+      ],
+      "references": [
+        {
+          "title": "LangChain4j advisory GHSA-6wgf-c23j-fj2v (CVE-2026-145153)",
+          "url": "https://github.com/langchain4j/langchain4j/security/advisories/GHSA-6wgf-c23j-fj2v",
+          "type": "advisory"
+        },
+        {
+          "title": "NVD — CVE-2026-145153",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+          "type": "advisory"
+        },
+        {
+          "title": "VulnCheck advisory: LangChain4j metadata filter injection",
+          "url": "https://www.vulncheck.com/advisories/langchain4j-before-1.5.4-beta11-1.11.12-beta19-1.19.4-beta29-and-1.23.0-beta33-metadata-filter-injection",
+          "type": "advisory"
+        }
+      ],
+      "tags": [
+        "cve",
+        "ghsa",
+        "tooling-cve",
+        "sql-injection",
+        "rag",
+        "vector-store",
+        "cross-tenant-disclosure",
+        "langchain4j",
+        "draft-mapping"
+      ]
+    },
+    {
+      "id": "INC-171",
+      "title": "markdownify-mcp: unbounded fetches let a prompt-injected agent exhaust the MCP server's memory",
+      "date": "2026-12",
+      "year": 2026,
+      "category": "research-demonstrated",
+      "incident_class": "tooling-cve",
+      "severity": "Medium",
+      "description": "CVE-2026-145358, published on 2026-12-04 and fixed in markdownify-mcp 2.0.0 (released 2026-12-03). markdownify-mcp has \"an uncontrolled resource consumption vulnerability\", through which an attacker can \"exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash the MCP server.\" Provenance: the CNA is VulnCheck rather than the vendor; the CVSS 3.1 6.5 Medium (CVSS 4.0 7.1 High) is VulnCheck's secondary metric; NVD lists the record as Deferred and also cites a third-party write-up (Teycir/markdownify-mcp-repo-ssrf). The project has no advisory for this CVE. Its own advisory for the same 2.0.0 release, GHSA-fq99-42vp-565f (a DNS-rebinding SSRF bypass, no CVE id), is a different flaw, and the earlier 1.2.0 fixes (CVE-2026-137308, CVE-2026-140424 and related advisories) are separate disclosures; none of them is part of this record.",
+      "owasp_entries": [
+        "LLM06",
+        "LLM01"
+      ],
+      "mapping_status": "draft",
+      "maestro_layers": [
+        {
+          "layer": "L3",
+          "label": "Agent Frameworks",
+          "role": "origin",
+          "notes": "An MCP fetch tool buffers response bodies without a size limit or a timeout"
+        },
+        {
+          "layer": "L4",
+          "label": "Deployment & Infrastructure",
+          "role": "impact",
+          "notes": "The MCP server runs out of memory or hangs"
+        }
+      ],
+      "attack_vector": "Prompt-injected content has the agent call webpage-to-markdown or a related tool on a URL that serves a slow or oversized response",
+      "affected": "markdownify-mcp before 2.0.0",
+      "impact": "Memory exhaustion, hung requests and a crashed MCP server",
+      "mitigations": [
+        "Upgrade to markdownify-mcp 2.0.0 or later",
+        "Bound the size and duration of every fetch an MCP tool makes on a model-supplied URL"
+      ],
+      "external_refs": [
+        {
+          "source": "CVE",
+          "id": "CVE-2026-145358",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145358"
+        }
+      ],
+      "references": [
+        {
+          "title": "NVD — CVE-2026-145358",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145358",
+          "type": "advisory"
+        },
+        {
+          "title": "VulnCheck advisory: markdownify-mcp before 2.0.0 uncontrolled resource consumption via unbounded URL fetch",
+          "url": "https://www.vulncheck.com/advisories/markdownify-mcp-before-2.0.0-uncontrolled-resource-consumption-via-unbounded-url-fetch",
+          "type": "advisory"
+        },
+        {
+          "title": "markdownify-mcp 2.0.0 release",
+          "url": "https://github.com/zcaceres/markdownify-mcp/releases/tag/v2.0.0",
+          "type": "disclosure"
+        }
+      ],
+      "tags": [
+        "cve",
+        "tooling-cve",
+        "mcp",
+        "prompt-injection",
+        "denial-of-service",
+        "markdownify-mcp",
+        "draft-mapping"
+      ]
     }
   ]
 }
