@@ -9,6 +9,14 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- **DSGAI 2026 v1.0 official entry titles** (#446). Updated the 20 shortened or reworded DSGAI `name`
+  values in `scripts/generate.js` (and the `DSGAI04` watcher hint in `scripts/watch.js`) to match the
+  published OWASP GenAI Data Security Risks and Mitigations 2026 v1.0 titles verbatim, regenerated the
+  entry JSONs, backlinks, AIBOM index and webapp bundles, and added `checkDsgaOfficialTitles()` to
+  `scripts/validate.js`. AIBOM `format_version` remains `1.0.0` (value-only correction).
+
 ### Added
 
 - **Web app: "Use it in an AI Bill of Materials"** on the About page (T-AIBOM03). It covers what the AIBOM

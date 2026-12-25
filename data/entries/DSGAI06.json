@@ -1,6 +1,6 @@
 {
   "id": "DSGAI06",
-  "name": "Tool Plugin and Agent Data Exchange",
+  "name": "Tool, Plugin & Agent Data Exchange Risks",
   "source_list": "DSGAI-2026",
   "version": "2026-Q3",
   "severity": "High",

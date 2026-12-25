@@ -1,6 +1,6 @@
 {
   "id": "DSGAI21",
-  "name": "Disinformation via Data Poisoning",
+  "name": "Disinformation & Integrity Attacks via Data Poisoning",
   "source_list": "DSGAI-2026",
   "version": "2026-Q3",
   "severity": "High",

@@ -27890,7 +27890,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI02",
-    "name": "Agent Identity and Credential Exposure",
+    "name": "Agent Identity & Credential Exposure",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "Critical",
@@ -29159,7 +29159,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI03",
-    "name": "Shadow AI and Unsanctioned Data Flows",
+    "name": "Shadow AI & Unsanctioned Data Flows",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -30148,7 +30148,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI04",
-    "name": "Data Model and Artifact Poisoning",
+    "name": "Data, Model & Artifact Poisoning",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "Critical",
@@ -31387,7 +31387,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI05",
-    "name": "Data Integrity and Validation Failures",
+    "name": "Data Integrity & Validation Failures",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -32519,7 +32519,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI06",
-    "name": "Tool Plugin and Agent Data Exchange",
+    "name": "Tool, Plugin & Agent Data Exchange Risks",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -33549,7 +33549,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI07",
-    "name": "Data Governance and Lifecycle",
+    "name": "Data Governance, Lifecycle & Classification for AI Systems",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -34583,7 +34583,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI08",
-    "name": "Non-Compliance and Regulatory Violations",
+    "name": "Non-Compliance & Regulatory Violations",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -35680,7 +35680,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI09",
-    "name": "Multimodal Cross-Channel Leakage",
+    "name": "Multimodal Capture & Cross-Channel Data Leakage",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -36627,7 +36627,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI10",
-    "name": "Synthetic Data and Anonymization Pitfalls",
+    "name": "Synthetic Data, Anonymization & Transformation Pitfalls",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "Medium",
@@ -37519,7 +37519,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI11",
-    "name": "Cross-Context Conversation Bleed",
+    "name": "Cross-Context & Multi-User Conversation Bleed",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -38567,7 +38567,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI12",
-    "name": "Unsafe Natural Language Data Gateways",
+    "name": "Unsafe Natural-Language Data Gateways (LLM-to-SQL/Graph)",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "Critical",
@@ -39614,7 +39614,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI13",
-    "name": "Vector Store Platform Security",
+    "name": "Vector Store Platform Data Security",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -40674,7 +40674,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI14",
-    "name": "Excessive Telemetry and Monitoring Leakage",
+    "name": "Excessive Telemetry & Monitoring Leakage",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -41736,7 +41736,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI15",
-    "name": "Over-Broad Context Windows",
+    "name": "Over-Broad Context Windows & Prompt Over-Sharing",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -42685,7 +42685,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI16",
-    "name": "Endpoint and Browser Overreach",
+    "name": "Endpoint & Browser Assistant Overreach",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -43713,7 +43713,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI17",
-    "name": "Data Availability and Resilience Failures",
+    "name": "Data Availability & Resilience Failures in AI Pipelines",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -44770,7 +44770,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI18",
-    "name": "Inference and Data Reconstruction",
+    "name": "Inference & Data Reconstruction",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -45670,7 +45670,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI19",
-    "name": "Human-in-Loop and Labeler Overexposure",
+    "name": "Human-in-the-Loop & Labeler Overexposure",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "Medium",
@@ -46609,7 +46609,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI20",
-    "name": "Model Exfiltration and IP Replication",
+    "name": "Model Exfiltration & IP Replication",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",
@@ -47664,7 +47664,7 @@ window.CROSSWALK_DATA = [
   },
   {
     "id": "DSGAI21",
-    "name": "Disinformation via Data Poisoning",
+    "name": "Disinformation & Integrity Attacks via Data Poisoning",
     "source_list": "DSGAI-2026",
     "version": "2026-Q3",
     "severity": "High",

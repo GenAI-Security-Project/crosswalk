@@ -1,6 +1,6 @@
 {
   "id": "DSGAI02",
-  "name": "Agent Identity and Credential Exposure",
+  "name": "Agent Identity & Credential Exposure",
   "source_list": "DSGAI-2026",
   "version": "2026-Q3",
   "severity": "Critical",
