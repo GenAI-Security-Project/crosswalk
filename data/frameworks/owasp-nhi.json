@@ -40,28 +40,28 @@
     },
     {
       "control_id": "NHI-5",
-      "title": "Over-Privileged NHI",
+      "title": "Overprivileged NHI",
       "description": "Scope all agent credentials to minimum required — least privilege enforced",
       "kind": "control",
       "parent": null
     },
     {
       "control_id": "NHI-6",
-      "title": "Insecure Credential Storage",
-      "description": "Secret manager for all agent credentials — no cleartext storage anywhere",
+      "title": "Insecure Cloud Deployment Configurations",
+      "description": "OIDC for CI/CD access to cloud services — issuer, audience and subject claims validated, no static credentials",
       "kind": "control",
       "parent": null
     },
     {
       "control_id": "NHI-7",
-      "title": "Long-Lived Credentials",
+      "title": "Long-Lived Secrets",
       "description": "Short-lived credentials — tokens expire at task completion, no long-lived agent tokens",
       "kind": "control",
       "parent": null
     },
     {
       "control_id": "NHI-8",
-      "title": "Environment Isolation Failure",
+      "title": "Environment Isolation",
       "description": "Strict environment isolation — separate credentials per environment, no cross-environment reuse",
       "kind": "control",
       "parent": null
@@ -82,11 +82,11 @@
     }
   ],
   "inventory_completeness": {
-    "status": "unknown",
+    "status": "complete",
     "included": 10,
-    "total": null,
-    "note": "Authoritative control count not established. Needs a count from the published framework.",
-    "source": "https://owasp.org/www-project-non-human-identities-top-10/"
+    "total": 10,
+    "note": "The OWASP Non-Human Identities Top 10 (2025) defines ten risks, NHI1:2025 to NHI10:2025; all ten are present, with titles checked against the published list on 2026-12-25.",
+    "source": "https://owasp.org/www-project-non-human-identities-top-10/2025/"
   },
   "changelog": [
     {
@@ -102,6 +102,11 @@
     {
       "date": "2026-09-18",
       "change": "Migrated off the swapped-column ids of issue #35: 10 items -> 10",
+      "author": "OWASP GenAI Data Security Initiative"
+    },
+    {
+      "date": "2026-12-25",
+      "change": "Corrected four titles against the published 2025 list. NHI-6 was \"Insecure Credential Storage\", which is not an NHI Top 10 risk; it is \"Insecure Cloud Deployment Configurations\". Rows about credential storage moved to NHI-2 Secret Leakage.",
       "author": "OWASP GenAI Data Security Initiative"
     }
   ]

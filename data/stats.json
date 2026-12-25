@@ -27,12 +27,12 @@
     }
   },
   "mappings": {
-    "total": 3782,
+    "total": 3775,
     "by_list": {
-      "Agentic-Top10-2026": 1007,
+      "Agentic-Top10-2026": 1005,
       "AST-Top10-2026": 36,
-      "DSGAI-2026": 1760,
-      "LLM-Top10-2026": 979
+      "DSGAI-2026": 1757,
+      "LLM-Top10-2026": 977
     }
   },
   "frameworks": {
@@ -95,11 +95,13 @@
     ]
   },
   "controls": {
-    "total": 1212,
+    "total": 1178,
     "registry_items": 1346,
     "by_kind": {
-      "control": 1212,
+      "chapter": 12,
+      "control": 1178,
       "layer": 10,
+      "section": 22,
       "technique": 57,
       "threat-category": 6,
       "weakness": 61

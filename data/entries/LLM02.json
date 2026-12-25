@@ -986,17 +986,7 @@
       "control_name": "Secret Leakage",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Output filtering: detect and redact credential patterns in all outputs",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP NHI Top 10",
-      "control_id": "NHI-6",
-      "control_name": "Insecure Credential Storage",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Audit all config and data sources for embedded credentials",
+      "notes": "Output filtering: detect and redact credential patterns in all outputs; audit all config and data sources for embedded credentials",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

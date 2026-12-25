@@ -678,7 +678,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-5",
-      "control_name": "Over-Privileged NHI",
+      "control_name": "Overprivileged NHI",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Per-user quotas; minimum default quota",
@@ -688,7 +688,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Rotate API credentials; implement per-session tokens",

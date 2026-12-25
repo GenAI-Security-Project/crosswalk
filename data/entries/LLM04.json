@@ -987,7 +987,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-8",
-      "control_name": "Environment Isolation Failure",
+      "control_name": "Environment Isolation",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Enforce environment isolation for all third-party integrations",

@@ -1029,7 +1029,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Apply least-privilege to all LLM application credentials",
@@ -1046,7 +1046,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Rotate all LLM application tokens; implement short-lived token pattern",
@@ -2536,17 +2536,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Output filtering: detect and redact credential patterns in all outputs",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Audit all config and data sources for embedded credentials",
+        "notes": "Output filtering: detect and redact credential patterns in all outputs; audit all config and data sources for embedded credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -3759,7 +3749,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Minimum credential scope per tool integration",
@@ -3769,7 +3759,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Short-lived JIT credentials per task (see RECIPES.md)",
@@ -5105,7 +5095,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-8",
-        "control_name": "Environment Isolation Failure",
+        "control_name": "Environment Isolation",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Enforce environment isolation for all third-party integrations",
@@ -6372,7 +6362,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Read-only credentials for data consumption; separate write credentials with MFA",
@@ -7513,7 +7503,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Separate credentials per service with independent quotas",
@@ -9892,17 +9882,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Scan system prompts for credential patterns before deployment",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Externalise credentials to vault; reference by ID in system prompt",
+        "notes": "Scan system prompts for credential patterns before deployment; externalise credentials to vault and reference them by ID in the system prompt",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -11008,7 +10988,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Per-tenant credentials or least-privilege scope restrictions",
@@ -12186,7 +12166,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Apply least-privilege to all credentials used in downstream processing",
@@ -14313,7 +14293,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Scope all agent credentials to minimum required — least privilege enforced",
@@ -14323,7 +14303,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Short-lived credentials — tokens expire at task completion, no long-lived agent tokens",
@@ -15714,7 +15694,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Per-tool permission manifests — each tool scoped to minimum required operations",
@@ -17165,7 +17145,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "No credentials in agent context, logs, or tool payloads — secret manager only",
+        "notes": "No credentials in agent context, logs, or tool payloads — secret manager only, no cleartext storage anywhere",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -17192,7 +17172,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Least privilege per agent role — scope enforced, reviewed quarterly",
@@ -17210,17 +17190,17 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
+        "control_name": "Insecure Cloud Deployment Configurations",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Secret manager for all agent credentials — no cleartext storage anywhere",
+        "notes": "OIDC for CI/CD access to cloud services — issuer, audience and subject claims validated, least-privilege deployment roles, no static credentials — **DRAFT — SME review required**",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Short-lived credentials — task-scoped tokens with automatic expiry",
@@ -17230,7 +17210,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-8",
-        "control_name": "Environment Isolation Failure",
+        "control_name": "Environment Isolation",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Strict environment isolation — separate credentials per environment, no cross-environment reuse",
@@ -18636,21 +18616,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Credential isolation — components cannot access other components' credentials",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
         "control_id": "NHI-2",
         "control_name": "Secret Leakage",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Scan all agent components for credential access patterns before deployment",
+        "notes": "Scan all agent components for credential access patterns before deployment; credential isolation — components cannot access other components' credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -19878,7 +19848,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Sandbox code execution under a separate, minimal credential — not the agent's primary identity",
@@ -19888,7 +19858,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-8",
-        "control_name": "Environment Isolation Failure",
+        "control_name": "Environment Isolation",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Strict environment isolation for code execution — dedicated sandboxed identity",
@@ -21126,24 +21096,14 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Scan all paths where memory store credentials could leak — logs, config, agent context",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Secret manager for all memory store credentials — no cleartext anywhere",
+        "notes": "Secret manager for all memory store credentials — no cleartext anywhere; scan all paths where they could leak — logs, config, agent context",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Short-lived credentials for memory store access — rotate on each agent session",
@@ -22364,7 +22324,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Short-lived A2A tokens with nonce-based replay protection",
@@ -23567,7 +23527,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Least privilege per agent — cascade blast radius limited by credential scope",
@@ -23587,7 +23547,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Short-lived credentials — cascade event triggers automatic revocation of all affected tokens",
@@ -24766,7 +24726,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Least privilege makes agent capabilities visible and bounded — users understand what the agent can actually do",
@@ -26038,7 +25998,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Least privilege — rogue agent with narrow scope causes less damage before containment",
@@ -26055,7 +26015,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Short-lived credentials — rogue detection triggers token expiry without requiring manual revocation",
@@ -27342,7 +27302,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Minimum scope for retrieval and pipeline service accounts; scope pipeline credentials to approved data sources only",
@@ -27359,7 +27319,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Short-lived tokens for all data pipeline service accounts",
@@ -28667,7 +28627,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions; only the authorised inference service can read model weights",
@@ -28704,24 +28664,14 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Keep credentials out of model context; inject them at the tool boundary",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Vault all model storage credentials",
+        "notes": "Keep credentials out of model context; inject them at the tool boundary; vault all model storage credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Issue short-lived, task-bound tokens",
@@ -30936,7 +30886,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Separate read and write credentials; write accounts require MFA",
@@ -30945,18 +30895,8 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Vault all training pipeline and corpus write credentials",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Short-lived write tokens; rotate frequently",
@@ -30976,7 +30916,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-8",
-        "control_name": "Environment Isolation Failure",
+        "control_name": "Environment Isolation",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Separate credentials per environment",
@@ -30989,7 +30929,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Vault all model provider and third-party data source credentials",
+        "notes": "Vault all training pipeline, corpus write, model provider and third-party data source credentials",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -32084,7 +32024,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Per-stage credentials with minimum scope",
@@ -33225,7 +33165,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Minimum scope per tool integration",
@@ -34276,7 +34216,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Minimum scope for data access credentials",
@@ -37213,7 +37153,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-8",
-        "control_name": "Environment Isolation Failure",
+        "control_name": "Environment Isolation",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Separate credentials per environment; no production read access from non-production",
@@ -37223,7 +37163,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Scope generation jobs to the source data they need, for as long as they need it",
@@ -38187,7 +38127,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Per-user session store access controls",
@@ -38196,8 +38136,8 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
+        "control_id": "NHI-2",
+        "control_name": "Secret Leakage",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Vault session store credentials",
@@ -39262,7 +39202,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Run queries under the requesting user's identity, or a credential scoped to that user",
@@ -40300,7 +40240,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Per-tenant credentials or row-level security with minimum scope",
@@ -41361,7 +41301,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Minimum scope: only authorised audit function can read inference logs",
@@ -42373,7 +42313,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Scope data feed credentials to approved data only",
@@ -43321,18 +43261,8 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "OWASP NHI Top 10",
-        "control_id": "NHI-6",
-        "control_name": "Insecure Credential Storage",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Use the platform's secure credential store",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Foundational",
         "scope": "Both",
         "notes": "Short-lived tokens with refresh",
@@ -43355,7 +43285,7 @@ window.CROSSWALK_DATA = [
         "control_name": "Secret Leakage",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Exclude secret-bearing files and pages from assistant context",
+        "notes": "Use the platform's secure credential store; exclude secret-bearing files and pages from assistant context",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -44390,7 +44320,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Per-stage minimum scope credentials",
@@ -45355,7 +45285,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Restrict direct embedding access; expose only query interfaces",
@@ -45365,7 +45295,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Short-lived keys with per-identity rate limits",
@@ -47287,7 +47217,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Per-user quotas; minimum default quota",
@@ -47297,7 +47227,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-7",
-        "control_name": "Long-Lived Credentials",
+        "control_name": "Long-Lived Secrets",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Rotate API credentials; implement per-session tokens",
@@ -48339,7 +48269,7 @@ window.CROSSWALK_DATA = [
       {
         "framework": "OWASP NHI Top 10",
         "control_id": "NHI-5",
-        "control_name": "Over-Privileged NHI",
+        "control_name": "Overprivileged NHI",
         "tier": "Hardening",
         "scope": "Both",
         "notes": "Separate write credentials per trusted source",

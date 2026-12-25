@@ -636,18 +636,8 @@
     },
     {
       "framework": "OWASP NHI Top 10",
-      "control_id": "NHI-6",
-      "control_name": "Insecure Credential Storage",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Use the platform's secure credential store",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Short-lived tokens with refresh",
@@ -670,7 +660,7 @@
       "control_name": "Secret Leakage",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Exclude secret-bearing files and pages from assistant context",
+      "notes": "Use the platform's secure credential store; exclude secret-bearing files and pages from assistant context",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

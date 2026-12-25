@@ -2,7 +2,7 @@
   OWASP GenAI Crosswalk
   Source list : OWASP Top 10 for Agentic Applications 2026 (ASI01–ASI10)
   Framework   : OWASP Non-Human Identities (NHI) Top 10
-  Version     : 2026-Q1
+  Version     : 2026-Q4
   Maintained by: OWASP GenAI Data Security Initiative — https://genai.owasp.org
   License     : CC BY-SA 4.0
 -->
@@ -47,10 +47,10 @@ agentic risks into the NHI controls that practitioners already manage.
 | NHI-2 | Secret Leakage | Credentials exposed in source code, logs, config, or memory |
 | NHI-3 | Vulnerable Third-Party NHI | Third-party tokens and identities with excessive permissions |
 | NHI-4 | Insecure Authentication | Weak or missing authentication for machine-to-machine communication |
-| NHI-5 | Over-Privileged NHI | NHIs with more permissions than required — lateral movement risk |
-| NHI-6 | Insecure Credential Storage | Credentials stored insecurely — plaintext, weak encryption |
-| NHI-7 | Long-Lived Credentials | Credentials without rotation, expiry, or revocation capability |
-| NHI-8 | Environment Isolation Failure | Credentials shared across environments — prod creds in dev |
+| NHI-5 | Overprivileged NHI | NHIs with more permissions than required — lateral movement risk |
+| NHI-6 | Insecure Cloud Deployment Configurations | CI/CD pipelines that reach cloud services with static credentials or weakly validated OIDC trust |
+| NHI-7 | Long-Lived Secrets | Credentials without rotation, expiry, or revocation capability |
+| NHI-8 | Environment Isolation | Credentials shared across environments — prod creds in dev |
 | NHI-9 | NHI Reuse | Same credentials or token used across multiple services or agents |
 | NHI-10 | Human Use of NHI | Humans using machine credentials — no attribution, no MFA |
 
@@ -63,9 +63,9 @@ agentic risks into the NHI controls that practitioners already manage.
 | ASI01 | Agent Goal Hijack | Critical | NHI-5, NHI-7, NHI-9 | Foundational–Advanced |
 | ASI02 | Tool Misuse & Exploitation | Critical | NHI-5, NHI-3, NHI-9 | Foundational–Advanced |
 | ASI03 | Identity & Privilege Abuse | Critical | NHI-1 through NHI-10 (all) | Foundational–Advanced |
-| ASI04 | Agentic Supply Chain | High | NHI-3, NHI-6, NHI-2 | Foundational–Hardening |
+| ASI04 | Agentic Supply Chain | High | NHI-3, NHI-2 | Foundational–Hardening |
 | ASI05 | Unexpected Code Execution | Critical | NHI-5, NHI-8, NHI-9 | Hardening–Advanced |
-| ASI06 | Memory & Context Poisoning | High | NHI-2, NHI-6, NHI-7 | Hardening–Advanced |
+| ASI06 | Memory & Context Poisoning | High | NHI-2, NHI-7 | Hardening–Advanced |
 | ASI07 | Insecure Inter-Agent Comms | High | NHI-4, NHI-7, NHI-9 | Hardening–Advanced |
 | ASI08 | Cascading Agent Failures | High | NHI-5, NHI-9, NHI-7 | Foundational–Advanced |
 | ASI09 | Human-Agent Trust Exploitation | Medium | NHI-10, NHI-5 | Foundational–Hardening |
@@ -103,8 +103,8 @@ stolen long-lived tokens for extended periods before revocation.
 
 | NHI Entry | How it amplifies goal hijack | Control |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Hijacked agent with excess privilege causes larger blast radius | Scope all agent credentials to minimum required — least privilege enforced |
-| NHI-7 Long-Lived Credentials | Long-lived tokens allow hijack to persist beyond session | Short-lived credentials — tokens expire at task completion, no long-lived agent tokens |
+| NHI-5 Overprivileged NHI | Hijacked agent with excess privilege causes larger blast radius | Scope all agent credentials to minimum required — least privilege enforced |
+| NHI-7 Long-Lived Secrets | Long-lived tokens allow hijack to persist beyond session | Short-lived credentials — tokens expire at task completion, no long-lived agent tokens |
 | NHI-9 NHI Reuse | Shared credentials allow hijacked agent to impersonate other agents | Unique identity per agent — no shared service accounts across agent deployments |
 
 #### Mitigations
@@ -169,7 +169,7 @@ the agent's credential scope permits.
 
 | NHI Entry | How it amplifies tool misuse | Control |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Agent with excess privilege can call tools in destructive ways even within normal use | Per-tool permission manifests — each tool scoped to minimum required operations |
+| NHI-5 Overprivileged NHI | Agent with excess privilege can call tools in destructive ways even within normal use | Per-tool permission manifests — each tool scoped to minimum required operations |
 | NHI-3 Vulnerable Third-Party NHI | Compromised third-party tool identity gets full scope of agent credential | Validate all third-party tool identities — reject tokens from unregistered issuers |
 | NHI-9 NHI Reuse | Single shared credential allows tool misuse to affect multiple services | Unique credential per tool integration — tool-scoped tokens, not agent-wide tokens |
 
@@ -238,13 +238,13 @@ it to agent identities addresses ASI03 almost entirely.
 | NHI Entry | How it maps to ASI03 | Control |
 |---|---|---|
 | NHI-1 Improper Offboarding | Agent credentials not revoked on decommission — dormant tokens exploitable | Formal agent offboarding — all credentials revoked, tokens invalidated, access removed |
-| NHI-2 Secret Leakage | Agent credentials exposed in memory, logs, tool payloads | No credentials in agent context, logs, or tool payloads — secret manager only |
+| NHI-2 Secret Leakage | Agent credentials exposed in memory, logs, tool payloads, or stored in cleartext config files and environment variables | No credentials in agent context, logs, or tool payloads — secret manager only, no cleartext storage anywhere |
 | NHI-3 Vulnerable Third-Party NHI | Third-party tool credentials with excessive permissions inherited by agent | Validate all third-party NHIs — revoke over-privileged third-party tokens |
 | NHI-4 Insecure Authentication | Weak agent-to-system authentication — credential reuse or weak secrets | Strong authentication for all agent-to-system connections — mTLS, short-lived tokens |
-| NHI-5 Over-Privileged NHI | Agent holds more permissions than required — lateral movement amplifier | Least privilege per agent role — scope enforced, reviewed quarterly |
-| NHI-6 Insecure Credential Storage | Agent credentials stored in cleartext — config files, environment variables | Secret manager for all agent credentials — no cleartext storage anywhere |
-| NHI-7 Long-Lived Credentials | Agent tokens without expiry — compromise persists indefinitely | Short-lived credentials — task-scoped tokens with automatic expiry |
-| NHI-8 Environment Isolation Failure | Production agent credentials accessible in dev/test environments | Strict environment isolation — separate credentials per environment, no cross-environment reuse |
+| NHI-5 Overprivileged NHI | Agent holds more permissions than required — lateral movement amplifier | Least privilege per agent role — scope enforced, reviewed quarterly |
+| NHI-6 Insecure Cloud Deployment Configurations | Pipelines that deploy agents reach cloud services with static credentials or loosely scoped OIDC trust — a compromised pipeline can assume the agent's cloud role | OIDC for CI/CD access to cloud services — issuer, audience and subject claims validated, least-privilege deployment roles, no static credentials — **DRAFT — SME review required** |
+| NHI-7 Long-Lived Secrets | Agent tokens without expiry — compromise persists indefinitely | Short-lived credentials — task-scoped tokens with automatic expiry |
+| NHI-8 Environment Isolation | Production agent credentials accessible in dev/test environments | Strict environment isolation — separate credentials per environment, no cross-environment reuse |
 | NHI-9 NHI Reuse | Shared agent credential across multiple instances or deployments | Unique identity per agent deployment — no credential sharing |
 | NHI-10 Human Use of NHI | Humans using agent service accounts — no attribution, no MFA | Agent credentials machine-only — human use detected and blocked |
 
@@ -254,9 +254,13 @@ it to agent identities addresses ASI03 almost entirely.
 
 - NHI-5: Enforce least privilege on all agent credentials —
   minimum required permissions, reviewed quarterly
-- NHI-6: Store all agent credentials in secret manager —
+- NHI-2: Store all agent credentials in secret manager —
   no cleartext in config files, source code, or environment
   variables
+- NHI-6: Use OIDC for CI/CD access to cloud services —
+  validate issuer, audience and subject claims, and keep
+  static cloud credentials out of deployment pipelines
+  (**DRAFT — SME review required**)
 - NHI-9: Issue unique identity per agent deployment — no
   shared service accounts across agent instances or roles
 
@@ -311,8 +315,7 @@ is the primary supply chain NHI risk.
 | NHI Entry | How it maps to ASI04 | Control |
 |---|---|---|
 | NHI-3 Vulnerable Third-Party NHI | Compromised MCP server holds or can request excessive permissions | Validate all third-party NHIs at connection — revoke tokens from unverified sources |
-| NHI-6 Insecure Credential Storage | Malicious components extract credentials from agent memory or config | Credential isolation — components cannot access other components' credentials |
-| NHI-2 Secret Leakage | Supply chain compromise introduces credential exfiltration code | Scan all agent components for credential access patterns before deployment |
+| NHI-2 Secret Leakage | Supply chain compromise introduces credential exfiltration code; malicious components extract credentials from agent memory or config | Scan all agent components for credential access patterns before deployment; credential isolation — components cannot access other components' credentials |
 
 #### Mitigations
 
@@ -327,7 +330,7 @@ is the primary supply chain NHI risk.
 
 **Hardening**
 
-- NHI-6: Isolate credentials from supply chain components —
+- NHI-2: Isolate credentials from supply chain components —
   components receive only the minimum token required for
   their specific function, not the agent's full credential
 - NHI-3: Maintain dynamic approved tool identity registry —
@@ -364,8 +367,8 @@ intended.
 
 | NHI Entry | How it maps to ASI05 | Control |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Code executes in context of over-privileged agent credential — amplifies RCE impact | Sandbox code execution under a separate, minimal credential — not the agent's primary identity |
-| NHI-8 Environment Isolation Failure | Code execution in production context with prod credentials | Strict environment isolation for code execution — dedicated sandboxed identity |
+| NHI-5 Overprivileged NHI | Code executes in context of over-privileged agent credential — amplifies RCE impact | Sandbox code execution under a separate, minimal credential — not the agent's primary identity |
+| NHI-8 Environment Isolation | Code execution in production context with prod credentials | Strict environment isolation for code execution — dedicated sandboxed identity |
 | NHI-9 NHI Reuse | Shared credential means RCE in one agent affects all agents sharing the credential | Unique credential per agent — code execution in one instance cannot leverage other instances' access |
 
 #### Mitigations
@@ -406,23 +409,22 @@ intended.
 **Severity:** High
 
 Agent memory stores are accessed via credentials. If memory store
-credentials are compromised through NHI-2 (secret leakage) or
-NHI-6 (insecure storage), an attacker can poison memory directly
+credentials are compromised through NHI-2 (secret leakage, including
+cleartext storage), an attacker can poison memory directly
 without going through the agent at all.
 
 #### NHI mapping
 
 | NHI Entry | How it maps to ASI06 | Control |
 |---|---|---|
-| NHI-2 Secret Leakage | Memory store credentials leaked — attacker writes poisoned content directly | Scan all paths where memory store credentials could leak — logs, config, agent context |
-| NHI-6 Insecure Credential Storage | Memory store credentials in cleartext — trivially extracted | Secret manager for all memory store credentials — no cleartext anywhere |
-| NHI-7 Long-Lived Credentials | Long-lived memory store credentials enable persistent access for attacker | Short-lived credentials for memory store access — rotate on each agent session |
+| NHI-2 Secret Leakage | Memory store credentials leaked or held in cleartext — attacker writes poisoned content directly | Secret manager for all memory store credentials — no cleartext anywhere; scan all paths where they could leak — logs, config, agent context |
+| NHI-7 Long-Lived Secrets | Long-lived memory store credentials enable persistent access for attacker | Short-lived credentials for memory store access — rotate on each agent session |
 
 #### Mitigations
 
 **Foundational**
 
-- NHI-6: Store all memory store credentials in secret
+- NHI-2: Store all memory store credentials in secret
   manager — no cleartext access tokens for vector stores,
   RAG indexes, or agent memory systems
 - NHI-2: Scan all agent memory stores for exposed
@@ -469,7 +471,7 @@ spoofing and man-in-the-middle attacks.
 | NHI Entry | How it maps to ASI07 | Control |
 |---|---|---|
 | NHI-4 Insecure Authentication | Weak or missing authentication on A2A channels — agent spoofing enabled | Strong mutual authentication on all A2A channels — mTLS, certificate-based, short-lived |
-| NHI-7 Long-Lived Credentials | Long-lived A2A tokens enable persistent replay attacks | Short-lived A2A tokens with nonce-based replay protection |
+| NHI-7 Long-Lived Secrets | Long-lived A2A tokens enable persistent replay attacks | Short-lived A2A tokens with nonce-based replay protection |
 | NHI-9 NHI Reuse | Shared A2A credentials allow one compromised agent to impersonate others | Unique identity per agent — A2A authentication bound to specific agent identity |
 
 #### Mitigations
@@ -526,9 +528,9 @@ to — across the entire cascade path.
 
 | NHI Entry | How it maps to ASI08 | Control |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Cascading agent failure with over-privileged credentials exposes all accessible systems | Least privilege per agent — cascade blast radius limited by credential scope |
+| NHI-5 Overprivileged NHI | Cascading agent failure with over-privileged credentials exposes all accessible systems | Least privilege per agent — cascade blast radius limited by credential scope |
 | NHI-9 NHI Reuse | Shared credentials mean cascade in one agent affects all agents sharing the credential | Unique identity per agent — cascade cannot leverage shared credentials for lateral movement |
-| NHI-7 Long-Lived Credentials | Long-lived credentials exposed during cascade remain valid for attacker use post-incident | Short-lived credentials — cascade event triggers automatic revocation of all affected tokens |
+| NHI-7 Long-Lived Secrets | Long-lived credentials exposed during cascade remain valid for attacker use post-incident | Short-lived credentials — cascade event triggers automatic revocation of all affected tokens |
 
 #### Mitigations
 
@@ -579,7 +581,7 @@ trust exploitation. Attribution is the core NHI control here.
 | NHI Entry | How it maps to ASI09 | Control |
 |---|---|---|
 | NHI-10 Human Use of NHI | Humans using agent credentials — or agents using human credentials — destroys attribution | Strict separation: agent credentials machine-only, human credentials human-only |
-| NHI-5 Over-Privileged NHI | Over-privileged agent identity makes its recommendations appear more authoritative to users | Least privilege makes agent capabilities visible and bounded — users understand what the agent can actually do |
+| NHI-5 Overprivileged NHI | Over-privileged agent identity makes its recommendations appear more authoritative to users | Least privilege makes agent capabilities visible and bounded — users understand what the agent can actually do |
 
 #### Mitigations
 
@@ -632,8 +634,8 @@ can operate indefinitely post-detection.
 | NHI Entry | How it maps to ASI10 | Control |
 |---|---|---|
 | NHI-1 Improper Offboarding | Rogue agent detected but not offboarded — credentials remain valid | Formal agent offboarding triggered immediately on rogue detection — all credentials revoked |
-| NHI-5 Over-Privileged NHI | Rogue agent with excess privilege causes larger blast radius before detection | Least privilege — rogue agent with narrow scope causes less damage before containment |
-| NHI-7 Long-Lived Credentials | Long-lived tokens allow rogue agent to operate indefinitely after detection | Short-lived credentials — rogue detection triggers token expiry without requiring manual revocation |
+| NHI-5 Overprivileged NHI | Rogue agent with excess privilege causes larger blast radius before detection | Least privilege — rogue agent with narrow scope causes less damage before containment |
+| NHI-7 Long-Lived Secrets | Long-lived tokens allow rogue agent to operate indefinitely after detection | Short-lived credentials — rogue detection triggers token expiry without requiring manual revocation |
 
 #### Mitigations
 
@@ -742,6 +744,7 @@ Generated by `scripts/backrefs.js`; edit the links in those files, not this list
 | Date | Version | Change | Author |
 |---|---|---|---|
 | 2026-03-24 | 2026-Q1 | Initial mapping — ASI01–ASI10 full entries with NHI programme maturity table | OWASP GenAI Data Security Initiative |
+| 2026-12-25 | 2026-Q4 | Corrected NHI titles against the published 2025 list: NHI-6 is Insecure Cloud Deployment Configurations, not Insecure Credential Storage. Credential storage rows moved to NHI-2 Secret Leakage; new NHI-6 row for ASI03, DRAFT pending SME review | OWASP GenAI Data Security Initiative |
 
 ---
 

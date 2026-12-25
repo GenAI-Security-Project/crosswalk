@@ -1025,7 +1025,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-5",
-      "control_name": "Over-Privileged NHI",
+      "control_name": "Overprivileged NHI",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Apply least-privilege to all LLM application credentials",
@@ -1042,7 +1042,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Rotate all LLM application tokens; implement short-lived token pattern",

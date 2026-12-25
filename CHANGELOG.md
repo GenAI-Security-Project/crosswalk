@@ -109,6 +109,14 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- **OWASP NHI Top 10: NHI-6 had the wrong title.** It was "Insecure Credential Storage", which is not on the
+  published 2025 list; NHI6:2025 is "Insecure Cloud Deployment Configurations". Of the nine rows that cited it,
+  seven were merged into the entry's NHI-2 Secret Leakage row, DSGAI11 moved to NHI-2, and ASI03 has a new
+  NHI-6 row, marked DRAFT until an SME reviews it.
+  NHI-5, NHI-7 and NHI-8 now use the published titles, and the inventory is `complete` (10 of 10).
+- **OWASP ASVS inventory count: 33 of 345 requirements, not 78.** The old figure included 12 chapters, 22
+  sections and 11 ids that 5.0.0 deleted. Chapters and sections now have their own `kind`, so they no longer
+  count towards the control total (1,212 to 1,178).
 - **`npm run inventory` erased verified framework totals.** `scripts/inventory-completeness.js` runs in
   `npm run ci` and rebuilt every `inventory_completeness` block, so totals counted by hand (MAESTRO, MITRE
   ATLAS, NIST AI 600-1, NIST AI RMF, OWASP ASVS) went back to `null` in the working tree. A block that has a
