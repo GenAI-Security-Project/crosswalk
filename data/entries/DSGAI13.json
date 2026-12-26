@@ -655,28 +655,18 @@
     },
     {
       "framework": "AIUC-1",
-      "control_id": "B003",
-      "control_name": "Third-party security assessment",
+      "control_id": "B005",
+      "control_name": "Implement real-time input filtering",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Hardening",
+      "notes": "Foundational",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "AIUC-1",
-      "control_id": "B007",
-      "control_name": "Third-party permission controls",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Hardening",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "E",
-      "control_name": "Audit trails and logging",
+      "control_id": "B006",
+      "control_name": "Prevent unauthorized AI actions",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Foundational",

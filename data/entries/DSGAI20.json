@@ -647,8 +647,18 @@
     },
     {
       "framework": "AIUC-1",
-      "control_id": "C",
-      "control_name": "Safety domain",
+      "control_id": "B006",
+      "control_name": "Prevent unauthorized AI actions",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Foundational",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "AIUC-1",
+      "control_id": "D",
+      "control_name": "Reliability domain",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Foundational",
@@ -658,17 +668,7 @@
     {
       "framework": "AIUC-1",
       "control_id": "E",
-      "control_name": "Accountability domain",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "F",
-      "control_name": "Society domain",
+      "control_name": "Audit trails and logging",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Foundational",

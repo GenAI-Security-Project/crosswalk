@@ -13,10 +13,10 @@
       "entries": 51,
       "frameworks": 27,
       "controls": 788,
-      "links": 3782,
+      "links": 3758,
       "links_by_review_status": {
         "reviewed": 328,
-        "unreviewed": 3126,
+        "unreviewed": 3102,
         "draft": 328
       }
     },
@@ -14209,23 +14209,7 @@
     {
       "entry": "DSGAI01",
       "framework_id": "aiuc-1",
-      "control_id": "B001",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI01",
-      "framework_id": "aiuc-1",
-      "control_id": "B002",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI01",
-      "framework_id": "aiuc-1",
-      "control_id": "B005",
+      "control_id": "A",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -14234,6 +14218,22 @@
       "entry": "DSGAI01",
       "framework_id": "aiuc-1",
       "control_id": "B006",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI01",
+      "framework_id": "aiuc-1",
+      "control_id": "B009",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI01",
+      "framework_id": "aiuc-1",
+      "control_id": "E",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15017,7 +15017,7 @@
     {
       "entry": "DSGAI02",
       "framework_id": "aiuc-1",
-      "control_id": "B001",
+      "control_id": "B006",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15025,7 +15025,7 @@
     {
       "entry": "DSGAI02",
       "framework_id": "aiuc-1",
-      "control_id": "B002",
+      "control_id": "B007",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -15835,30 +15835,6 @@
     },
     {
       "entry": "DSGAI03",
-      "framework_id": "aiuc-1",
-      "control_id": "A",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
-      "framework_id": "aiuc-1",
-      "control_id": "B006",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
-      "framework_id": "aiuc-1",
-      "control_id": "E",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI03",
       "framework_id": "cis-controls",
       "control_id": "13.4",
       "confidence": "unreviewed",
@@ -16518,7 +16494,23 @@
     {
       "entry": "DSGAI04",
       "framework_id": "aiuc-1",
+      "control_id": "B002",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI04",
+      "framework_id": "aiuc-1",
       "control_id": "B003",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI04",
+      "framework_id": "aiuc-1",
+      "control_id": "B008",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17342,6 +17334,14 @@
     {
       "entry": "DSGAI05",
       "framework_id": "aiuc-1",
+      "control_id": "A",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI05",
+      "framework_id": "aiuc-1",
       "control_id": "B001",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -17350,7 +17350,7 @@
     {
       "entry": "DSGAI05",
       "framework_id": "aiuc-1",
-      "control_id": "B002",
+      "control_id": "B003",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -17358,15 +17358,7 @@
     {
       "entry": "DSGAI05",
       "framework_id": "aiuc-1",
-      "control_id": "B005",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI05",
-      "framework_id": "aiuc-1",
-      "control_id": "C",
+      "control_id": "E",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -18073,7 +18065,7 @@
     {
       "entry": "DSGAI06",
       "framework_id": "aiuc-1",
-      "control_id": "B006",
+      "control_id": "B003",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -18081,7 +18073,7 @@
     {
       "entry": "DSGAI06",
       "framework_id": "aiuc-1",
-      "control_id": "B009",
+      "control_id": "B007",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -18767,22 +18759,6 @@
       "entry": "DSGAI07",
       "framework_id": "aiuc-1",
       "control_id": "A",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI07",
-      "framework_id": "aiuc-1",
-      "control_id": "B006",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI07",
-      "framework_id": "aiuc-1",
-      "control_id": "B007",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19483,7 +19459,7 @@
     {
       "entry": "DSGAI08",
       "framework_id": "aiuc-1",
-      "control_id": "B005",
+      "control_id": "C",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -19491,7 +19467,15 @@
     {
       "entry": "DSGAI08",
       "framework_id": "aiuc-1",
-      "control_id": "B006",
+      "control_id": "E",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI08",
+      "framework_id": "aiuc-1",
+      "control_id": "F",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -20156,38 +20140,6 @@
     },
     {
       "entry": "DSGAI09",
-      "framework_id": "aiuc-1",
-      "control_id": "A",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
-      "framework_id": "aiuc-1",
-      "control_id": "B001",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
-      "framework_id": "aiuc-1",
-      "control_id": "B002",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
-      "framework_id": "aiuc-1",
-      "control_id": "E",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI09",
       "framework_id": "cis-controls",
       "control_id": "13.1",
       "confidence": "unreviewed",
@@ -20757,30 +20709,6 @@
       "entry": "DSGAI09",
       "framework_id": "soc2",
       "control_id": "P5.1",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI10",
-      "framework_id": "aiuc-1",
-      "control_id": "B001",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI10",
-      "framework_id": "aiuc-1",
-      "control_id": "B002",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI10",
-      "framework_id": "aiuc-1",
-      "control_id": "B005",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -22031,38 +21959,6 @@
     },
     {
       "entry": "DSGAI12",
-      "framework_id": "aiuc-1",
-      "control_id": "A",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
-      "framework_id": "aiuc-1",
-      "control_id": "B006",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
-      "framework_id": "aiuc-1",
-      "control_id": "D",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
-      "framework_id": "aiuc-1",
-      "control_id": "E",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI12",
       "framework_id": "cis-controls",
       "control_id": "16.2",
       "confidence": "unreviewed",
@@ -22733,7 +22629,7 @@
     {
       "entry": "DSGAI13",
       "framework_id": "aiuc-1",
-      "control_id": "B003",
+      "control_id": "B005",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -22741,15 +22637,7 @@
     {
       "entry": "DSGAI13",
       "framework_id": "aiuc-1",
-      "control_id": "B007",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI13",
-      "framework_id": "aiuc-1",
-      "control_id": "E",
+      "control_id": "B006",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -24099,30 +23987,6 @@
     },
     {
       "entry": "DSGAI15",
-      "framework_id": "aiuc-1",
-      "control_id": "A",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
-      "framework_id": "aiuc-1",
-      "control_id": "B006",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
-      "framework_id": "aiuc-1",
-      "control_id": "E",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI15",
       "framework_id": "cis-controls",
       "control_id": "16.6",
       "confidence": "unreviewed",
@@ -24719,30 +24583,6 @@
       "entry": "DSGAI15",
       "framework_id": "soc2",
       "control_id": "CC6.1",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "aiuc-1",
-      "control_id": "B001",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "aiuc-1",
-      "control_id": "B003",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI16",
-      "framework_id": "aiuc-1",
-      "control_id": "B008",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -25403,7 +25243,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "aiuc-1",
-      "control_id": "A",
+      "control_id": "B006",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -25411,7 +25251,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "aiuc-1",
-      "control_id": "B001",
+      "control_id": "D",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -25419,15 +25259,7 @@
     {
       "entry": "DSGAI17",
       "framework_id": "aiuc-1",
-      "control_id": "B003",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI17",
-      "framework_id": "aiuc-1",
-      "control_id": "B008",
+      "control_id": "E",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -26079,22 +25911,6 @@
     },
     {
       "entry": "DSGAI18",
-      "framework_id": "aiuc-1",
-      "control_id": "A",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI18",
-      "framework_id": "aiuc-1",
-      "control_id": "E",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI18",
       "framework_id": "cis-controls",
       "control_id": "18.1",
       "confidence": "unreviewed",
@@ -26686,30 +26502,6 @@
       "entry": "DSGAI18",
       "framework_id": "soc2",
       "control_id": "P5.1",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "aiuc-1",
-      "control_id": "B006",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "aiuc-1",
-      "control_id": "D",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI19",
-      "framework_id": "aiuc-1",
-      "control_id": "E",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -27324,7 +27116,15 @@
     {
       "entry": "DSGAI20",
       "framework_id": "aiuc-1",
-      "control_id": "C",
+      "control_id": "B006",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI20",
+      "framework_id": "aiuc-1",
+      "control_id": "D",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -27333,14 +27133,6 @@
       "entry": "DSGAI20",
       "framework_id": "aiuc-1",
       "control_id": "E",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "DSGAI20",
-      "framework_id": "aiuc-1",
-      "control_id": "F",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28023,7 +27815,7 @@
     {
       "entry": "DSGAI21",
       "framework_id": "aiuc-1",
-      "control_id": "A",
+      "control_id": "B001",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []
@@ -28031,7 +27823,23 @@
     {
       "entry": "DSGAI21",
       "framework_id": "aiuc-1",
-      "control_id": "E",
+      "control_id": "B002",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI21",
+      "framework_id": "aiuc-1",
+      "control_id": "B005",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "DSGAI21",
+      "framework_id": "aiuc-1",
+      "control_id": "B006",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []

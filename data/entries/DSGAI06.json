@@ -665,21 +665,21 @@
     },
     {
       "framework": "AIUC-1",
-      "control_id": "B006",
-      "control_name": "Prevent unauthorized AI actions",
+      "control_id": "B003",
+      "control_name": "Third-party security assessment",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Foundational",
+      "notes": "Hardening",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "AIUC-1",
-      "control_id": "B009",
-      "control_name": "Validate AI-generated content",
+      "control_id": "B007",
+      "control_name": "Third-party permission controls",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Foundational",
+      "notes": "Hardening",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

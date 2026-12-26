@@ -586,46 +586,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "AIUC-1",
-      "control_id": "A",
-      "control_name": "Data & Privacy domain",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "B001",
-      "control_name": "Third-party adversarial robustness testing",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Hardening",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "B002",
-      "control_name": "Detect adversarial input",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Hardening",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "E",
-      "control_name": "Audit trails and logging",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-3",
       "control_name": "Vulnerable Third-Party NHI",

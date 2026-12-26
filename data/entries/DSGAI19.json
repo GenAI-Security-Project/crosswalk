@@ -585,36 +585,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "AIUC-1",
-      "control_id": "D",
-      "control_name": "Reliability domain (all)",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "B006",
-      "control_name": "Prevent unauthorized AI actions",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "AIUC-1",
-      "control_id": "E",
-      "control_name": "Audit trails and logging",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Foundational",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-3",
       "control_name": "Vulnerable Third-Party NHI",
