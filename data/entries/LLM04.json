@@ -18,23 +18,23 @@
   "mappings": [
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0056",
-      "control_name": "Adversarial Model Manipulation",
+      "control_id": "AML.T0018",
+      "control_name": "Manipulate AI Model",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0056",
-      "notes": "Tampering with model weights, adapters, or configurations during supply chain — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0018",
+      "notes": "Tampering with model weights, adapters, or configurations during supply chain",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0048",
-      "control_name": "Model Contamination",
+      "control_id": "AML.T0010.003",
+      "control_name": "Supply Chain Compromise: Model Repository",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0048",
-      "notes": "Introducing persistent malicious behaviour into model through supply chain — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0010.003",
+      "notes": "Introducing persistent malicious behaviour into model through supply chain",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

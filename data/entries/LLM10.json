@@ -18,23 +18,12 @@
   "mappings": [
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0037",
-      "control_name": "Output Manipulation",
+      "control_id": "AML.T0050",
+      "control_name": "Command and Scripting Interpreter",
       "tier": "Foundational",
       "scope": "Build",
-      "url": "https://atlas.mitre.org/techniques/AML.T0037",
-      "notes": "Crafting inputs that produce dangerous outputs consumed by downstream systems — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "MITRE ATLAS",
-      "control_id": "AML.T0040",
-      "control_name": "Unsafe Deserialisation via LLM",
-      "tier": "Foundational",
-      "scope": "Build",
-      "url": "https://atlas.mitre.org/techniques/AML.T0040",
-      "notes": "LLM outputs containing serialised payloads executed by downstream components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0050",
+      "notes": "LLM outputs containing serialised payloads executed by downstream components",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

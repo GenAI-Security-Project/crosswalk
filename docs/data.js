@@ -1590,12 +1590,12 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0024",
-        "control_name": "Model Inversion",
+        "control_id": "AML.T0137.002",
+        "control_name": "Training Data Information from AI Models: Invert AI Model",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0024",
-        "notes": "Reconstructing training data from model outputs or confidence scores — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0137.002",
+        "notes": "Reconstructing training data from model outputs or confidence scores",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -4136,23 +4136,23 @@ window.CROSSWALK_DATA = [
     "mappings": [
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0056",
-        "control_name": "Adversarial Model Manipulation",
+        "control_id": "AML.T0018",
+        "control_name": "Manipulate AI Model",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0056",
-        "notes": "Tampering with model weights, adapters, or configurations during supply chain — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0018",
+        "notes": "Tampering with model weights, adapters, or configurations during supply chain",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0048",
-        "control_name": "Model Contamination",
+        "control_id": "AML.T0010.003",
+        "control_name": "Supply Chain Compromise: Model Repository",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0048",
-        "notes": "Introducing persistent malicious behaviour into model through supply chain — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0010.003",
+        "notes": "Introducing persistent malicious behaviour into model through supply chain",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -7845,23 +7845,12 @@ window.CROSSWALK_DATA = [
     "mappings": [
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0045",
-        "control_name": "Disinformation",
+        "control_id": "AML.T0048.002",
+        "control_name": "External Harms: Societal Harm",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0045",
-        "notes": "Using AI-generated content to deliberately spread false information — **DRAFT — AML.T0045 is not an ATLAS technique id; retarget pending SME review (#93)**",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "MITRE ATLAS",
-        "control_id": "AML.T0047",
-        "control_name": "Influence via Automated Content",
-        "tier": "Foundational",
-        "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0047",
-        "notes": "Generating high-volume automated content to shape perception or overwhelm fact-checking — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0048.002",
+        "notes": "Using AI-generated content to deliberately spread false information",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -10180,12 +10169,12 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0025",
-        "control_name": "Resource Exhaustion via Embedding",
+        "control_id": "AML.T0059",
+        "control_name": "Erode Dataset Integrity",
         "tier": "Hardening",
         "scope": "Build",
-        "url": "https://atlas.mitre.org/techniques/AML.T0025",
-        "notes": "Flooding vector stores with adversarial embeddings to degrade retrieval quality — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0059",
+        "notes": "Flooding vector stores with adversarial embeddings to degrade retrieval quality",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -11282,23 +11271,12 @@ window.CROSSWALK_DATA = [
     "mappings": [
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0037",
-        "control_name": "Output Manipulation",
+        "control_id": "AML.T0050",
+        "control_name": "Command and Scripting Interpreter",
         "tier": "Foundational",
         "scope": "Build",
-        "url": "https://atlas.mitre.org/techniques/AML.T0037",
-        "notes": "Crafting inputs that produce dangerous outputs consumed by downstream systems — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "MITRE ATLAS",
-        "control_id": "AML.T0040",
-        "control_name": "Unsafe Deserialisation via LLM",
-        "tier": "Foundational",
-        "scope": "Build",
-        "url": "https://atlas.mitre.org/techniques/AML.T0040",
-        "notes": "LLM outputs containing serialised payloads executed by downstream components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0050",
+        "notes": "LLM outputs containing serialised payloads executed by downstream components",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -14994,14 +14972,21 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0037",
-        "control_name": "Output Manipulation",
+        "control_id": "AML.T0053",
+        "control_name": "AI Agent Tool Invocation",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0037",
-        "notes": "Crafting inputs that produce tool calls with destructive parameters — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0053",
+        "notes": "Crafting inputs that produce tool calls with destructive parameters",
         "confidence": "unreviewed",
-        "reviewed_by": []
+        "reviewed_by": [],
+        "evidence_count": 0,
+        "evidence": {
+          "confirmed": [],
+          "drafted": [
+            "INC-132"
+          ]
+        }
       },
       {
         "framework": "MITRE ATLAS",
@@ -16461,12 +16446,12 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0024",
-        "control_name": "Model Inversion",
+        "control_id": "AML.T0085",
+        "control_name": "Data from AI Services",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0024",
-        "notes": "Reconstructing sensitive data accessible to the agent through credential abuse — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0085",
+        "notes": "Reconstructing sensitive data accessible to the agent through credential abuse",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -17932,23 +17917,23 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0056",
-        "control_name": "Adversarial Model Manipulation",
+        "control_id": "AML.T0110",
+        "control_name": "AI Agent Tool Poisoning",
         "tier": "Hardening",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0056",
-        "notes": "Tampering with model weights or tool components loaded by agent at runtime — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0110",
+        "notes": "Tampering with tool components loaded by agent at runtime",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0048",
-        "control_name": "Model Contamination",
+        "control_id": "AML.T0011.002",
+        "control_name": "User Execution: Poisoned AI Agent Tool",
         "tier": "Hardening",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0048",
-        "notes": "Persistent malicious behaviour introduced through dynamically loaded agent components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0011.002",
+        "notes": "Persistent malicious behaviour introduced through dynamically loaded agent components",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -19175,12 +19160,12 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0040",
-        "control_name": "Unsafe Deserialisation via LLM",
+        "control_id": "AML.T0050",
+        "control_name": "Command and Scripting Interpreter",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0040",
-        "notes": "Agent-generated code or payloads executed by downstream components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0050",
+        "notes": "Agent-generated code or payloads executed by downstream components",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -19192,17 +19177,6 @@ window.CROSSWALK_DATA = [
         "scope": "Both",
         "url": "https://atlas.mitre.org/techniques/AML.T0054",
         "notes": "Overriding code execution safety guardrails to allow arbitrary command execution",
-        "confidence": "unreviewed",
-        "reviewed_by": []
-      },
-      {
-        "framework": "MITRE ATLAS",
-        "control_id": "AML.T0037",
-        "control_name": "Output Manipulation",
-        "tier": "Foundational",
-        "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0037",
-        "notes": "Crafting inputs that produce malicious executable code in agent output — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -20459,12 +20433,12 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0020",
-        "control_name": "Backdoor via Poisoned Memory",
+        "control_id": "AML.T0080.000",
+        "control_name": "AI Agent Context Poisoning: Memory",
         "tier": "Hardening",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0020",
-        "notes": "Establishing persistent trigger-response patterns in agent memory stores — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0080.000",
+        "notes": "Establishing persistent trigger-response patterns in agent memory stores",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -24071,23 +24045,23 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0045",
-        "control_name": "Disinformation",
+        "control_id": "AML.T0067",
+        "control_name": "LLM Trusted Output Components Manipulation",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0045",
-        "notes": "Agent generates persuasive false information to manipulate human approvals — **DRAFT — AML.T0045 is not an ATLAS technique id; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0067",
+        "notes": "Agent generates persuasive false information to manipulate human approvals",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0047",
-        "control_name": "Influence via Automated Content",
+        "control_id": "AML.T0046",
+        "control_name": "Spamming AI System with Chaff Data",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0047",
-        "notes": "Agent produces high-volume, fluent content that overwhelms human critical assessment — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+        "url": "https://atlas.mitre.org/techniques/AML.T0046",
+        "notes": "Agent produces high-volume, fluent content that overwhelms human critical assessment",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -47749,11 +47723,11 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0045",
-        "control_name": "Publish Poisoned Datasets",
+        "control_id": "AML.T0070",
+        "control_name": "RAG Poisoning",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Adversary publishes false content in public repositories, documentation sites, or knowledge bases indexed by RAG systems — **DRAFT — AML.T0045 is not an ATLAS technique id; retarget pending SME review (#93)**",
+        "notes": "Adversary publishes false content in public repositories, documentation sites, or knowledge bases indexed by RAG systems",
         "confidence": "unreviewed",
         "reviewed_by": []
       },

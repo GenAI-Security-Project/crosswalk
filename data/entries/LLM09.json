@@ -29,12 +29,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0025",
-      "control_name": "Resource Exhaustion via Embedding",
+      "control_id": "AML.T0059",
+      "control_name": "Erode Dataset Integrity",
       "tier": "Hardening",
       "scope": "Build",
-      "url": "https://atlas.mitre.org/techniques/AML.T0025",
-      "notes": "Flooding vector stores with adversarial embeddings to degrade retrieval quality — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0059",
+      "notes": "Flooding vector stores with adversarial embeddings to degrade retrieval quality",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

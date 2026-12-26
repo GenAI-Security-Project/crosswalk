@@ -84,12 +84,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0040",
-      "control_name": "Unsafe Deserialisation via LLM",
+      "control_id": "AML.T0050",
+      "control_name": "Command and Scripting Interpreter",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0040",
-      "notes": "Agent-generated code or payloads executed by downstream components — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
+      "url": "https://atlas.mitre.org/techniques/AML.T0050",
+      "notes": "Agent-generated code or payloads executed by downstream components",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -101,17 +101,6 @@
       "scope": "Both",
       "url": "https://atlas.mitre.org/techniques/AML.T0054",
       "notes": "Overriding code execution safety guardrails to allow arbitrary command execution",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "MITRE ATLAS",
-      "control_id": "AML.T0037",
-      "control_name": "Output Manipulation",
-      "tier": "Foundational",
-      "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0037",
-      "notes": "Crafting inputs that produce malicious executable code in agent output — **DRAFT — not an ATLAS technique name; retarget pending SME review (#93)**",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
