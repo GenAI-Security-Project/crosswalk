@@ -836,17 +836,7 @@
       "control_name": "Secret Leakage",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Scan system prompts for credential patterns before deployment",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP NHI Top 10",
-      "control_id": "NHI-6",
-      "control_name": "Insecure Credential Storage",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Externalise credentials to vault; reference by ID in system prompt",
+      "notes": "Scan system prompts for credential patterns before deployment; externalise credentials to vault and reference them by ID in the system prompt",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

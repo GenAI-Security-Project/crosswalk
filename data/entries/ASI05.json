@@ -787,7 +787,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-5",
-      "control_name": "Over-Privileged NHI",
+      "control_name": "Overprivileged NHI",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Sandbox code execution under a separate, minimal credential — not the agent's primary identity",
@@ -797,7 +797,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-8",
-      "control_name": "Environment Isolation Failure",
+      "control_name": "Environment Isolation",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Strict environment isolation for code execution — dedicated sandboxed identity",

@@ -815,7 +815,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-5",
-      "control_name": "Over-Privileged NHI",
+      "control_name": "Overprivileged NHI",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Least privilege — rogue agent with narrow scope causes less damage before containment",
@@ -832,7 +832,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Short-lived credentials — rogue detection triggers token expiry without requiring manual revocation",

@@ -697,7 +697,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-5",
-      "control_name": "Over-Privileged NHI",
+      "control_name": "Overprivileged NHI",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Per-stage credentials with minimum scope",

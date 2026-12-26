@@ -35,7 +35,7 @@ The NHI risks that most directly amplify DSGAI vulnerabilities:
 - **Training data poisoning (DSGAI04):** possible only when pipeline
   credentials have write access to training stores (NHI-5).
 - **RAG corpus manipulation (DSGAI04):** possible only when corpus
-  write credentials are insufficiently protected (NHI-5, NHI-6, NHI-7).
+  write credentials are insufficiently protected (NHI-5, NHI-2, NHI-7).
 - **Data leakage in retrieval (DSGAI13):** enabled when embedding
   store service accounts have cross-tenant read scope (NHI-5).
 - **Third-party data dependencies (DSGAI04):** third-party data
@@ -57,10 +57,10 @@ that access them.
 | NHI-2 | Secret Leakage | Credentials exposed in code, logs, config, model outputs |
 | NHI-3 | Vulnerable Third-Party NHI | Third-party tokens and identities with excessive permissions |
 | NHI-4 | Insecure Authentication | Weak or missing authentication for machine-to-machine communication |
-| NHI-5 | Over-Privileged NHI | NHIs with more permissions than required |
-| NHI-6 | Insecure Credential Storage | Credentials stored insecurely — plaintext, weak encryption |
-| NHI-7 | Long-Lived Credentials | Credentials without rotation, expiry, or revocation |
-| NHI-8 | Environment Isolation Failure | Credentials shared across environments |
+| NHI-5 | Overprivileged NHI | NHIs with more permissions than required |
+| NHI-6 | Insecure Cloud Deployment Configurations | CI/CD pipelines that reach cloud services with static credentials or weakly validated OIDC trust |
+| NHI-7 | Long-Lived Secrets | Credentials without rotation, expiry, or revocation |
+| NHI-8 | Environment Isolation | Credentials shared across environments |
 | NHI-9 | NHI Reuse | Same credentials used across multiple services or data flows |
 | NHI-10 | Human Use of NHI | Humans using machine credentials — no attribution |
 
@@ -71,21 +71,21 @@ that access them.
 | DSGAI ID | Name | Severity | Primary NHI Entries | Tier |
 |---|---|---|---|---|
 | DSGAI01 | Sensitive Data Leakage | Critical | NHI-2, NHI-5, NHI-7 | Foundational–Hardening |
-| DSGAI02 | Agent Identity & Credential Exposure | Critical | NHI-5, NHI-4, NHI-2, NHI-7, NHI-9, NHI-6 | Foundational–Advanced |
+| DSGAI02 | Agent Identity & Credential Exposure | Critical | NHI-5, NHI-4, NHI-2, NHI-7, NHI-9 | Foundational–Advanced |
 | DSGAI03 | Shadow AI & Unsanctioned Data Flows | High | NHI-2, NHI-3, NHI-10 | Foundational–Hardening |
-| DSGAI04 | Data, Model & Artifact Poisoning | Critical | NHI-5, NHI-6, NHI-7, NHI-3, NHI-8, NHI-2 | Hardening–Advanced |
+| DSGAI04 | Data, Model & Artifact Poisoning | Critical | NHI-5, NHI-2, NHI-7, NHI-3, NHI-8 | Hardening–Advanced |
 | DSGAI05 | Data Integrity & Validation Failures | High | NHI-4, NHI-5, NHI-9 | Foundational–Hardening |
 | DSGAI06 | Tool, Plugin & Agent Data Exchange Risks | High | NHI-3, NHI-5, NHI-9 | Foundational–Hardening |
 | DSGAI07 | Data Governance, Lifecycle & Classification for AI Systems | High | NHI-10, NHI-2, NHI-5 | Foundational–Hardening |
 | DSGAI08 | Non-Compliance & Regulatory Violations | High | NHI-10, NHI-2 (attribution) | Foundational–Hardening |
 | DSGAI09 | Multimodal Capture & Cross-Channel Data Leakage | High | NHI-3 | Foundational |
 | DSGAI10 | Synthetic Data, Anonymization & Transformation Pitfalls | Medium | NHI-8, NHI-5 | Foundational |
-| DSGAI11 | Cross-Context & Multi-User Conversation Bleed | High | NHI-5, NHI-6 (session store) | Hardening–Advanced |
+| DSGAI11 | Cross-Context & Multi-User Conversation Bleed | High | NHI-5, NHI-2 (session store) | Hardening–Advanced |
 | DSGAI12 | Unsafe Natural-Language Data Gateways (LLM-to-SQL/Graph) | Critical | NHI-5, NHI-9, NHI-10 | Hardening–Advanced |
 | DSGAI13 | Vector Store Platform Data Security | High | NHI-5, NHI-4, NHI-9 | Hardening–Advanced |
 | DSGAI14 | Excessive Telemetry & Monitoring Leakage | High | NHI-5, NHI-2 (log access) | Foundational–Hardening |
 | DSGAI15 | Over-Broad Context Windows & Prompt Over-Sharing | High | NHI-5 (data feed access) | Hardening–Advanced |
-| DSGAI16 | Endpoint & Browser Assistant Overreach | High | NHI-6, NHI-7, NHI-10 | Foundational–Hardening |
+| DSGAI16 | Endpoint & Browser Assistant Overreach | High | NHI-2, NHI-7, NHI-10 | Foundational–Hardening |
 | DSGAI17 | Data Availability & Resilience Failures in AI Pipelines | High | NHI-9, NHI-5 (cascade amplifiers) | Hardening–Advanced |
 | DSGAI18 | Inference & Data Reconstruction | High | NHI-5, NHI-7 | Hardening–Advanced |
 | DSGAI19 | Human-in-the-Loop & Labeler Overexposure | Medium | NHI-3, NHI-1, NHI-10 | Foundational–Hardening |
@@ -123,8 +123,8 @@ cause damage proportional to the credential scope of the pipeline.
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
 | NHI-2 Secret Leakage | Credentials embedded in model outputs, training data or config files surface in responses or expose sensitive data sources | Output scanning for credential patterns; audit config files for embedded credentials |
-| NHI-5 Over-Privileged NHI | Over-broad retrieval and pipeline credentials return or ingest data beyond user entitlement and approved sources, and set the blast radius of injected instructions | Minimum scope for retrieval and pipeline service accounts; scope pipeline credentials to approved data sources only |
-| NHI-7 Long-Lived Credentials | Injected actions can use pipeline tokens for extended period | Short-lived tokens for all data pipeline service accounts |
+| NHI-5 Overprivileged NHI | Over-broad retrieval and pipeline credentials return or ingest data beyond user entitlement and approved sources, and set the blast radius of injected instructions | Minimum scope for retrieval and pipeline service accounts; scope pipeline credentials to approved data sources only |
+| NHI-7 Long-Lived Secrets | Injected actions can use pipeline tokens for extended period | Short-lived tokens for all data pipeline service accounts |
 
 **Mitigations:**
 
@@ -150,18 +150,17 @@ and agents that call downstream systems with their own identity instead
 of the identity of the user who delegated the task. In that last case,
 the downstream system authorizes the agent rather than the user, so the
 user can reach data they are not entitled to. The same credential
-failures on model weight storage (NHI-5, NHI-6) determine who can
+failures on model weight storage (NHI-5, NHI-2) determine who can
 exfiltrate proprietary models.
 
 #### NHI mapping
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Agent tokens and GenAI service accounts carry broader scope than the task or declared function needs; delegated calls are authorized against the agent, not the user; model storage accounts can be read from unexpected paths | Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions; only the authorised inference service can read model weights |
+| NHI-5 Overprivileged NHI | Agent tokens and GenAI service accounts carry broader scope than the task or declared function needs; delegated calls are authorized against the agent, not the user; model storage accounts can be read from unexpected paths | Per-task, least-privilege scopes; for delegated calls, pass the user's identity so access is bounded by both the user's and the agent's permissions; only the authorised inference service can read model weights |
 | NHI-4 Insecure Authentication | Agent-facing endpoints and proxies accept requests without authenticating the caller, so any client can use the credential they hold | Authenticate every caller of an agent, tool server or proxy; do not rely on network position |
-| NHI-2 Secret Leakage | Agent credentials appear in prompts, tool payloads, memory stores or logs | Keep credentials out of model context; inject them at the tool boundary |
-| NHI-6 Insecure Credential Storage | Model storage credentials in plaintext config | Vault all model storage credentials |
-| NHI-7 Long-Lived Credentials | Long-lived agent keys and data access credentials stay valid after the task or session ends | Issue short-lived, task-bound tokens |
+| NHI-2 Secret Leakage | Agent credentials appear in prompts, tool payloads, memory stores or logs; model storage credentials in plaintext config | Keep credentials out of model context; inject them at the tool boundary; vault all model storage credentials |
+| NHI-7 Long-Lived Secrets | Long-lived agent keys and data access credentials stay valid after the task or session ends | Issue short-lived, task-bound tokens |
 | NHI-9 NHI Reuse | One identity shared by several agents, tools or GenAI system functions removes attribution and containment | A distinct identity per agent, tool integration and function |
 | NHI-1 Improper Offboarding | Retired agents and integrations keep working credentials | Revoke credentials when an agent, tool or integration is decommissioned |
 | NHI-10 Human Use of NHI | People use agent or service credentials directly, so actions cannot be attributed | Prohibit human use of agent identities; give people their own identities |
@@ -174,7 +173,7 @@ exfiltrate proprietary models.
   authorised inference service identity
 - NHI-4: authenticate every caller of agent endpoints, tool servers and proxies
 - NHI-2: no credentials in prompts, tool arguments, memory or logs
-- NHI-6: vault all model storage access credentials
+- NHI-2: vault all model storage access credentials
 - NHI-7: JIT short-lived, task-scoped tokens (see RECIPES.md)
 - NHI-9: one identity per agent, tool and GenAI system component, so a compromise is contained and attributable
 - NHI-1: credential revocation is part of agent and integration decommissioning
@@ -209,7 +208,7 @@ leave without visibility.
 
 Credential access is the attack path for poisoning. Without write
 credentials to training data and corpus stores, most external poisoning
-and corpus manipulation is not possible; NHI-5, NHI-6 and NHI-7 are the
+and corpus manipulation is not possible; NHI-5, NHI-2 and NHI-7 are the
 enabling conditions. Model provider credentials, model registry tokens
 and third-party data source keys are third-party NHIs (NHI-3), often
 held with excessive scope on behalf of an external relationship.
@@ -218,17 +217,16 @@ held with excessive scope on behalf of an external relationship.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Write access to training data and corpus stores is held by service accounts that do not need it | Separate read and write credentials; write accounts require MFA |
-| NHI-6 Insecure Credential Storage | Training pipeline and corpus write credentials in plaintext config | Vault all training pipeline and corpus write credentials |
-| NHI-7 Long-Lived Credentials | Long-lived write credentials create a persistent poisoning window | Short-lived write tokens; rotate frequently |
+| NHI-5 Overprivileged NHI | Write access to training data and corpus stores is held by service accounts that do not need it | Separate read and write credentials; write accounts require MFA |
+| NHI-7 Long-Lived Secrets | Long-lived write credentials create a persistent poisoning window | Short-lived write tokens; rotate frequently |
 | NHI-3 Vulnerable Third-Party NHI | Model provider and third-party data source API keys with excessive scope | Review and reduce scope of all model provider and third-party credentials |
-| NHI-8 Environment Isolation Failure | The same model registry or third-party credentials are used across dev, staging and production | Separate credentials per environment |
-| NHI-2 Secret Leakage | Model provider and third-party credentials in pipeline or shared config | Vault all model provider and third-party data source credentials |
+| NHI-8 Environment Isolation | The same model registry or third-party credentials are used across dev, staging and production | Separate credentials per environment |
+| NHI-2 Secret Leakage | Training pipeline, corpus write, model provider and third-party credentials in plaintext, pipeline or shared config | Vault all training pipeline, corpus write, model provider and third-party data source credentials |
 
 **Mitigations:**
 
 - NHI-5: read-only credentials for training-time and inference-time data access; write credentials separate and MFA-protected
-- NHI-6: vault all training pipeline and corpus write credentials; no plaintext in config
+- NHI-2: vault all training pipeline and corpus write credentials; no plaintext in config
 - NHI-7: automated rotation for all training data and corpus write credentials
 - NHI-3: assess and reduce scope of all model provider and third-party data source credentials
 - NHI-8: separate credentials per environment, model version and third-party source
@@ -249,7 +247,7 @@ the structural causes of insecure data pipelines.
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
 | NHI-4 Insecure Authentication | Unauthenticated connections between pipeline stages | Require mTLS or token auth for all pipeline connections |
-| NHI-5 Over-Privileged NHI | Pipeline service account with access to all stages | Per-stage credentials with minimum scope |
+| NHI-5 Overprivileged NHI | Pipeline service account with access to all stages | Per-stage credentials with minimum scope |
 | NHI-9 NHI Reuse | Same credential used for multiple pipeline stages | Separate credentials per stage |
 
 **Mitigations:**
@@ -271,7 +269,7 @@ Third-party tool credentials (NHI-3) and shared tool credentials
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
 | NHI-3 Vulnerable Third-Party NHI | Third-party tool credentials with excessive data access | Review all third-party tool credentials; reduce to minimum scope |
-| NHI-5 Over-Privileged NHI | Tool integration credentials with broad data access | Minimum scope per tool integration |
+| NHI-5 Overprivileged NHI | Tool integration credentials with broad data access | Minimum scope per tool integration |
 | NHI-9 NHI Reuse | Same credential used across multiple tool integrations | Separate credentials per tool |
 
 **Mitigations:**
@@ -298,7 +296,7 @@ identities in lineage records.
 | NHI-10 Human Use of NHI | Machine credentials used for ingestion, and humans using machine credentials for deletion, leave no individual attribution or audit trail | Enforce machine identity per pipeline component and human identity for all compliance operations |
 | NHI-1 Improper Offboarding | Decommissioned pipeline identities remain in lineage records | Timely offboarding of pipeline NHIs |
 | NHI-2 Secret Leakage | Lineage system credentials leaked — provenance records can be tampered | Protect lineage system credentials |
-| NHI-5 Over-Privileged NHI | Service account with access to retained data beyond declared function | Minimum scope for data access credentials |
+| NHI-5 Overprivileged NHI | Service account with access to retained data beyond declared function | Minimum scope for data access credentials |
 
 **Mitigations:**
 
@@ -363,8 +361,8 @@ data was intended.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-8 Environment Isolation Failure | Development and test environments use production credentials and pull real data | Separate credentials per environment; no production read access from non-production |
-| NHI-5 Over-Privileged NHI | Synthetic-data generation jobs keep read access to raw sources after generation | Scope generation jobs to the source data they need, for as long as they need it |
+| NHI-8 Environment Isolation | Development and test environments use production credentials and pull real data | Separate credentials per environment; no production read access from non-production |
+| NHI-5 Overprivileged NHI | Synthetic-data generation jobs keep read access to raw sources after generation | Scope generation jobs to the source data they need, for as long as they need it |
 
 **Mitigations:**
 
@@ -377,20 +375,20 @@ data was intended.
 
 Session store access credentials determine who can read or write
 session data. Over-broad session store credentials (NHI-5) or
-insecurely stored session store access keys (NHI-6) enable
+insecurely stored session store access keys (NHI-2) enable
 cross-session attacks.
 
 #### NHI mapping
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Session store service account with cross-user read/write access | Per-user session store access controls |
-| NHI-6 Insecure Credential Storage | Session store access credentials in plaintext | Vault session store credentials |
+| NHI-5 Overprivileged NHI | Session store service account with cross-user read/write access | Per-user session store access controls |
+| NHI-2 Secret Leakage | Session store access credentials in plaintext | Vault session store credentials |
 
 **Mitigations:**
 
 - NHI-5: enforce per-user session isolation at credential level
-- NHI-6: vault all session store credentials
+- NHI-2: vault all session store credentials
 - Session store credentials have minimum scope: one user context, no cross-session access
 
 ---
@@ -406,7 +404,7 @@ gateway's credential becomes the scope of every user's query.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | The gateway's database identity can read far more than any individual user may | Run queries under the requesting user's identity, or a credential scoped to that user |
+| NHI-5 Overprivileged NHI | The gateway's database identity can read far more than any individual user may | Run queries under the requesting user's identity, or a credential scoped to that user |
 | NHI-9 NHI Reuse | All users' queries share one gateway credential, so per-user limits and attribution are lost | Per-user or per-role credentials for the gateway |
 | NHI-10 Human Use of NHI | Analysts use the gateway's service credential directly for ad hoc queries | No human use of the gateway's service identity |
 
@@ -428,7 +426,7 @@ embedding store connections (NHI-4).
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Embedding store service account with cross-tenant read access | Per-tenant credentials or row-level security with minimum scope |
+| NHI-5 Overprivileged NHI | Embedding store service account with cross-tenant read access | Per-tenant credentials or row-level security with minimum scope |
 | NHI-4 Insecure Authentication | Unauthenticated embedding store access | Require authentication for all vector database connections |
 | NHI-9 NHI Reuse | Same embedding store credential used for multiple tenants | Separate credentials per tenant or use row-level security |
 
@@ -450,7 +448,7 @@ and generated outputs. NHI-5 (over-broad log access) and NHI-2
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Inference log service account with broad read access | Minimum scope: only authorised audit function can read inference logs |
+| NHI-5 Overprivileged NHI | Inference log service account with broad read access | Minimum scope: only authorised audit function can read inference logs |
 | NHI-2 Secret Leakage | Service account credentials embedded in inference log entries | Scan and scrub credentials from inference logs |
 
 **Mitigations:**
@@ -471,7 +469,7 @@ expand the attack surface for context poisoning.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Data feed service accounts with access to sensitive data that should not enter context | Scope data feed credentials to approved data only |
+| NHI-5 Overprivileged NHI | Data feed service accounts with access to sensitive data that should not enter context | Scope data feed credentials to approved data only |
 
 **Mitigations:**
 
@@ -491,14 +489,13 @@ compromise, and their actions are hard to tell apart from the user's.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-6 Insecure Credential Storage | Assistant tokens are kept in browser storage, extension storage or local files | Use the platform's secure credential store |
-| NHI-7 Long-Lived Credentials | Extension and assistant tokens do not expire | Short-lived tokens with refresh |
+| NHI-7 Long-Lived Secrets | Extension and assistant tokens do not expire | Short-lived tokens with refresh |
 | NHI-10 Human Use of NHI | The assistant acts with the user's session, so its actions are attributed to the user | A distinct identity for the assistant, recorded in audit trails |
-| NHI-2 Secret Leakage | Assistants read files or pages that contain secrets and send them on | Exclude secret-bearing files and pages from assistant context |
+| NHI-2 Secret Leakage | Assistant tokens are kept in browser storage, extension storage or local files; assistants read files or pages that contain secrets and send them on | Use the platform's secure credential store; exclude secret-bearing files and pages from assistant context |
 
 **Mitigations:**
 
-- NHI-6: platform credential stores for assistant tokens
+- NHI-2: platform credential stores for assistant tokens
 - NHI-7: expiring, refreshable assistant tokens
 - NHI-10: separate assistant identity so its actions are attributable
 - NHI-2: exclude known secret locations from assistant access
@@ -516,7 +513,7 @@ credentials amplify the blast radius of any single-stage failure.
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
 | NHI-9 NHI Reuse | Shared credential across pipeline stages — one failure affects all | Separate credentials per pipeline stage |
-| NHI-5 Over-Privileged NHI | Single credential covering multiple pipeline stages amplifies cascade | Per-stage minimum scope credentials |
+| NHI-5 Overprivileged NHI | Single credential covering multiple pipeline stages amplifies cascade | Per-stage minimum scope credentials |
 
 **Mitigations:**
 
@@ -536,8 +533,8 @@ credentials decide whether such an attack is practical.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Read access to raw embeddings is granted to identities that only need query results | Restrict direct embedding access; expose only query interfaces |
-| NHI-7 Long-Lived Credentials | Long-lived API keys allow sustained, high-volume querying | Short-lived keys with per-identity rate limits |
+| NHI-5 Overprivileged NHI | Read access to raw embeddings is granted to identities that only need query results | Restrict direct embedding access; expose only query interfaces |
+| NHI-7 Long-Lived Secrets | Long-lived API keys allow sustained, high-volume querying | Short-lived keys with per-identity rate limits |
 
 **Mitigations:**
 
@@ -579,8 +576,8 @@ extraction attack surface.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | API credentials with high quota enabling systematic extraction | Per-user quotas; minimum default quota |
-| NHI-7 Long-Lived Credentials | Long-lived inference API credentials enable sustained extraction campaigns | Rotate API credentials; implement per-session tokens |
+| NHI-5 Overprivileged NHI | API credentials with high quota enabling systematic extraction | Per-user quotas; minimum default quota |
+| NHI-7 Long-Lived Secrets | Long-lived inference API credentials enable sustained extraction campaigns | Rotate API credentials; implement per-session tokens |
 
 **Mitigations:**
 
@@ -601,7 +598,7 @@ those sources decide who can change what the model treats as reliable.
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
 | NHI-3 Vulnerable Third-Party NHI | Third-party feeds and connectors write into trusted retrieval sources with broad tokens | Write scopes limited to each feed's own source partition |
-| NHI-5 Over-Privileged NHI | Ingestion identities can write to every trusted source | Separate write credentials per trusted source |
+| NHI-5 Overprivileged NHI | Ingestion identities can write to every trusted source | Separate write credentials per trusted source |
 
 **Mitigations:**
 
@@ -615,11 +612,11 @@ those sources decide who can change what the model treats as reliable.
 | NHI Risk | DSGAI entries most affected | Target state | Owner |
 |---|---|---|---|
 | NHI-1 Improper Offboarding | DSGAI02, DSGAI07, DSGAI19 | Automated on component decommission | IAM |
-| NHI-2 Secret Leakage | DSGAI01, DSGAI02, DSGAI03, DSGAI04, DSGAI07, DSGAI08, DSGAI14, DSGAI16 | Automated scanning in CI/CD | DevSecOps |
+| NHI-2 Secret Leakage | DSGAI01, DSGAI02, DSGAI03, DSGAI04, DSGAI07, DSGAI08, DSGAI11, DSGAI14, DSGAI16 | All credentials in vault; automated scanning in CI/CD | DevSecOps |
 | NHI-3 Third-Party NHI | DSGAI03, DSGAI04, DSGAI06, DSGAI09, DSGAI19, DSGAI21 | Assessed and minimum-scoped | Security |
 | NHI-4 Insecure Authentication | DSGAI02, DSGAI05, DSGAI13 | mTLS enforced across pipelines | Platform |
-| NHI-5 Over-Privileged NHI | DSGAI01, DSGAI02, DSGAI04, DSGAI05, DSGAI06, DSGAI07, DSGAI10, DSGAI11, DSGAI12, DSGAI13, DSGAI14, DSGAI15, DSGAI17, DSGAI18, DSGAI20, DSGAI21 | Least-privilege per component | IAM |
-| NHI-6 Insecure Storage | DSGAI02, DSGAI04, DSGAI11, DSGAI16 | All credentials in vault | Platform |
+| NHI-5 Overprivileged NHI | DSGAI01, DSGAI02, DSGAI04, DSGAI05, DSGAI06, DSGAI07, DSGAI10, DSGAI11, DSGAI12, DSGAI13, DSGAI14, DSGAI15, DSGAI17, DSGAI18, DSGAI20, DSGAI21 | Least-privilege per component | IAM |
+| NHI-6 Insecure Cloud Deployment | None mapped | OIDC for CI/CD; no static cloud credentials | Platform |
 | NHI-7 Long-Lived | DSGAI01, DSGAI02, DSGAI04, DSGAI16, DSGAI18, DSGAI20 | Rotation automated | IAM |
 | NHI-8 Env Isolation | DSGAI04, DSGAI10 | Env separation enforced | DevSecOps |
 | NHI-9 NHI Reuse | DSGAI02, DSGAI05, DSGAI06, DSGAI12, DSGAI13, DSGAI17 | Separate credential per component | IAM |
@@ -643,6 +640,7 @@ those sources decide who can change what the model treats as reliable.
 |---|---|---|
 | 1.0.0 | 2026-03-27 | Initial release — full mapping DSGAI01–DSGAI21 to NHI Top 10 |
 | 1.1.0 | 2026-11-27 | Aligned headings with the DSGAI 2026 v1.0 taxonomy ([#444](https://github.com/GenAI-Security-Project/crosswalk/issues/444)): moved existing sections to the entries they address, added sections for DSGAI03, DSGAI09, DSGAI10, DSGAI12, DSGAI16, DSGAI18, DSGAI19 and DSGAI21 and new rows for DSGAI02, removed the section with no 2026 counterpart (Guardrail Circumvention), and merged repeated controls within an entry into one row |
+| 1.1.1 | 2026-12-25 | Corrected NHI titles against the published 2025 list: NHI-6 is Insecure Cloud Deployment Configurations, not Insecure Credential Storage. Credential storage rows moved to NHI-2 Secret Leakage |
 
 ---
 

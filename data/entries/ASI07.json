@@ -780,7 +780,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Short-lived A2A tokens with nonce-based replay protection",

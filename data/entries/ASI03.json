@@ -810,7 +810,7 @@
       "control_name": "Secret Leakage",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "No credentials in agent context, logs, or tool payloads — secret manager only",
+      "notes": "No credentials in agent context, logs, or tool payloads — secret manager only, no cleartext storage anywhere",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -837,7 +837,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-5",
-      "control_name": "Over-Privileged NHI",
+      "control_name": "Overprivileged NHI",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Least privilege per agent role — scope enforced, reviewed quarterly",
@@ -855,17 +855,17 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-6",
-      "control_name": "Insecure Credential Storage",
+      "control_name": "Insecure Cloud Deployment Configurations",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Secret manager for all agent credentials — no cleartext storage anywhere",
+      "notes": "OIDC for CI/CD access to cloud services — issuer, audience and subject claims validated, least-privilege deployment roles, no static credentials — **DRAFT — SME review required**",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Short-lived credentials — task-scoped tokens with automatic expiry",
@@ -875,7 +875,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-8",
-      "control_name": "Environment Isolation Failure",
+      "control_name": "Environment Isolation",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Strict environment isolation — separate credentials per environment, no cross-environment reuse",

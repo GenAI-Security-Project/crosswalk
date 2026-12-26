@@ -773,24 +773,14 @@
       "control_name": "Secret Leakage",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Scan all paths where memory store credentials could leak — logs, config, agent context",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP NHI Top 10",
-      "control_id": "NHI-6",
-      "control_name": "Insecure Credential Storage",
-      "tier": "Hardening",
-      "scope": "Both",
-      "notes": "Secret manager for all memory store credentials — no cleartext anywhere",
+      "notes": "Secret manager for all memory store credentials — no cleartext anywhere; scan all paths where they could leak — logs, config, agent context",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Hardening",
       "scope": "Both",
       "notes": "Short-lived credentials for memory store access — rotate on each agent session",

@@ -32521,7 +32521,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Output filtering: detect and redact credential patterns in all outputs"
+        "notes": "Output filtering: detect and redact credential patterns in all outputs; audit all config and data sources for embedded credentials"
       },
       {
         "id": "LLM04",
@@ -32548,7 +32548,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Scan system prompts for credential patterns before deployment"
+        "notes": "Scan system prompts for credential patterns before deployment; externalise credentials to vault and reference them by ID in the system prompt"
       },
       {
         "id": "LLM10",
@@ -32566,7 +32566,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "No credentials in agent context, logs, or tool payloads — secret manager only"
+        "notes": "No credentials in agent context, logs, or tool payloads — secret manager only, no cleartext storage anywhere"
       },
       {
         "id": "ASI04",
@@ -32575,7 +32575,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Scan all agent components for credential access patterns before deployment"
+        "notes": "Scan all agent components for credential access patterns before deployment; credential isolation — components cannot access other components' credentials"
       },
       {
         "id": "ASI06",
@@ -32584,7 +32584,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Scan all paths where memory store credentials could leak — logs, config, agent context"
+        "notes": "Secret manager for all memory store credentials — no cleartext anywhere; scan all paths where they could leak — logs, config, agent context"
       },
       {
         "id": "DSGAI01",
@@ -32602,7 +32602,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Keep credentials out of model context; inject them at the tool boundary"
+        "notes": "Keep credentials out of model context; inject them at the tool boundary; vault all model storage credentials"
       },
       {
         "id": "DSGAI03",
@@ -32620,7 +32620,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Vault all model provider and third-party data source credentials"
+        "notes": "Vault all training pipeline, corpus write, model provider and third-party data source credentials"
       },
       {
         "id": "DSGAI07",
@@ -32641,6 +32641,15 @@ window.CROSSWALK_BACKLINKS = [
         "notes": "Protect audit credential integrity"
       },
       {
+        "id": "DSGAI11",
+        "name": "Cross-Context Conversation Bleed",
+        "source_list": "DSGAI-2026",
+        "severity": "High",
+        "tier": "Hardening",
+        "scope": "Both",
+        "notes": "Vault session store credentials"
+      },
+      {
         "id": "DSGAI14",
         "name": "Excessive Telemetry and Monitoring Leakage",
         "source_list": "DSGAI-2026",
@@ -32656,7 +32665,7 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "High",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Exclude secret-bearing files and pages from assistant context"
+        "notes": "Use the platform's secure credential store; exclude secret-bearing files and pages from assistant context"
       }
     ]
   },
@@ -32830,7 +32839,7 @@ window.CROSSWALK_BACKLINKS = [
   {
     "framework": "OWASP NHI Top 10",
     "control_id": "NHI-5",
-    "control_name": "Over-Privileged NHI",
+    "control_name": "Overprivileged NHI",
     "entries": [
       {
         "id": "LLM01",
@@ -33098,26 +33107,8 @@ window.CROSSWALK_BACKLINKS = [
   {
     "framework": "OWASP NHI Top 10",
     "control_id": "NHI-6",
-    "control_name": "Insecure Credential Storage",
+    "control_name": "Insecure Cloud Deployment Configurations",
     "entries": [
-      {
-        "id": "LLM02",
-        "name": "Sensitive Information Disclosure",
-        "source_list": "LLM-Top10-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Audit all config and data sources for embedded credentials"
-      },
-      {
-        "id": "LLM08",
-        "name": "Hidden Context Exposure",
-        "source_list": "LLM-Top10-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Externalise credentials to vault; reference by ID in system prompt"
-      },
       {
         "id": "ASI03",
         "name": "Identity and Privilege Abuse",
@@ -33125,68 +33116,14 @@ window.CROSSWALK_BACKLINKS = [
         "severity": "Critical",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Secret manager for all agent credentials — no cleartext storage anywhere"
-      },
-      {
-        "id": "ASI04",
-        "name": "Agentic Supply Chain",
-        "source_list": "Agentic-Top10-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Credential isolation — components cannot access other components' credentials"
-      },
-      {
-        "id": "ASI06",
-        "name": "Memory and Context Poisoning",
-        "source_list": "Agentic-Top10-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Secret manager for all memory store credentials — no cleartext anywhere"
-      },
-      {
-        "id": "DSGAI02",
-        "name": "Agent Identity and Credential Exposure",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Vault all model storage credentials"
-      },
-      {
-        "id": "DSGAI04",
-        "name": "Data Model and Artifact Poisoning",
-        "source_list": "DSGAI-2026",
-        "severity": "Critical",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Vault all training pipeline and corpus write credentials"
-      },
-      {
-        "id": "DSGAI11",
-        "name": "Cross-Context Conversation Bleed",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Hardening",
-        "scope": "Both",
-        "notes": "Vault session store credentials"
-      },
-      {
-        "id": "DSGAI16",
-        "name": "Endpoint and Browser Overreach",
-        "source_list": "DSGAI-2026",
-        "severity": "High",
-        "tier": "Foundational",
-        "scope": "Both",
-        "notes": "Use the platform's secure credential store"
+        "notes": "OIDC for CI/CD access to cloud services — issuer, audience and subject claims validated, least-privilege deployment roles, no static credentials — **DRAFT — SME review required**"
       }
     ]
   },
   {
     "framework": "OWASP NHI Top 10",
     "control_id": "NHI-7",
-    "control_name": "Long-Lived Credentials",
+    "control_name": "Long-Lived Secrets",
     "entries": [
       {
         "id": "LLM01",
@@ -33319,7 +33256,7 @@ window.CROSSWALK_BACKLINKS = [
   {
     "framework": "OWASP NHI Top 10",
     "control_id": "NHI-8",
-    "control_name": "Environment Isolation Failure",
+    "control_name": "Environment Isolation",
     "entries": [
       {
         "id": "LLM04",

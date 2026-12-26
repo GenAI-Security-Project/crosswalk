@@ -934,7 +934,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-5",
-      "control_name": "Over-Privileged NHI",
+      "control_name": "Overprivileged NHI",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Minimum credential scope per tool integration",
@@ -944,7 +944,7 @@
     {
       "framework": "OWASP NHI Top 10",
       "control_id": "NHI-7",
-      "control_name": "Long-Lived Credentials",
+      "control_name": "Long-Lived Secrets",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Short-lived JIT credentials per task (see RECIPES.md)",

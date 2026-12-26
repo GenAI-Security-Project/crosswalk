@@ -21,6 +21,10 @@
  * it cannot contain the framework's unmapped controls. Those are `partial`
  * regardless of what their true total turns out to be.
  *
+ * A block that already carries a `total` was counted by a human against the
+ * published framework. It is kept exactly as written, and a warning is printed
+ * if the registry's controls no longer match its `included` count.
+ *
  * Usage:
  *   node scripts/inventory-completeness.js            # annotate + report
  *   node scripts/inventory-completeness.js --check    # fail if any registry lacks the field
@@ -77,6 +81,20 @@ for (const file of fs.readdirSync(FW_DIR).filter((n) => n.endsWith('.json'))) {
       console.error(`✗ ${file} has no inventory_completeness block`);
       missing++;
     }
+    continue;
+  }
+
+  const existing = reg.inventory_completeness;
+  if (existing?.total && !COMPLETE_BY_DEFINITION[name]) {
+    const counted = controls.length ? controls : items;
+    const current = counted.filter((c) => !c.source_status?.startsWith('absent-from-')).length;
+    if (existing.included !== current) {
+      console.error(
+        `⚠ ${file}: ${current} controls in the registry, but its verified inventory says ` +
+          `${existing.included}. Re-count it and update inventory_completeness.`,
+      );
+    }
+    rows.push({ name, file, ...existing });
     continue;
   }
 

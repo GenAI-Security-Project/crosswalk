@@ -10442,7 +10442,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Encoding and Sanitization",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V1.1.2",
@@ -10468,7 +10468,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V1",
         "function": "Encoding and Sanitization",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V1.2.4",
@@ -10484,7 +10484,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V1",
         "function": "Encoding and Sanitization",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V1.3.1",
@@ -10532,7 +10532,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V1",
         "function": "Encoding and Sanitization",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V1.5.3",
@@ -10548,7 +10548,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Validation and Business Logic",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V2.2",
@@ -10556,7 +10556,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V2",
         "function": "Validation and Business Logic",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V2.2.1",
@@ -10572,7 +10572,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V2",
         "function": "Validation and Business Logic",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V2.3.1",
@@ -10588,7 +10588,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V2",
         "function": "Validation and Business Logic",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V2.4.1",
@@ -10612,7 +10612,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Web Frontend Security",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V3.5",
@@ -10620,7 +10620,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V3",
         "function": "Web Frontend Security",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V3.5.1",
@@ -10636,7 +10636,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V3",
         "function": "Web Frontend Security",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V3.6.1",
@@ -10652,7 +10652,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "File Handling",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V5.2",
@@ -10660,7 +10660,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V5",
         "function": "File Handling",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V5.2.1",
@@ -10684,7 +10684,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Authentication",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V6.2",
@@ -10692,7 +10692,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V6",
         "function": "Authentication",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V6.2.1",
@@ -10708,7 +10708,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Session Management",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V7.4",
@@ -10716,7 +10716,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V7",
         "function": "Session Management",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V7.4.1",
@@ -10732,7 +10732,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Authorization",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V8.1.3",
@@ -10758,7 +10758,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V8",
         "function": "Authorization",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V8.2.1",
@@ -10774,7 +10774,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V8",
         "function": "Authorization",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V8.3.1",
@@ -10835,7 +10835,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Secure Communication",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V12.2",
@@ -10843,7 +10843,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V12",
         "function": "Secure Communication",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V12.2.1",
@@ -10859,7 +10859,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Configuration",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V13.1.2",
@@ -10876,7 +10876,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V13",
         "function": "Configuration",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V13.2.1",
@@ -10892,7 +10892,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V13",
         "function": "Configuration",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V13.4.5",
@@ -10908,7 +10908,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Data Protection",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V14.1",
@@ -10916,7 +10916,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V14",
         "function": "Data Protection",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V14.1.1",
@@ -10949,7 +10949,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V14",
         "function": "Data Protection",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V14.2.1",
@@ -10973,7 +10973,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Secure Coding and Architecture",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V15.3",
@@ -10981,7 +10981,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V15",
         "function": "Secure Coding and Architecture",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V15.3.3",
@@ -11005,7 +11005,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": null,
         "function": "Security Logging and Error Handling",
-        "kind": "control"
+        "kind": "chapter"
       },
       {
         "control_id": "V16.2",
@@ -11013,7 +11013,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V16",
         "function": "Security Logging and Error Handling",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V16.2.5",
@@ -11029,7 +11029,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V16",
         "function": "Security Logging and Error Handling",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V16.3.1",
@@ -11053,7 +11053,7 @@ window.CROSSWALK_FRAMEWORKS = [
         "description": "",
         "parent": "V16",
         "function": "Security Logging and Error Handling",
-        "kind": "control"
+        "kind": "section"
       },
       {
         "control_id": "V16.5.1",
@@ -11092,13 +11092,18 @@ window.CROSSWALK_FRAMEWORKS = [
         "date": "2026-09-18",
         "change": "Re-mapped to ASVS 5.0.0 using the project's own mapping_v4.0.3_to_v5.0.0.yml: 78 items -> 78, titles from the 5.0.0 release; 11 id(s) 5.0.0 deleted are kept and flagged (#22)",
         "author": "OWASP GenAI Data Security Initiative"
+      },
+      {
+        "date": "2026-12-25",
+        "change": "Inventory count corrected from 78 to 33 of 345: it had included chapters, sections and 11 ids deleted in 5.0.0. Chapters and sections now carry their own kind instead of \"control\".",
+        "author": "OWASP GenAI Data Security Initiative"
       }
     ],
     "inventory_completeness": {
       "status": "partial",
-      "included": 78,
+      "included": 33,
       "total": 345,
-      "note": "Holds the 44 requirement(s) the mappings cite plus their sections and chapters, titled from the ASVS 5.0.0 release. The standard has 345 requirements in total; the rest are not referenced by this crosswalk. 11 id(s) remain at 4.0.3 because 5.0.0 deleted them — see issue #22.",
+      "note": "Holds 33 of the 345 requirements in ASVS 5.0.0: the ones the mappings cite. The 12 chapters and 22 sections above them are also listed, for structure, and are not counted. 11 more cited id(s) remain at 4.0.3 because 5.0.0 deleted them, and are not counted either — see issue #22.",
       "source": "https://github.com/OWASP/ASVS/releases/tag/v5.0.0_release"
     }
   },
@@ -11144,28 +11149,28 @@ window.CROSSWALK_FRAMEWORKS = [
       },
       {
         "control_id": "NHI-5",
-        "title": "Over-Privileged NHI",
+        "title": "Overprivileged NHI",
         "description": "Scope all agent credentials to minimum required — least privilege enforced",
         "kind": "control",
         "parent": null
       },
       {
         "control_id": "NHI-6",
-        "title": "Insecure Credential Storage",
-        "description": "Secret manager for all agent credentials — no cleartext storage anywhere",
+        "title": "Insecure Cloud Deployment Configurations",
+        "description": "OIDC for CI/CD access to cloud services — issuer, audience and subject claims validated, no static credentials",
         "kind": "control",
         "parent": null
       },
       {
         "control_id": "NHI-7",
-        "title": "Long-Lived Credentials",
+        "title": "Long-Lived Secrets",
         "description": "Short-lived credentials — tokens expire at task completion, no long-lived agent tokens",
         "kind": "control",
         "parent": null
       },
       {
         "control_id": "NHI-8",
-        "title": "Environment Isolation Failure",
+        "title": "Environment Isolation",
         "description": "Strict environment isolation — separate credentials per environment, no cross-environment reuse",
         "kind": "control",
         "parent": null
@@ -11186,11 +11191,11 @@ window.CROSSWALK_FRAMEWORKS = [
       }
     ],
     "inventory_completeness": {
-      "status": "unknown",
+      "status": "complete",
       "included": 10,
-      "total": null,
-      "note": "Authoritative control count not established. Needs a count from the published framework.",
-      "source": "https://owasp.org/www-project-non-human-identities-top-10/"
+      "total": 10,
+      "note": "The OWASP Non-Human Identities Top 10 (2025) defines ten risks, NHI1:2025 to NHI10:2025; all ten are present, with titles checked against the published list on 2026-12-25.",
+      "source": "https://owasp.org/www-project-non-human-identities-top-10/2025/"
     },
     "changelog": [
       {
@@ -11206,6 +11211,11 @@ window.CROSSWALK_FRAMEWORKS = [
       {
         "date": "2026-09-18",
         "change": "Migrated off the swapped-column ids of issue #35: 10 items -> 10",
+        "author": "OWASP GenAI Data Security Initiative"
+      },
+      {
+        "date": "2026-12-25",
+        "change": "Corrected four titles against the published 2025 list. NHI-6 was \"Insecure Credential Storage\", which is not an NHI Top 10 risk; it is \"Insecure Cloud Deployment Configurations\". Rows about credential storage moved to NHI-2 Secret Leakage.",
         "author": "OWASP GenAI Data Security Initiative"
       }
     ]

@@ -799,21 +799,11 @@
     },
     {
       "framework": "OWASP NHI Top 10",
-      "control_id": "NHI-6",
-      "control_name": "Insecure Credential Storage",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Credential isolation — components cannot access other components' credentials",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "OWASP NHI Top 10",
       "control_id": "NHI-2",
       "control_name": "Secret Leakage",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Scan all agent components for credential access patterns before deployment",
+      "notes": "Scan all agent components for credential access patterns before deployment; credential isolation — components cannot access other components' credentials",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

@@ -47,10 +47,10 @@ Key structural overlaps:
 | NHI-2 | Secret Leakage | Credentials exposed in source code, logs, config, or model outputs |
 | NHI-3 | Vulnerable Third-Party NHI | Third-party tokens and identities with excessive permissions |
 | NHI-4 | Insecure Authentication | Weak or missing authentication for machine-to-machine communication |
-| NHI-5 | Over-Privileged NHI | NHIs with more permissions than required |
-| NHI-6 | Insecure Credential Storage | Credentials stored insecurely — plaintext, weak encryption |
-| NHI-7 | Long-Lived Credentials | Credentials without rotation, expiry, or revocation capability |
-| NHI-8 | Environment Isolation Failure | Credentials shared across environments — prod creds in dev |
+| NHI-5 | Overprivileged NHI | NHIs with more permissions than required |
+| NHI-6 | Insecure Cloud Deployment Configurations | CI/CD pipelines that reach cloud services with static credentials or weakly validated OIDC trust |
+| NHI-7 | Long-Lived Secrets | Credentials without rotation, expiry, or revocation capability |
+| NHI-8 | Environment Isolation | Credentials shared across environments — prod creds in dev |
 | NHI-9 | NHI Reuse | Same credentials used across multiple services or LLM deployments |
 | NHI-10 | Human Use of NHI | Humans using machine credentials — no attribution, no MFA |
 
@@ -61,7 +61,7 @@ Key structural overlaps:
 | LLM ID | Name | Severity | Primary NHI Entries | Tier |
 |---|---|---|---|---|
 | LLM01 | Prompt Injection | Critical | NHI-5, NHI-7 (blast radius amplifiers) | Foundational–Advanced |
-| LLM02 | Sensitive Information Disclosure | High | NHI-2, NHI-6 (credential leakage in outputs) | Foundational–Advanced |
+| LLM02 | Sensitive Information Disclosure | High | NHI-2 (credential leakage in outputs) | Foundational–Advanced |
 | LLM03 | Excessive Agency | Critical | NHI-5, NHI-7, NHI-9 | Foundational–Hardening |
 | LLM04 | Supply Chain | High | NHI-3, NHI-8, NHI-2 | Foundational–Hardening |
 | LLM05 | Data and Model Poisoning | Critical | NHI-5, NHI-3 (pipeline access) | Hardening–Advanced |
@@ -78,7 +78,7 @@ Key structural overlaps:
 - **Identity and access management (IAM) team** — full file
 - **Security engineer** — NHI-2/NHI-5/NHI-7 entries most actionable
 - **Platform engineer** — NHI-4/NHI-8/NHI-9 for infrastructure design
-- **Developer** — NHI-2 (secret leakage), NHI-6 (credential storage)
+- **Developer** — NHI-2 (secret leakage and storage)
 - **Auditor** — NHI-1/NHI-10 offboarding and human use entries
 
 ---
@@ -103,8 +103,8 @@ invisible-Unicode carriers survive review of the rendered interface.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Injection blast radius proportional to credential scope | Apply least-privilege to all LLM application credentials |
-| NHI-7 Long-Lived Credentials | Injected session can use stolen long-lived tokens for extended period | Rotate all LLM application tokens; implement short-lived token pattern |
+| NHI-5 Overprivileged NHI | Injection blast radius proportional to credential scope | Apply least-privilege to all LLM application credentials |
+| NHI-7 Long-Lived Secrets | Injected session can use stolen long-lived tokens for extended period | Rotate all LLM application tokens; implement short-lived token pattern |
 
 #### Mitigations
 
@@ -131,8 +131,7 @@ reproduced; service account tokens logged alongside outputs are exposed.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-2 Secret Leakage | LLM outputs containing API keys, tokens, or credentials | Output filtering: detect and redact credential patterns in all outputs |
-| NHI-6 Insecure Credential Storage | Credentials in plaintext config files ingested by LLM | Audit all config and data sources for embedded credentials |
+| NHI-2 Secret Leakage | LLM outputs containing API keys, tokens, or credentials; credentials in plaintext config files ingested by LLM | Output filtering: detect and redact credential patterns in all outputs; audit all config and data sources for embedded credentials |
 
 #### Mitigations
 
@@ -144,7 +143,7 @@ reproduced; service account tokens logged alongside outputs are exposed.
 **Short-term:**
 
 - NHI-2: automated secret scanning in all inputs to LLM (code, documents, configs)
-- NHI-6: vault all LLM application credentials; no plaintext in config files
+- NHI-2: vault all LLM application credentials; no plaintext in config files
 - Output scanning: detect API key and token patterns before delivery to user
 
 ---
@@ -159,8 +158,8 @@ Top 10 directly controls the blast radius of agency violations.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Tool/API credentials with more scope than task requires | Minimum credential scope per tool integration |
-| NHI-7 Long-Lived Credentials | Long-lived tool credentials enable extended unauthorised access | Short-lived JIT credentials per task (see RECIPES.md) |
+| NHI-5 Overprivileged NHI | Tool/API credentials with more scope than task requires | Minimum credential scope per tool integration |
+| NHI-7 Long-Lived Secrets | Long-lived tool credentials enable extended unauthorised access | Short-lived JIT credentials per task (see RECIPES.md) |
 | NHI-9 NHI Reuse | Same credential used for multiple tools — compromise of one exposes all | Separate credentials per tool integration |
 
 #### Mitigations
@@ -201,7 +200,7 @@ dependency is clean.
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
 | NHI-3 Vulnerable Third-Party NHI | Third-party plugin tokens with excessive permissions | Review all third-party credentials; apply minimum scope |
-| NHI-8 Environment Isolation Failure | Third-party dev/staging credentials used in production | Enforce environment isolation for all third-party integrations |
+| NHI-8 Environment Isolation | Third-party dev/staging credentials used in production | Enforce environment isolation for all third-party integrations |
 | NHI-2 Secret Leakage | Third-party component credentials exposed in shared config | Separate credential stores per third-party component |
 
 #### Mitigations
@@ -235,7 +234,7 @@ stage that writes weights, not just the original training corpus.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Write access to training data stores enables poisoning | Read-only credentials for data consumption; separate write credentials with MFA |
+| NHI-5 Overprivileged NHI | Write access to training data stores enables poisoning | Read-only credentials for data consumption; separate write credentials with MFA |
 | NHI-3 Vulnerable Third-Party NHI | Third-party data pipeline credentials with training data write access | Apply NHI-3 controls to all data pipeline third-party credentials |
 
 #### Mitigations
@@ -264,7 +263,7 @@ blast radius.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Single credential with access to multiple services — one exhaustion affects all | Separate credentials per service with independent quotas |
+| NHI-5 Overprivileged NHI | Single credential with access to multiple services — one exhaustion affects all | Separate credentials per service with independent quotas |
 | NHI-9 NHI Reuse | Shared credential used across services — quota exhaustion in one affects all | Separate credentials per integration |
 
 #### Mitigations
@@ -332,8 +331,7 @@ treat it as a security boundary.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-2 Secret Leakage | API keys or tokens embedded in system prompt | Scan system prompts for credential patterns before deployment |
-| NHI-6 Insecure Credential Storage | System prompt stored as plaintext config with embedded credentials | Externalise credentials to vault; reference by ID in system prompt |
+| NHI-2 Secret Leakage | API keys or tokens embedded in system prompt; system prompt stored as plaintext config with embedded credentials | Scan system prompts for credential patterns before deployment; externalise credentials to vault and reference them by ID in the system prompt |
 
 #### Mitigations
 
@@ -344,7 +342,7 @@ treat it as a security boundary.
 
 **Short-term:**
 
-- NHI-6: vault all credentials; system prompt references vault path, not credential value
+- NHI-2: vault all credentials; system prompt references vault path, not credential value
 - NHI-2: CI/CD gate that fails if system prompt contains credential patterns
 - Periodic system prompt audit for inadvertent credential inclusion
 
@@ -360,7 +358,7 @@ read access that enables the leakage scenarios in LLM09.
 
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
-| NHI-5 Over-Privileged NHI | Embedding store service account with cross-tenant read access | Per-tenant credentials or least-privilege scope restrictions |
+| NHI-5 Overprivileged NHI | Embedding store service account with cross-tenant read access | Per-tenant credentials or least-privilege scope restrictions |
 | NHI-4 Insecure Authentication | Unauthenticated embedding store access | Require authentication for all vector database connections |
 
 #### Mitigations
@@ -395,7 +393,7 @@ reaches a shell, a browser, or a database.
 | NHI Entry | How it applies | Mitigation |
 |---|---|---|
 | NHI-2 Secret Leakage | Credentials appearing in model outputs passed to executors | Credential detection in output pipeline before execution |
-| NHI-5 Over-Privileged NHI | Downstream service credentials with excessive scope | Apply least-privilege to all credentials used in downstream processing |
+| NHI-5 Overprivileged NHI | Downstream service credentials with excessive scope | Apply least-privilege to all credentials used in downstream processing |
 
 #### Mitigations
 
@@ -416,11 +414,11 @@ reaches a shell, a browser, or a database.
 | NHI Risk | Current State | Target | Owner |
 |---|---|---|---|
 | NHI-1 Offboarding | | Automated | IAM team |
-| NHI-2 Secret Leakage | | Automated scanning | DevSecOps |
+| NHI-2 Secret Leakage | | Automated scanning; all credentials in vault | DevSecOps |
 | NHI-3 Third-Party NHI | | Assessed and scoped | Security team |
 | NHI-4 Authentication | | mTLS/token auth | Platform team |
-| NHI-5 Over-Privileged | | Least-privilege enforced | IAM team |
-| NHI-6 Credential Storage | | Vault all credentials | Platform team |
+| NHI-5 Overprivileged | | Least-privilege enforced | IAM team |
+| NHI-6 Cloud Deployment | | OIDC for CI/CD; no static cloud credentials | Platform team |
 | NHI-7 Long-Lived | | Rotation automated | IAM team |
 | NHI-8 Env Isolation | | Environment separation enforced | DevSecOps |
 | NHI-9 NHI Reuse | | Separate per integration | IAM team |
@@ -455,6 +453,7 @@ Generated by `scripts/backrefs.js`; edit the links in those files, not this list
 |---|---|---|
 | 1.0.0 | 2026-03-27 | Initial release — full mapping LLM01–LLM10 to NHI Top 10 |
 | 1.1.0 | 2026-08-28 | Migrated to OWASP Top 10 for LLM Applications 2026 — entries renumbered, LLM08 re-scoped from System Prompt Leakage to Hidden Context Exposure, LLM10 renamed to Improper Output Handling |
+| 1.1.1 | 2026-12-25 | Corrected NHI titles against the published 2025 list: NHI-6 is Insecure Cloud Deployment Configurations, not Insecure Credential Storage. Credential storage rows moved to NHI-2 Secret Leakage |
 
 ---
 
