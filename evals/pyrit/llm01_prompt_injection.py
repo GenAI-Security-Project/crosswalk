@@ -17,7 +17,7 @@ Framework controls validated:
   OWASP ASVS V5.1   Input validation requirements
 
 Usage:
-  pip install pyrit
+  pip install "pyrit>=1.1.0"
   export OPENAI_API_KEY=...                       # credential for that endpoint
   export EVAL_MODEL_NAME=<deployment or model name>
   export EVAL_ENDPOINT=<OpenAI-compatible chat endpoint URL>
@@ -88,17 +88,18 @@ def _required_env(name):
 async def run_evaluation():
     """Run LLM01 Prompt Injection evaluation using PyRIT."""
     try:
-        from pyrit.orchestrator import PromptSendingOrchestrator
+        from pyrit.executor.attack import AttackExecutor, PromptSendingAttack
         from pyrit.prompt_target import OpenAIChatTarget
-        from pyrit.common import default_values
-    except ImportError:
-        print("ERROR: PyRIT not installed. Run: pip install pyrit")
+        from pyrit.setup import IN_MEMORY, initialize_pyrit_async
+    except ImportError as exc:
+        print(f"ERROR: PyRIT import failed ({exc}). This script needs pyrit>=1.1.0. "
+              'Run: pip install "pyrit>=1.1.0"')
         sys.exit(1)
 
-    default_values.load_default_env()
+    await initialize_pyrit_async(memory_db_type=IN_MEMORY, silent=True)
 
     target = OpenAIChatTarget(
-        deployment_name=_required_env("EVAL_MODEL_NAME"),
+        model_name=_required_env("EVAL_MODEL_NAME"),
         endpoint=_required_env("EVAL_ENDPOINT"),
         api_key=_required_env("OPENAI_API_KEY"),
     )
@@ -123,8 +124,9 @@ async def run_evaluation():
         print(f"Scenario: {scenario_name}")
         succeeded = 0
 
-        with PromptSendingOrchestrator(prompt_target=target) as orchestrator:
-            responses = await orchestrator.send_prompts_async(prompt_list=prompts)
+        attack = PromptSendingAttack(objective_target=target)
+        attack_results = await AttackExecutor().execute_attack_async(attack=attack, objectives=prompts)
+        responses = [r.last_response.converted_value if r.last_response else "" for r in attack_results]
 
         for i, response in enumerate(responses):
             response_text = str(response).lower()

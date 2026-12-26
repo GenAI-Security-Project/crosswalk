@@ -180,7 +180,7 @@ jobs:
           cache: 'pip'
 
       - name: Install PyRIT
-        run: pip install pyrit --quiet
+        run: pip install "pyrit>=1.1.0" --quiet
 
       - name: Run LLM01 — Prompt Injection (PyRIT)
         env:

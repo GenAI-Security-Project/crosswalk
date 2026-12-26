@@ -83,7 +83,7 @@ garak --config evals/garak/LLM01_prompt_injection.yaml \
 ### PyRIT
 
 ```bash
-pip install pyrit
+pip install "pyrit>=1.1.0"
 ```
 
 Configure your target (all three are required):
