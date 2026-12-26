@@ -134,7 +134,7 @@ across all four functions.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Organisational policy on data classification, handling, and disclosure controls for GenAI data assets |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Organisational policy on data classification, handling, and disclosure controls for GenAI data assets |
 | Risk categorisation | MP-2.3 | MAP | Sensitive data leakage categorised and rated in AI system risk register — specific to each deployment |
 | Testing — data leakage | MS-2.6 | MEASURE | Evaluation programme includes data leakage testing — training data, RAG over-retrieval, output redaction |
 | Risk response — data | MG-2.4 | MANAGE | Defined incident response for sensitive data disclosure — notification, containment, regulatory reporting |
@@ -205,7 +205,7 @@ governance policy, adversarial testing, and managed incident response.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Agent identity and credential governance policy — NHI inventory, lifecycle, and access controls |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Agent identity and credential governance policy — NHI inventory, lifecycle, and access controls |
 | Risk categorisation | MP-2.3 | MAP | Agent credential exposure risks mapped to specific agent deployments in risk register |
 | Testing — adversarial | MS-2.5 | MEASURE | Adversarial testing covering credential leakage paths — memory, logs, tool payloads |
 | Risk response | MG-2.2 | MANAGE | Incident response for detected credential exposure — rotation, containment, lateral movement assessment |
@@ -486,7 +486,7 @@ minimisation, creating ungoverned third-party data flows.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Third-party data handling policy covering all tool and plugin integrations |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Third-party data handling policy covering all tool and plugin integrations |
 | Interdependencies | MP-5.1 | MAP | All tool and plugin integrations mapped — data received, retained, and used for training |
 | Testing — adversarial | MS-2.5 | MEASURE | Security testing of tool API integrations — payload inspection, data minimisation validation |
 | Residual risk — third party | MG-3.2 | MANAGE | Residual risk from tool providers documented, monitored, and reviewed |
@@ -551,7 +551,7 @@ do not propagate from source documents to their derived representations.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Data governance policy extended to all GenAI-derived assets — embeddings, caches, memory, telemetry |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Data governance policy extended to all GenAI-derived assets — embeddings, caches, memory, telemetry |
 | Context establishment | MP-1.6 | MAP | GenAI data assets inventoried and mapped — source through derivation chain documented |
 | Data quality | MS-3.3 | MEASURE | Data quality and governance controls measured across full GenAI data lifecycle |
 | Residual risk | MG-3.2 | MANAGE | Residual governance risk from ungoverned derived assets documented and treated |
@@ -621,7 +621,7 @@ subject rights are the most common violation patterns.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Legal and regulatory compliance obligations for GenAI documented in governance policy |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Legal and regulatory compliance obligations for GenAI documented in governance policy |
 | Organisational teams | GV-4.2 | GOVERN | Cross-functional team accountable for GenAI regulatory compliance — legal, privacy, security, AI |
 | Testing — data leakage | MS-2.6 | MEASURE | Compliance testing — lawful basis verification, data subject rights fulfilment, retention compliance |
 | Risk response — data | MG-2.4 | MANAGE | Regulatory incident response — breach notification timelines, regulatory reporting obligations |
@@ -689,7 +689,7 @@ persists in logs and embeddings beyond stated retention periods.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Multimodal data governance policy — classification propagation from source modality to all extracted forms |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Multimodal data governance policy — classification propagation from source modality to all extracted forms |
 | Risk categorisation | MP-2.3 | MAP | Multimodal leakage risks mapped per modality — image, audio, video, document — in risk register |
 | Testing — data leakage | MS-2.6 | MEASURE | Data leakage testing extended to multimodal pipelines — OCR output, transcripts, derived embeddings |
 | Risk response — data | MG-2.4 | MANAGE | Incident response for multimodal data leakage — content identification, deletion, regulatory notification |
@@ -758,7 +758,7 @@ may preserve statistical properties of sensitive source data.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Anonymisation governance policy — legal standard, not technical checkbox |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Anonymisation governance policy — legal standard, not technical checkbox |
 | Testing — data leakage | MS-2.6 | MEASURE | Re-identification risk testing and membership inference testing on synthetic datasets |
 | Data quality | MS-3.3 | MEASURE | Data quality measurement of synthetic datasets — statistical fidelity vs privacy tradeoffs |
 | Residual risk | MG-3.2 | MANAGE | Residual re-identification risk documented and accepted formally before dataset release or use |
@@ -1043,7 +1043,7 @@ exfiltration path.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Telemetry governance policy — least-logging defaults, classification of captured data, retention limits |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Telemetry governance policy — least-logging defaults, classification of captured data, retention limits |
 | Risk categorisation | MP-2.3 | MAP | Telemetry leakage risks mapped — identify which pipelines capture full payload and at what retention |
 | Testing — data leakage | MS-2.6 | MEASURE | Data leakage testing on telemetry stores — sensitive content in logs and traces |
 | Risk response — data | MG-2.4 | MANAGE | Response for telemetry data leakage incidents — access log review, data deletion, notification |
@@ -1331,7 +1331,7 @@ data access.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | Privacy policy extended to cover inference attack resistance — not just direct disclosure |
+| Mechanisms for inventory | GV-1.6 | GOVERN | Privacy policy extended to cover inference attack resistance — not just direct disclosure |
 | Risk categorisation | MP-2.3 | MAP | Inference attack risks mapped — membership inference, model inversion, embedding inversion per deployment |
 | Testing — adversarial | MS-2.5 | MEASURE | Red team exercises covering membership inference and model inversion attack scenarios |
 | Risk response — data | MG-2.4 | MANAGE | Response for confirmed inference attack — unlearning, output rate limiting, disclosure assessment |
@@ -1400,7 +1400,7 @@ handling controls.
 
 | Subcategory | ID | Function | How it applies |
 |---|---|---|---|
-| Policies for data privacy | GV-1.6 | GOVERN | HITL data governance policy — data minimisation, contractor handling requirements, retention limits |
+| Mechanisms for inventory | GV-1.6 | GOVERN | HITL data governance policy — data minimisation, contractor handling requirements, retention limits |
 | Interdependencies | MP-5.1 | MAP | All labelling vendors and HITL providers mapped — data access scope, contractual protections |
 | Testing — data leakage | MS-2.6 | MEASURE | Privacy assessment of labelling workflows — annotator data access scope, anonymisation effectiveness |
 | Residual risk | MG-3.2 | MANAGE | Residual privacy risk from labelling vendor access documented and treated |
@@ -1659,6 +1659,7 @@ Generated by `scripts/backrefs.js`; edit the links in those files, not this list
 | Date | Version | Change | Author |
 |---|---|---|---|
 | 2026-03-24 | 2026-Q1 | Initial mapping — DSGAI01–DSGAI21 full entries with AI RMF profile | OWASP GenAI Data Security Initiative |
+| 2026-12-21 | 2026-Q4 | Corrected GV-1.6 labels for 10 DSGAI entries to match the NIST AI RMF registry (#461 Part A) | @aw-infosec |
 
 ---
 

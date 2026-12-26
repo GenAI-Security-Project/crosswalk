@@ -116,7 +116,7 @@
     {
       "framework": "NIST AI RMF 1.0",
       "control_id": "GV-1.6",
-      "control_name": "Policies for data privacy",
+      "control_name": "Mechanisms for inventory",
       "tier": "Foundational",
       "scope": "Both",
       "notes": "Third-party data handling policy covering all tool and plugin integrations",
