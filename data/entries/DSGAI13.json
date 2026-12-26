@@ -714,36 +714,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — purpose limitation controls",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements enforcing data purpose limitation — each dataset must have documented permitted uses and technical controls preventing unauthorised repurposing",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.7.2-PS",
-      "control_name": "Review for security vulnerabilities — misuse and manipulation detection",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Include data misuse and manipulation scenarios in pre-release reviews; verify that purpose limitation controls are enforced and cannot be bypassed",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "RV.1.1-PS",
-      "control_name": "Identify and confirm vulnerabilities — production misuse monitoring",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Establish procedures to detect data misuse and manipulation in production including monitoring for purpose-scope violations and data manipulation patterns",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "AC-3",
       "control_name": "Access Enforcement — purpose-limited data access",
@@ -943,26 +913,6 @@
       "url": "https://github.com/qdrant/qdrant"
     },
     {
-      "name": "Immuta",
-      "type": "commercial",
-      "url": "https://www.immuta.com"
-    },
-    {
-      "name": "Privacera",
-      "type": "commercial",
-      "url": "https://privacera.com"
-    },
-    {
-      "name": "Apache Ranger",
-      "type": "open-source",
-      "url": "https://ranger.apache.org"
-    },
-    {
-      "name": "Collibra",
-      "type": "commercial",
-      "url": "https://www.collibra.com"
-    },
-    {
       "name": "Open Policy Agent",
       "type": "open-source",
       "url": "https://www.openpolicyagent.org"
@@ -971,6 +921,11 @@
       "name": "OpenTelemetry",
       "type": "open-source",
       "url": "https://opentelemetry.io"
+    },
+    {
+      "name": "Collibra",
+      "type": "commercial",
+      "url": "https://www.collibra.com"
     },
     {
       "name": "Splunk",
@@ -1038,15 +993,14 @@
     "llm_top10": [
       "LLM09",
       "LLM03",
-      "LLM05",
       "LLM08",
       "LLM04"
     ],
     "agentic_top10": [
       "ASI06",
-      "ASI01",
       "ASI02",
-      "ASI05"
+      "ASI05",
+      "ASI01"
     ]
   },
   "changelog": [

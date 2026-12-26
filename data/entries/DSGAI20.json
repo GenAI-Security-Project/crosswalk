@@ -697,31 +697,21 @@
     },
     {
       "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — data localization requirements",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements mandating compliance with data localization laws for all AI pipeline data; document jurisdictional restrictions for each dataset",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
       "control_id": "PS.1.1-PS",
-      "control_name": "Protect all code from unauthorised access — jurisdictional access controls",
+      "control_name": "Protect all code from unauthorised access — IP protection",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Implement access controls that enforce data localization boundaries; prevent data transfer or processing outside authorised jurisdictions",
+      "notes": "Protect model weights, architecture specifications, training data, and proprietary algorithms from unauthorised access; implement defence against model extraction attacks",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-218A",
       "control_id": "PS.3.1-PS",
-      "control_name": "Archive and protect software releases — jurisdiction-aware artefact management",
+      "control_name": "Archive and protect software releases — IP asset management",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Maintain jurisdiction metadata on all data and model artefacts; enable verification that training and serving comply with localization requirements",
+      "notes": "Maintain access-controlled, versioned registries for all IP-sensitive AI artefacts; enforce need-to-know access and log all access events",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -967,24 +957,19 @@
       "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox"
     },
     {
-      "name": "Azure Policy",
-      "type": "commercial",
-      "url": "https://azure.microsoft.com/en-us/products/azure-policy"
-    },
-    {
-      "name": "AWS Config",
-      "type": "commercial",
-      "url": "https://aws.amazon.com/config/"
-    },
-    {
-      "name": "Open Policy Agent",
+      "name": "Sigstore",
       "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
+      "url": "https://www.sigstore.dev"
     },
     {
-      "name": "Privacera",
+      "name": "AWS Nitro Enclaves",
       "type": "commercial",
-      "url": "https://privacera.com"
+      "url": "https://aws.amazon.com/ec2/nitro/nitro-enclaves/"
+    },
+    {
+      "name": "Azure Confidential Computing",
+      "type": "commercial",
+      "url": "https://azure.microsoft.com/en-us/solutions/confidential-compute/"
     },
     {
       "name": "AWS Region Controls / Azure Policy",
@@ -995,6 +980,11 @@
       "name": "Netskope",
       "type": "commercial",
       "url": "https://www.netskope.com"
+    },
+    {
+      "name": "Open Policy Agent",
+      "type": "open-source",
+      "url": "https://www.openpolicyagent.org"
     },
     {
       "name": "OneTrust",
@@ -1032,8 +1022,8 @@
     "llm_top10": [
       "LLM02",
       "LLM05",
-      "LLM08",
       "LLM04",
+      "LLM08",
       "LLM10"
     ],
     "dsgai_2026": [

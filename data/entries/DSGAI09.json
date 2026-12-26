@@ -636,26 +636,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PS.1.1-PS",
-      "control_name": "Protect all code from unauthorised access — IP protection",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Protect model weights, architecture specifications, training data, and proprietary algorithms from unauthorised access; implement defence against model extraction attacks",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PS.3.1-PS",
-      "control_name": "Archive and protect software releases — IP asset management",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Maintain access-controlled, versioned registries for all IP-sensitive AI artefacts; enforce need-to-know access and log all access events",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "SC-28",
       "control_name": "Protection of Information at Rest — IP encryption",
@@ -828,26 +808,6 @@
       "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
     },
     {
-      "name": "ModelScan",
-      "type": "open-source",
-      "url": "https://github.com/protectai/modelscan"
-    },
-    {
-      "name": "Sigstore",
-      "type": "open-source",
-      "url": "https://www.sigstore.dev"
-    },
-    {
-      "name": "AWS Nitro Enclaves",
-      "type": "commercial",
-      "url": "https://aws.amazon.com/ec2/nitro/nitro-enclaves/"
-    },
-    {
-      "name": "Azure Confidential Computing",
-      "type": "commercial",
-      "url": "https://azure.microsoft.com/en-us/solutions/confidential-compute/"
-    },
-    {
       "name": "HashiCorp Vault",
       "type": "commercial",
       "url": "https://www.vaultproject.io"
@@ -861,6 +821,11 @@
       "name": "AWS KMS / Azure Key Vault",
       "type": "commercial",
       "url": "https://aws.amazon.com/kms/"
+    },
+    {
+      "name": "ModelScan",
+      "type": "open-source",
+      "url": "https://github.com/protectai/modelscan"
     }
   ],
   "incidents": [
@@ -927,8 +892,8 @@
     "llm_top10": [
       "LLM02",
       "LLM05",
-      "LLM04",
       "LLM09",
+      "LLM04",
       "LLM10"
     ],
     "agentic_top10": [

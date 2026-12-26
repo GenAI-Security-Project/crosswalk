@@ -705,26 +705,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — consent management requirements",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements mandating consent verification before personal data enters AI training, fine-tuning, or inference pipelines",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.2.1-PS",
-      "control_name": "Design software — consent enforcement architecture",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Design AI systems with consent enforcement mechanisms that validate consent status before data processing and honour consent withdrawal across all pipeline stages",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "PM-9",
       "control_name": "Risk Management Strategy — consent governance",
@@ -918,21 +898,6 @@
       "url": "https://www.onetrust.com"
     },
     {
-      "name": "Transcend",
-      "type": "commercial",
-      "url": "https://transcend.io"
-    },
-    {
-      "name": "CookieYes",
-      "type": "open-source",
-      "url": "https://www.cookieyes.com"
-    },
-    {
-      "name": "Osano",
-      "type": "commercial",
-      "url": "https://www.osano.com"
-    },
-    {
       "name": "Collibra",
       "type": "commercial",
       "url": "https://www.collibra.com"
@@ -1042,13 +1007,12 @@
     ],
     "llm_top10": [
       "LLM02",
-      "LLM05",
-      "LLM03",
-      "LLM04"
+      "LLM04",
+      "LLM03"
     ],
     "agentic_top10": [
-      "ASI09",
-      "ASI02"
+      "ASI02",
+      "ASI09"
     ]
   },
   "changelog": [

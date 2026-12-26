@@ -686,36 +686,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — data retention and deletion policies",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements governing data retention periods, deletion procedures, and right-to-erasure compliance for all data in AI pipelines",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PS.3.1-PS",
-      "control_name": "Archive and protect software releases — retention-aware artefact management",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Maintain versioned data and model artefacts with retention metadata; enable selective data removal and model retraining on deletion requests",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "RV.2.1-PS",
-      "control_name": "Assess, prioritise, and remediate — deletion request remediation",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define procedures to assess and remediate data deletion requests including impact analysis on trained models and retraining requirements",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "CM-3",
       "control_name": "Configuration Change Control — retention policy management",
@@ -936,26 +906,6 @@
       "url": "https://portswigger.net/burp/communitydownload"
     },
     {
-      "name": "Apache Atlas",
-      "type": "open-source",
-      "url": "https://atlas.apache.org"
-    },
-    {
-      "name": "Immuta",
-      "type": "commercial",
-      "url": "https://www.immuta.com"
-    },
-    {
-      "name": "OneTrust",
-      "type": "commercial",
-      "url": "https://www.onetrust.com"
-    },
-    {
-      "name": "DVC (Data Version Control)",
-      "type": "open-source",
-      "url": "https://dvc.org"
-    },
-    {
       "name": "AWS S3 Lifecycle / Azure Lifecycle Management",
       "type": "commercial",
       "url": "https://aws.amazon.com/s3/"
@@ -969,6 +919,11 @@
       "name": "Open Policy Agent",
       "type": "open-source",
       "url": "https://www.openpolicyagent.org"
+    },
+    {
+      "name": "Apache Atlas",
+      "type": "open-source",
+      "url": "https://atlas.apache.org"
     }
   ],
   "incidents": [
@@ -1025,9 +980,8 @@
     "llm_top10": [
       "LLM02",
       "LLM08",
-      "LLM05",
-      "LLM09",
-      "LLM04"
+      "LLM04",
+      "LLM09"
     ],
     "dsgai_2026": [
       "DSGAI13"

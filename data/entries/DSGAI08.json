@@ -687,31 +687,71 @@
     },
     {
       "framework": "NIST SP 800-218A",
-      "control_id": "PS.1.1-PS",
-      "control_name": "Protect all code from unauthorised access — data exfiltration prevention",
+      "control_id": "PW.1.1-PS",
+      "control_name": "Define security requirements — regulatory compliance requirements",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Implement controls preventing sensitive data exfiltration through model interfaces, API endpoints, and pipeline outputs; enforce data classification boundaries",
+      "notes": "Define security requirements that mandate compliance with all applicable data protection, privacy, and AI-specific regulations for each AI system deployment Define security requirements mandating consent verification before personal data enters AI training, fine-tuning, or inference pipelines Define security requirements that establish clear data o",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-218A",
-      "control_id": "PW.5.1-PS",
-      "control_name": "Secure coding — data handling in AI pipelines",
+      "control_id": "PW.2.1-PS",
+      "control_name": "Design software — compliance-by-design",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Enforce secure coding practices for all data handling in AI pipelines; implement output filtering, PII detection, and data masking before model responses reach consumers",
+      "notes": "Design AI systems with regulatory compliance built into architecture; embed compliance controls, audit capabilities, and regulatory reporting into pipeline design Design AI systems with consent enforcement mechanisms that validate consent status before data processing and honour consent withdrawal across all pipeline stages",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "RV.3.1-PS",
+      "control_name": "Analyse root causes — compliance failure analysis",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "When regulatory non-compliance is identified, conduct root cause analysis to determine the gap, affected data subjects, and required remediation",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "PS.1.1-PS",
+      "control_name": "Protect all code from unauthorised access — ownership-based access controls",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Implement access controls that enforce data ownership boundaries; prevent use of datasets outside their licensed scope or ownership agreement Implement access controls that enforce data localization boundaries; prevent data transfer or processing outside authorised jurisdictions",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
     {
       "framework": "NIST SP 800-218A",
       "control_id": "PW.7.2-PS",
-      "control_name": "Review for security vulnerabilities — data leakage review",
+      "control_name": "Review for security vulnerabilities — misuse and manipulation detection",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Include data leakage and memorisation scenarios in pre-release security reviews; verify that outputs cannot reveal training data or sensitive context",
+      "notes": "Include data misuse and manipulation scenarios in pre-release reviews; verify that purpose limitation controls are enforced and cannot be bypassed",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "RV.1.1-PS",
+      "control_name": "Identify and confirm vulnerabilities — production misuse monitoring",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Establish procedures to detect data misuse and manipulation in production including monitoring for purpose-scope violations and data manipulation patterns",
+      "confidence": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "framework": "NIST SP 800-218A",
+      "control_id": "PS.3.1-PS",
+      "control_name": "Archive and protect software releases — jurisdiction-aware artefact management",
+      "tier": "Foundational",
+      "scope": "Both",
+      "notes": "Maintain jurisdiction metadata on all data and model artefacts; enable verification that training and serving comply with localization requirements",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
@@ -929,7 +969,72 @@
       "url": "https://github.com/Privado-Inc/privado"
     },
     {
-      "name": "Presidio",
+      "name": "TrustArc",
+      "type": "commercial",
+      "url": "https://trustarc.com"
+    },
+    {
+      "name": "Open Policy Agent",
+      "type": "open-source",
+      "url": "https://www.openpolicyagent.org"
+    },
+    {
+      "name": "Transcend",
+      "type": "commercial",
+      "url": "https://transcend.io"
+    },
+    {
+      "name": "CookieYes",
+      "type": "open-source",
+      "url": "https://www.cookieyes.com"
+    },
+    {
+      "name": "Collibra",
+      "type": "commercial",
+      "url": "https://www.collibra.com"
+    },
+    {
+      "name": "Alation",
+      "type": "commercial",
+      "url": "https://www.alation.com"
+    },
+    {
+      "name": "Apache Atlas",
+      "type": "open-source",
+      "url": "https://atlas.apache.org"
+    },
+    {
+      "name": "CycloneDX",
+      "type": "open-source",
+      "url": "https://cyclonedx.org"
+    },
+    {
+      "name": "Immuta",
+      "type": "commercial",
+      "url": "https://www.immuta.com"
+    },
+    {
+      "name": "Privacera",
+      "type": "commercial",
+      "url": "https://privacera.com"
+    },
+    {
+      "name": "Apache Ranger",
+      "type": "open-source",
+      "url": "https://ranger.apache.org"
+    },
+    {
+      "name": "Azure Policy",
+      "type": "commercial",
+      "url": "https://azure.microsoft.com/en-us/products/azure-policy"
+    },
+    {
+      "name": "AWS Config",
+      "type": "commercial",
+      "url": "https://aws.amazon.com/config/"
+    },
+    {
+      "name": "Microsoft Presidio",
       "type": "open-source",
       "url": "https://github.com/microsoft/presidio"
     },
@@ -937,16 +1042,6 @@
       "name": "LLM Guard",
       "type": "open-source",
       "url": "https://github.com/protectai/llm-guard"
-    },
-    {
-      "name": "Nightfall",
-      "type": "commercial",
-      "url": "https://www.nightfall.ai"
-    },
-    {
-      "name": "Microsoft Presidio",
-      "type": "open-source",
-      "url": "https://github.com/microsoft/presidio"
     },
     {
       "name": "Nightfall DLP",
@@ -1075,11 +1170,16 @@
     ],
     "llm_top10": [
       "LLM02",
+      "LLM03",
       "LLM08",
-      "LLM01",
-      "LLM09"
+      "LLM05",
+      "LLM04",
+      "LLM09",
+      "LLM01"
     ],
     "agentic_top10": [
+      "ASI09",
+      "ASI04",
       "ASI01",
       "ASI02",
       "ASI03",

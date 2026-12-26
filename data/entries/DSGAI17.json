@@ -685,36 +685,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.7.2-PS",
-      "control_name": "Review for security vulnerabilities — bias and fairness review",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Include bias, fairness, and discrimination testing in pre-release model behaviour reviews; assess model outputs across protected attributes and demographic groups",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.8.2-PS",
-      "control_name": "Test for security vulnerabilities — adversarial fairness testing",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Conduct adversarial testing for discriminatory outputs; test model behaviour across demographic groups, intersectional categories, and edge cases",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "RV.3.1-PS",
-      "control_name": "Analyse root causes — bias source tracing",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "When discriminatory behaviour is identified, conduct root cause analysis tracing bias to specific training data sources, labelling processes, or preprocessing steps",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "SI-4",
       "control_name": "System Monitoring — bias detection",
@@ -919,29 +889,19 @@
       "url": "https://github.com/Netflix/chaosmonkey"
     },
     {
+      "name": "IBM AI Fairness 360",
+      "type": "open-source",
+      "url": "https://github.com/Trusted-AI/AIF360"
+    },
+    {
       "name": "Fairlearn",
       "type": "open-source",
       "url": "https://fairlearn.org"
     },
     {
-      "name": "AI Fairness 360",
-      "type": "open-source",
-      "url": "https://github.com/Trusted-AI/AIF360"
-    },
-    {
       "name": "What-If Tool",
       "type": "open-source",
-      "url": "https://pair-code.github.io/what-if-tool"
-    },
-    {
-      "name": "Aequitas",
-      "type": "open-source",
-      "url": "https://github.com/dssg/aequitas"
-    },
-    {
-      "name": "IBM AI Fairness 360",
-      "type": "open-source",
-      "url": "https://github.com/Trusted-AI/AIF360"
+      "url": "https://pair-code.github.io/what-if-tool/"
     },
     {
       "name": "Fiddler AI",
@@ -1037,8 +997,8 @@
     "llm_top10": [
       "LLM06",
       "LLM07",
-      "LLM05",
-      "LLM04"
+      "LLM04",
+      "LLM05"
     ],
     "agentic_top10": [
       "ASI08",

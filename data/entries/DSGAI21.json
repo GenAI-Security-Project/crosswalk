@@ -683,36 +683,6 @@
       "reviewed_by": []
     },
     {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.1.1-PS",
-      "control_name": "Define security requirements — regulatory compliance requirements",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Define security requirements that mandate compliance with all applicable data protection, privacy, and AI-specific regulations for each AI system deployment",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "PW.2.1-PS",
-      "control_name": "Design software — compliance-by-design",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "Design AI systems with regulatory compliance built into architecture; embed compliance controls, audit capabilities, and regulatory reporting into pipeline design",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "framework": "NIST SP 800-218A",
-      "control_id": "RV.3.1-PS",
-      "control_name": "Analyse root causes — compliance failure analysis",
-      "tier": "Foundational",
-      "scope": "Both",
-      "notes": "When regulatory non-compliance is identified, conduct root cause analysis to determine the gap, affected data subjects, and required remediation",
-      "confidence": "unreviewed",
-      "reviewed_by": []
-    },
-    {
       "framework": "FedRAMP",
       "control_id": "PM-9",
       "control_name": "Risk Management Strategy — regulatory compliance",
@@ -968,19 +938,14 @@
       "url": "https://trustarc.com"
     },
     {
-      "name": "Open Policy Agent",
-      "type": "open-source",
-      "url": "https://www.openpolicyagent.org"
-    },
-    {
-      "name": "Transcend",
-      "type": "commercial",
-      "url": "https://transcend.io"
-    },
-    {
       "name": "ServiceNow GRC",
       "type": "commercial",
       "url": "https://www.servicenow.com"
+    },
+    {
+      "name": "Open Policy Agent",
+      "type": "open-source",
+      "url": "https://www.openpolicyagent.org"
     }
   ],
   "incidents": [
@@ -1027,14 +992,14 @@
       "LLM07",
       "LLM01",
       "LLM09",
+      "LLM02",
       "LLM03",
-      "LLM08",
-      "LLM02"
+      "LLM08"
     ],
     "agentic_top10": [
       "ASI06",
-      "ASI09",
-      "ASI02"
+      "ASI02",
+      "ASI09"
     ],
     "dsgai_2026": [
       "DSGAI01",
