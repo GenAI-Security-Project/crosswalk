@@ -109,6 +109,13 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- **The weekly CVE digest's OWASP hints used pre-2026 entry ids.** `mapCveToOwasp` in `scripts/watch.js`
+  still hinted supply chain as LLM10 (now Improper Output Handling), poisoning as LLM04 (now Supply Chain),
+  denial of service as LLM05 (now Data and Model Poisoning) and plugin/tool as LLM08 (now Hidden Context
+  Exposure). #95 corrected the arXiv hints and pinned them to the entry titles in `data/entries/`, but the
+  CVE table was left out of that test, so `[watch-digest] CVEs` issues carried stale ids wherever one of
+  those four rules fired. The CVE rules now name the title each id targets, the registry test covers both tables, and
+  the matching behavior (first match wins, one hint line per CVE) is unchanged.
 - **AISVS 1.01 follow-ups to #380.** The three-tier mitigation lists under each AISVS table now match the
   1.01 tables above them. They had kept the 1.0 lists: 24 new requirements were missing, 21 bullets carried 1.0
   wording, 10.3.3 and 10.2.7 sat in Tier 2 after being re-levelled to L1, and two bullets cited rows that had been
