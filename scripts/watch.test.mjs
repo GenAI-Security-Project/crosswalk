@@ -21,7 +21,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const {
-  ARXIV_URL, ARXIV_HINT_RULES, mapArxivToOwasp, triageRoute, buildDigests, DIGEST_MAX_BODY,
+  ARXIV_URL, ARXIV_HINT_RULES, CVE_HINT_RULES, mapArxivToOwasp, mapCveToOwasp, triageRoute,
+  buildDigests, DIGEST_MAX_BODY,
 } = require(path.join(ROOT, 'scripts', 'watch.js'));
 
 /**
@@ -73,12 +74,27 @@ test('every hint id exists and still carries the title its rule names', () => {
       .map((e) => [e.id, e.name]),
   );
   const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-  for (const rule of ARXIV_HINT_RULES) {
+  for (const rule of [...ARXIV_HINT_RULES, ...CVE_HINT_RULES]) {
     for (const [id, title] of Object.entries(rule.ids)) {
       assert.ok(titles[id], `${id} is not an entry`);
       assert.equal(norm(titles[id]), norm(title), `${id} is now "${titles[id]}", rule expects "${title}"`);
     }
   }
+});
+
+// The CVE hints kept the pre-2026 ids after #95 corrected the arXiv ones:
+// supply chain still said LLM10 (now Improper Output Handling), poisoning
+// LLM04 (now Supply Chain), DoS LLM05 (now Data and Model Poisoning), and
+// plugin/tool LLM08 (now Hidden Context Exposure).
+test('CVE hints use the 2026 entry ids', () => {
+  assert.equal(mapCveToOwasp('Unauthenticated write access allows training data poisoning'), 'LLM05 / DSGAI04');
+  assert.equal(mapCveToOwasp('Compromised dependency enables a supply chain attack'), 'LLM04 / ASI04');
+  assert.equal(mapCveToOwasp('Crafted input causes denial of service in the inference server'), 'LLM06');
+  assert.equal(mapCveToOwasp('A malicious plugin can execute arbitrary tool calls'), 'LLM03 / ASI01');
+});
+
+test('an unmatched CVE description asks for manual mapping', () => {
+  assert.equal(mapCveToOwasp('Heap overflow in the PNG decoder'), '_Manual mapping required_');
 });
 
 // Titles from the watcher's October 2026 issues.

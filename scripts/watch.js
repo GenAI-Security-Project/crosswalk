@@ -421,14 +421,33 @@ async function watchArxiv(state) {
 /**
  * Map CVE description text to a suggested OWASP entry.
  */
+//
+// Triage hints on the CVE digest, not mappings, the same caveat as
+// ARXIV_HINT_RULES above, and the same stale-id defect: these rules kept the
+// pre-2026 ids after the renumbering (supply chain still pointed at LLM10,
+// now Improper Output Handling; poisoning at LLM04, now Supply Chain; DoS at
+// LLM05, now Data and Model Poisoning; plugin/tool at LLM08, now Hidden
+// Context Exposure). The arXiv rules were corrected in #95; this table was
+// deliberately left for later and then never caught up, because the test
+// that pins ids to entry titles only covered the arXiv table. Each rule now
+// names the title its id targets, and scripts/watch.test.mjs checks both
+// tables against data/entries/.
+//
+// First match wins, as before: a CVE gets one hint line, not a list.
+const CVE_HINT_RULES = [
+  { re: /prompt injection|jailbreak/,              ids: { LLM01: 'Prompt Injection' } },
+  { re: /training data|poisoning/,                 ids: { LLM05: 'Data and Model Poisoning', DSGAI04: 'Data Model and Artifact Poisoning' } },
+  { re: /supply chain/,                            ids: { LLM04: 'Supply Chain', ASI04: 'Agentic Supply Chain' } },
+  { re: /denial.of.service|availability/,          ids: { LLM06: 'Unbounded Consumption' } },
+  { re: /exfiltrat|data leak/,                     ids: { LLM02: 'Sensitive Information Disclosure', DSGAI01: 'Sensitive Data Leakage' } },
+  { re: /plugin|tool|agent/,                       ids: { LLM03: 'Excessive Agency', ASI01: 'Agent Goal Hijack' } },
+];
+
 function mapCveToOwasp(description) {
   const lower = description.toLowerCase();
-  if (/prompt injection|jailbreak/.test(lower))   return 'LLM01';
-  if (/training data|poisoning/.test(lower))       return 'LLM04 / DSGAI04';
-  if (/supply chain/.test(lower))                  return 'LLM10 / ASI04';
-  if (/denial.of.service|availability/.test(lower)) return 'LLM05';
-  if (/exfiltrat|data leak/.test(lower))           return 'LLM02 / DSGAI01';
-  if (/plugin|tool|agent/.test(lower))             return 'LLM08 / ASI01';
+  for (const rule of CVE_HINT_RULES) {
+    if (rule.re.test(lower)) return Object.keys(rule.ids).join(' / ');
+  }
   return '_Manual mapping required_';
 }
 
@@ -943,4 +962,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { ARXIV_URL, ARXIV_HINT_RULES, mapArxivToOwasp, triageRoute, buildDigests, DIGEST_MAX_BODY };
+module.exports = { ARXIV_URL, ARXIV_HINT_RULES, CVE_HINT_RULES, mapArxivToOwasp, mapCveToOwasp, triageRoute, buildDigests, DIGEST_MAX_BODY };
