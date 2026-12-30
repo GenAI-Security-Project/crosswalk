@@ -55,6 +55,10 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- Synced the MITRE ATLAS registry with [2026.12](https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12) (#483).
+  Clarified stored artifact manipulation in ASI04, DSGAI04 and DSGAI05. Mapped training-time
+  poisoning in LLM04 to AML.T0147 and training on poisoned data in LLM05 to AML.T0147.000.
+
 - **MITRE ATLAS registry re-synced to the 2026.10 data release** (#99, follows #93 / #106 / #108).
   `data/frameworks/mitre-atlas.json` is transcribed from `mitre-atlas/atlas-data` tag `v2026.10`
   (`dist/v6/ATLAS-2026.10.yaml`, format 6.1.0, 221 techniques): `AML.T0010` is renamed *Supply Chain Compromise*,

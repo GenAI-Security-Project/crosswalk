@@ -40,12 +40,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0018",
-      "control_name": "Manipulate AI Model",
+      "control_id": "AML.T0147",
+      "control_name": "Poison AI Model",
       "tier": "Foundational",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0018",
-      "notes": "Embedding trigger-based backdoors in model weights via training or fine-tuning supply chain",
+      "url": "https://atlas.mitre.org/techniques/AML.T0147",
+      "notes": "A supplier introduces a backdoor during training or fine-tuning and distributes the poisoned model",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

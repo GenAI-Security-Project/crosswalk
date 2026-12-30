@@ -89,18 +89,18 @@
       {
         "name": "MITRE ATLAS",
         "mapped": "4.0",
-        "current": "2026.10",
-        "checked": "2026-11-24"
+        "current": "2026.12",
+        "checked": "2026-12-30"
       }
     ]
   },
   "controls": {
     "total": 1212,
-    "registry_items": 1346,
+    "registry_items": 1348,
     "by_kind": {
       "control": 1212,
       "layer": 10,
-      "technique": 57,
+      "technique": 59,
       "threat-category": 6,
       "weakness": 61
     }

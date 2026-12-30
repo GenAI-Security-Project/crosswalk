@@ -118,11 +118,11 @@
     {
       "framework": "MITRE ATLAS",
       "control_id": "AML.T0018",
-      "control_name": "Manipulate AI Model",
+      "control_name": "Manipulate AI Model Artifact",
       "tier": "Hardening",
       "scope": "Both",
       "url": "https://atlas.mitre.org/techniques/AML.T0018",
-      "notes": "Trigger-based backdoors in MCP servers, prompt templates, or model adapters",
+      "notes": "An altered model adapter or bundled prompt template changes agent behavior when the agent loads the artifact",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

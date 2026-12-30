@@ -96,10 +96,10 @@
     {
       "framework": "MITRE ATLAS",
       "control_id": "AML.T0018",
-      "control_name": "Manipulate AI Model",
+      "control_name": "Manipulate AI Model Artifact",
       "tier": "Foundational",
       "scope": "Both",
-      "notes": "Path traversal in snapshot imports (CVE-2024-3584) enables write to model host — backdoor installation path",
+      "notes": "Snapshot import path traversal (CVE-2024-3584) could alter model behavior if the import process can overwrite a stored model artifact",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

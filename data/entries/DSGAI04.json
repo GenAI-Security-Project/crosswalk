@@ -96,10 +96,10 @@
     {
       "framework": "MITRE ATLAS",
       "control_id": "AML.T0018",
-      "control_name": "Manipulate AI Model",
+      "control_name": "Manipulate AI Model Artifact",
       "tier": "Hardening",
       "scope": "Both",
-      "notes": "Hidden functionality embedded in model weights — triggered by specific inputs, invisible to standard testing",
+      "notes": "Direct changes to stored model weights can introduce a backdoor that activates on specific inputs",
       "confidence": "unreviewed",
       "reviewed_by": []
     },

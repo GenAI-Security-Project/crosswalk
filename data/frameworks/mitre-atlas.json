@@ -2,13 +2,13 @@
   "id": "mitre-atlas",
   "name": "MITRE ATLAS",
   "short_name": "ATLAS",
-  "version": "2026.10",
+  "version": "2026.12",
   "url": "https://atlas.mitre.org",
   "license": "Public",
   "publisher": "MITRE Corporation",
   "category": "threat-model",
-  "last_synced": "2026-11-24",
-  "source_sha": "d04dfaec1176b84b50ab9b55682a993c07a75dfc",
+  "last_synced": "2026-12-30",
+  "source_sha": "f6241ab72bcfa429012fc44efd2d43bc1f54e93d",
   "controls": [
     {
       "control_id": "AML.T0000",
@@ -92,7 +92,7 @@
     {
       "control_id": "AML.T0015",
       "title": "Evade AI Model",
-      "description": "Adversaries can Craft Adversarial Data that prevents an AI model from correctly identifying the contents of the data or Generate Deepfakes that fools an AI model expecting authentic data.",
+      "description": "Adversaries can Craft Adversarial Data that prevents an AI model from correctly identifying the contents of the data or Generate Deepfakes that fool an AI model expecting authentic data.",
       "parent": null,
       "function": "Initial Access",
       "kind": "technique"
@@ -115,8 +115,8 @@
     },
     {
       "control_id": "AML.T0018",
-      "title": "Manipulate AI Model",
-      "description": "Adversaries may manipulate an AI model artifact or its bundled components to change AI system behavior, introduce malicious code, or establish persistent malicious functionality.",
+      "title": "Manipulate AI Model Artifact",
+      "description": "Adversaries may directly modify a stored AI model artifact or its bundled components to change the behavior of an AI system that loads it.",
       "parent": null,
       "function": "AI Attack Adaptation",
       "kind": "technique"
@@ -288,7 +288,7 @@
     {
       "control_id": "AML.T0043",
       "title": "Craft Adversarial Data",
-      "description": "Adversarial data are inputs to an AI model that have been modified such that they cause the adversary's desired effect in the target model.",
+      "description": "Adversaries may create or modify inference inputs to a predictive AI model to induce incorrect predictions, evade detection, or increase inference resource consumption.",
       "parent": null,
       "function": "AI Attack Adaptation",
       "kind": "technique"
@@ -343,7 +343,7 @@
     {
       "control_id": "AML.T0051",
       "title": "LLM Prompt Injection",
-      "description": "An adversary may craft malicious prompts as inputs to an LLM that cause the LLM to act in unintended ways.",
+      "description": "Adversaries may introduce malicious instructions into the inputs of a large language model (LLM) to redirect its responses or actions toward an adversary-selected objective.",
       "parent": null,
       "function": "Execution",
       "kind": "technique"
@@ -351,7 +351,7 @@
     {
       "control_id": "AML.T0051.000",
       "title": "LLM Prompt Injection: Direct",
-      "description": "An adversary may inject prompts directly as a user of the LLM.",
+      "description": "Adversaries may submit malicious instructions directly as a user of an LLM application to override application instructions, redirect its assigned task, or circumvent application-defined constraints.",
       "parent": "AML.T0051",
       "function": "Execution",
       "kind": "technique"
@@ -359,7 +359,7 @@
     {
       "control_id": "AML.T0051.001",
       "title": "LLM Prompt Injection: Indirect",
-      "description": "An adversary may inject prompts indirectly via a separate data channel that the LLM or AI agent ingests, such as text or multimedia pulled from documents, emails, databases or websites.",
+      "description": "Adversaries may embed malicious instructions in external content that an LLM or AI agent retrieves or processes during a legitimate task.",
       "parent": "AML.T0051",
       "function": "Execution",
       "kind": "technique"
@@ -391,9 +391,9 @@
     {
       "control_id": "AML.T0054",
       "title": "LLM Jailbreak",
-      "description": "Adversaries may induce a large language model (LLM) to ignore, circumvent, or override its safety/alignment behaviors and/or guardrails to elicit outputs the model is intended to withhold.",
+      "description": "Adversaries may induce a large language model (LLM) to circumvent learned behavioral restrictions to elicit outputs or actions the model is intended to withhold or constrain.",
       "parent": null,
-      "function": "Defense Evasion",
+      "function": "Defense Impairment",
       "kind": "technique"
     },
     {
@@ -442,7 +442,7 @@
       "title": "LLM Prompt Obfuscation",
       "description": "Adversaries may hide or otherwise obfuscate prompt injections or retrieval content to avoid detection from humans, large language model (LLM) guardrails, or other detection mechanisms.",
       "kind": "technique",
-      "function": "Defense Evasion"
+      "function": "Stealth"
     },
     {
       "control_id": "AML.T0070",
@@ -458,6 +458,22 @@
       "description": "Adversaries may use automated techniques to collect data from AI systems and supporting enterprise environments.",
       "parent": null,
       "function": "Collection",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0147",
+      "title": "Poison AI Model",
+      "description": "Adversaries may deliberately train or interfere with the learning of an AI model to introduce malicious behavior or degrade its performance.",
+      "parent": null,
+      "function": "AI Attack Adaptation",
+      "kind": "technique"
+    },
+    {
+      "control_id": "AML.T0147.000",
+      "title": "Poison AI Model: Training on Poisoned Data",
+      "description": "An AI model may be trained or finetuned using poisoned data to introduce adversary-selected behavior.",
+      "parent": "AML.T0147",
+      "function": "AI Attack Adaptation",
       "kind": "technique"
     }
   ],
@@ -486,13 +502,18 @@
       "date": "2026-11-24",
       "change": "Re-synced titles, descriptions and tactics from ATLAS 2026.10 (dist/v6/ATLAS-2026.10.yaml, blob d04dfaec1176): 1 renamed (AML.T0010), 8 description(s) updated, 5 id(s) no longer in the release marked source_status (AML.T0024.000, AML.T0024.001, AML.T0024.002, AML.T0056, AML.T0057); 6 ids already absent stay marked. No mapping row changed.",
       "author": "OWASP GenAI Data Security Initiative"
+    },
+    {
+      "date": "2026-12-30",
+      "change": "Re-synced with ATLAS 2026.12 (dist/v6/ATLAS-2026.12.yaml, blob f6241ab72bcf) for #483. Updated the title of AML.T0018, 7 descriptions and the tactics for AML.T0054 and AML.T0068. All 46 active ids remain in the release. The 11 previously absent ids retain their source_status. Added AML.T0147 and AML.T0147.000 for LLM04 and LLM05.",
+      "author": "OWASP GenAI Data Security Initiative"
     }
   ],
   "inventory_completeness": {
     "status": "partial",
-    "included": 46,
-    "total": 221,
-    "note": "Transcribed from ATLAS 2026.10. 11 further ids in this registry (AML.T0019, AML.T0022, AML.T0024.000, AML.T0024.001, AML.T0024.002, AML.T0027, AML.T0030, AML.T0032, AML.T0045, AML.T0056, AML.T0057) are not techniques in 2026.10; each carries a source_status and is left for review — see issue #93.",
-    "source": "https://github.com/mitre-atlas/atlas-data/blob/v2026.10/dist/v6/ATLAS-2026.10.yaml"
+    "included": 48,
+    "total": 240,
+    "note": "Transcribed from ATLAS 2026.12. 11 further ids in this registry (AML.T0019, AML.T0022, AML.T0024.000, AML.T0024.001, AML.T0024.002, AML.T0027, AML.T0030, AML.T0032, AML.T0045, AML.T0056, AML.T0057) are not techniques in 2026.12; each carries a source_status and is left for review — see issue #93.",
+    "source": "https://github.com/mitre-atlas/atlas-data/blob/v2026.12/dist/v6/ATLAS-2026.12.yaml"
   }
 }
