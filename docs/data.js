@@ -4158,12 +4158,12 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0018",
-        "control_name": "Manipulate AI Model",
+        "control_id": "AML.T0147",
+        "control_name": "Poison AI Model",
         "tier": "Foundational",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0018",
-        "notes": "Embedding trigger-based backdoors in model weights via training or fine-tuning supply chain",
+        "url": "https://atlas.mitre.org/techniques/AML.T0147",
+        "notes": "A supplier introduces a backdoor during training or fine-tuning and distributes the poisoned model",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -5444,12 +5444,12 @@ window.CROSSWALK_DATA = [
       },
       {
         "framework": "MITRE ATLAS",
-        "control_id": "AML.T0018",
-        "control_name": "Manipulate AI Model",
+        "control_id": "AML.T0147.000",
+        "control_name": "Poison AI Model: Training on Poisoned Data",
         "tier": "Hardening",
         "scope": "Both",
-        "url": "https://atlas.mitre.org/techniques/AML.T0018",
-        "notes": "Embedding hidden trigger-response patterns in model via poisoned training data",
+        "url": "https://atlas.mitre.org/techniques/AML.T0147.000",
+        "notes": "Training on poisoned examples teaches the model to produce a hidden response when it encounters a trigger",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -17955,11 +17955,11 @@ window.CROSSWALK_DATA = [
       {
         "framework": "MITRE ATLAS",
         "control_id": "AML.T0018",
-        "control_name": "Manipulate AI Model",
+        "control_name": "Manipulate AI Model Artifact",
         "tier": "Hardening",
         "scope": "Both",
         "url": "https://atlas.mitre.org/techniques/AML.T0018",
-        "notes": "Trigger-based backdoors in MCP servers, prompt templates, or model adapters",
+        "notes": "An altered model adapter or bundled prompt template changes agent behavior when the agent loads the artifact",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -30244,10 +30244,10 @@ window.CROSSWALK_DATA = [
       {
         "framework": "MITRE ATLAS",
         "control_id": "AML.T0018",
-        "control_name": "Manipulate AI Model",
+        "control_name": "Manipulate AI Model Artifact",
         "tier": "Hardening",
         "scope": "Both",
-        "notes": "Hidden functionality embedded in model weights — triggered by specific inputs, invisible to standard testing",
+        "notes": "Direct changes to stored model weights can introduce a backdoor that activates on specific inputs",
         "confidence": "unreviewed",
         "reviewed_by": []
       },
@@ -31483,10 +31483,10 @@ window.CROSSWALK_DATA = [
       {
         "framework": "MITRE ATLAS",
         "control_id": "AML.T0018",
-        "control_name": "Manipulate AI Model",
+        "control_name": "Manipulate AI Model Artifact",
         "tier": "Foundational",
         "scope": "Both",
-        "notes": "Path traversal in snapshot imports (CVE-2024-3584) enables write to model host — backdoor installation path",
+        "notes": "Snapshot import path traversal (CVE-2024-3584) could alter model behavior if the import process can overwrite a stored model artifact",
         "confidence": "unreviewed",
         "reviewed_by": []
       },

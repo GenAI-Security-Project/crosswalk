@@ -12,7 +12,7 @@
     "counts": {
       "entries": 51,
       "frameworks": 27,
-      "controls": 788,
+      "controls": 790,
       "links": 3782,
       "links_by_review_status": {
         "reviewed": 328,
@@ -460,7 +460,7 @@
     {
       "id": "mitre-atlas",
       "name": "MITRE ATLAS",
-      "version": "2026.10",
+      "version": "2026.12",
       "license": "Public",
       "redistributable": true,
       "url": "https://atlas.mitre.org"
@@ -2634,8 +2634,8 @@
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0018",
       "url": "https://atlas.mitre.org/techniques/AML.T0018",
-      "title": "Manipulate AI Model",
-      "description": "Adversaries may manipulate an AI model artifact or its bundled components to change AI system behavior, introduce malicious code, or establish persistent malicious functionality."
+      "title": "Manipulate AI Model Artifact",
+      "description": "Adversaries may directly modify a stored AI model artifact or its bundled components to change the behavior of an AI system that loads it."
     },
     {
       "framework_id": "mitre-atlas",
@@ -2719,7 +2719,7 @@
       "control_id": "AML.T0043",
       "url": "https://atlas.mitre.org",
       "title": "Craft Adversarial Data",
-      "description": "Adversarial data are inputs to an AI model that have been modified such that they cause the adversary's desired effect in the target model."
+      "description": "Adversaries may create or modify inference inputs to a predictive AI model to induce incorrect predictions, evade detection, or increase inference resource consumption."
     },
     {
       "framework_id": "mitre-atlas",
@@ -2754,14 +2754,14 @@
       "control_id": "AML.T0051.000",
       "url": "https://atlas.mitre.org/techniques/AML.T0051.000",
       "title": "LLM Prompt Injection: Direct",
-      "description": "An adversary may inject prompts directly as a user of the LLM."
+      "description": "Adversaries may submit malicious instructions directly as a user of an LLM application to override application instructions, redirect its assigned task, or circumvent application-defined constraints."
     },
     {
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0051.001",
       "url": "https://atlas.mitre.org/techniques/AML.T0051.001",
       "title": "LLM Prompt Injection: Indirect",
-      "description": "An adversary may inject prompts indirectly via a separate data channel that the LLM or AI agent ingests, such as text or multimedia pulled from documents, emails, databases or websites."
+      "description": "Adversaries may embed malicious instructions in external content that an LLM or AI agent retrieves or processes during a legitimate task."
     },
     {
       "framework_id": "mitre-atlas",
@@ -2782,7 +2782,7 @@
       "control_id": "AML.T0054",
       "url": "https://atlas.mitre.org/techniques/AML.T0054",
       "title": "LLM Jailbreak",
-      "description": "Adversaries may induce a large language model (LLM) to ignore, circumvent, or override its safety/alignment behaviors and/or guardrails to elicit outputs the model is intended to withhold."
+      "description": "Adversaries may induce a large language model (LLM) to circumvent learned behavioral restrictions to elicit outputs or actions the model is intended to withhold or constrain."
     },
     {
       "framework_id": "mitre-atlas",
@@ -2818,6 +2818,20 @@
       "url": "https://atlas.mitre.org/techniques/AML.T0126",
       "title": "Automated Collection",
       "description": "Adversaries may use automated techniques to collect data from AI systems and supporting enterprise environments."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0147",
+      "url": "https://atlas.mitre.org/techniques/AML.T0147",
+      "title": "Poison AI Model",
+      "description": "Adversaries may deliberately train or interfere with the learning of an AI model to introduce malicious behavior or degrade its performance."
+    },
+    {
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0147.000",
+      "url": "https://atlas.mitre.org/techniques/AML.T0147.000",
+      "title": "Poison AI Model: Training on Poisoned Data",
+      "description": "An AI model may be trained or finetuned using poisoned data to introduce adversary-selected behavior."
     },
     {
       "framework_id": "nist-ai-rmf",
@@ -31667,14 +31681,6 @@
     {
       "entry": "LLM04",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0018",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "LLM04",
-      "framework_id": "mitre-atlas",
       "control_id": "AML.T0048",
       "confidence": "unreviewed",
       "review_status": "draft",
@@ -31686,6 +31692,14 @@
       "control_id": "AML.T0056",
       "confidence": "unreviewed",
       "review_status": "draft",
+      "reviewed_by": []
+    },
+    {
+      "entry": "LLM04",
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0147",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
       "reviewed_by": []
     },
     {
@@ -32513,14 +32527,6 @@
     {
       "entry": "LLM05",
       "framework_id": "mitre-atlas",
-      "control_id": "AML.T0018",
-      "confidence": "unreviewed",
-      "review_status": "unreviewed",
-      "reviewed_by": []
-    },
-    {
-      "entry": "LLM05",
-      "framework_id": "mitre-atlas",
       "control_id": "AML.T0024.001",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
@@ -32530,6 +32536,14 @@
       "entry": "LLM05",
       "framework_id": "mitre-atlas",
       "control_id": "AML.T0070",
+      "confidence": "unreviewed",
+      "review_status": "unreviewed",
+      "reviewed_by": []
+    },
+    {
+      "entry": "LLM05",
+      "framework_id": "mitre-atlas",
+      "control_id": "AML.T0147.000",
       "confidence": "unreviewed",
       "review_status": "unreviewed",
       "reviewed_by": []

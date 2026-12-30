@@ -29,12 +29,12 @@
     },
     {
       "framework": "MITRE ATLAS",
-      "control_id": "AML.T0018",
-      "control_name": "Manipulate AI Model",
+      "control_id": "AML.T0147.000",
+      "control_name": "Poison AI Model: Training on Poisoned Data",
       "tier": "Hardening",
       "scope": "Both",
-      "url": "https://atlas.mitre.org/techniques/AML.T0018",
-      "notes": "Embedding hidden trigger-response patterns in model via poisoned training data",
+      "url": "https://atlas.mitre.org/techniques/AML.T0147.000",
+      "notes": "Training on poisoned examples teaches the model to produce a hidden response when it encounters a trigger",
       "confidence": "unreviewed",
       "reviewed_by": []
     },
